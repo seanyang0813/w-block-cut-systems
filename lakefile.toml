@@ -1,0 +1,19 @@
+name = "WBlockCutSystems"
+version = "1.0.0"
+keywords = ["mathematics", "hurwitz", "lefschetz-fibrations", "certificates"]
+defaultTargets = ["Huang", "HuangTest"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "de5ce8a9a66a4aa68a9bdbb35b63a06d34d9ca11"
+
+[[lean_lib]]
+name = "Huang"
+
+[[lean_lib]]
+name = "HuangTest"

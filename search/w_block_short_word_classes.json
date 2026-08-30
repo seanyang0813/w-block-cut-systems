@@ -1,0 +1,10628 @@
+{
+  "canonicalization": "none; full literal block words are BFS states",
+  "claim_status": "bounded_search",
+  "component_count": 285,
+  "components": [
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 0,
+      "canonical_normal_form": [],
+      "count_vector_count": 1,
+      "invariant": [
+        0,
+        0,
+        0
+      ],
+      "representative": [],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 1,
+      "canonical_normal_form": [
+        1
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        1,
+        4,
+        3
+      ],
+      "representative": [
+        1
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 2,
+      "canonical_normal_form": [
+        1,
+        1
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        2,
+        8,
+        6
+      ],
+      "representative": [
+        1,
+        1
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        1,
+        1,
+        1
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        3,
+        12,
+        9
+      ],
+      "representative": [
+        1,
+        1,
+        1
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        16,
+        12
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        20,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        24,
+        18
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        28,
+        21
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        32,
+        24
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        34,
+        23
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "size": 8
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        44,
+        23
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "size": 8
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        46,
+        22
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "size": 64
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        30,
+        20
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "size": 7
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        36,
+        22
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "size": 28
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        48,
+        21
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "size": 224
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        40,
+        20
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "size": 7
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        56,
+        22
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "size": 28
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        58,
+        21
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "size": 224
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        42,
+        19
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "size": 49
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        60,
+        20
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        4
+      ],
+      "size": 784
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        26,
+        17
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "size": 6
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        32,
+        19
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "size": 21
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        38,
+        21
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "size": 56
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        50,
+        20
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "size": 448
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        44,
+        18
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "size": 147
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        62,
+        19
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        4,
+        4
+      ],
+      "size": 1568
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        36,
+        17
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "size": 6
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        52,
+        19
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "size": 21
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        68,
+        21
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "size": 56
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        70,
+        20
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        4
+      ],
+      "size": 448
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        54,
+        18
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "size": 147
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        72,
+        19
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        4
+      ],
+      "size": 1568
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        38,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "size": 36
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        7,
+        56,
+        17
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        4
+      ],
+      "size": 441
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 4,
+      "invariant": [
+        8,
+        74,
+        18
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4
+      ],
+      "size": 3136
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        22,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "size": 5
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        28,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "size": 15
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        34,
+        18
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "size": 35
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        40,
+        20
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 70
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        52,
+        19
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 560
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        46,
+        17
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "size": 245
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        64,
+        18
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 1960
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        40,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "size": 90
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        7,
+        58,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        4,
+        4
+      ],
+      "size": 735
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 4,
+      "invariant": [
+        8,
+        76,
+        17
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 3920
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        32,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        3
+      ],
+      "size": 5
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        48,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "size": 15
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        64,
+        18
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "size": 35
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        80,
+        20
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 70
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        82,
+        19
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 560
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        66,
+        17
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        4
+      ],
+      "size": 245
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        84,
+        18
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 1960
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        50,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "size": 90
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        7,
+        68,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        4
+      ],
+      "size": 735
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 4,
+      "invariant": [
+        8,
+        86,
+        17
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 3920
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        5,
+        34,
+        13
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      "size": 25
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        6,
+        52,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4
+      ],
+      "size": 225
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 4,
+      "invariant": [
+        7,
+        70,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4
+      ],
+      "size": 1225
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 5,
+      "invariant": [
+        8,
+        88,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 4900
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        18,
+        11
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "size": 4
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        24,
+        13
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "size": 10
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        30,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "size": 20
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        36,
+        17
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 35
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        42,
+        19
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 56
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        54,
+        18
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 448
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        48,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 245
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        66,
+        17
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 1568
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        42,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "size": 120
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        7,
+        60,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 735
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 4,
+      "invariant": [
+        8,
+        78,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 3136
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        5,
+        36,
+        12
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        4
+      ],
+      "size": 50
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        6,
+        54,
+        13
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        4,
+        4
+      ],
+      "size": 300
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 4,
+      "invariant": [
+        7,
+        72,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 1225
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 4,
+      "invariant": [
+        8,
+        90,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 3920
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        28,
+        11
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "size": 4
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        44,
+        13
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      "size": 10
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        60,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "size": 20
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        76,
+        17
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 35
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        92,
+        19
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 56
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        94,
+        18
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 448
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        78,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 245
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        96,
+        17
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 1568
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        62,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        4
+      ],
+      "size": 120
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        7,
+        80,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 735
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 4,
+      "invariant": [
+        8,
+        98,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 3136
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        5,
+        46,
+        12
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        4
+      ],
+      "size": 50
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        6,
+        64,
+        13
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        4
+      ],
+      "size": 300
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 4,
+      "invariant": [
+        7,
+        82,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 1225
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 4,
+      "invariant": [
+        8,
+        100,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 3920
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        4,
+        30,
+        10
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "size": 16
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        5,
+        48,
+        11
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        4,
+        4
+      ],
+      "size": 100
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 4,
+      "invariant": [
+        6,
+        66,
+        12
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        4,
+        4,
+        4
+      ],
+      "size": 400
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 4,
+      "invariant": [
+        7,
+        84,
+        13
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 1225
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 4,
+      "invariant": [
+        8,
+        102,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 3136
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        1,
+        1,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        3,
+        14,
+        8
+      ],
+      "representative": [
+        1,
+        1,
+        2
+      ],
+      "size": 3
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        20,
+        10
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "size": 6
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        26,
+        12
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "size": 10
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        32,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 15
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        38,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 21
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        44,
+        18
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 28
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        56,
+        17
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 224
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        50,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 147
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        68,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 784
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        44,
+        13
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 90
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        7,
+        62,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 441
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        80,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 1568
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        5,
+        38,
+        11
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        4
+      ],
+      "size": 50
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        6,
+        56,
+        12
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 225
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        7,
+        74,
+        13
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 735
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        92,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 1960
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        4,
+        32,
+        9
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        4
+      ],
+      "size": 24
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        5,
+        50,
+        10
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        4,
+        4
+      ],
+      "size": 100
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        6,
+        68,
+        11
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 300
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        7,
+        86,
+        12
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 735
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        104,
+        13
+      ],
+      "representative": [
+        1,
+        1,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 1568
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        1,
+        1,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        3,
+        24,
+        8
+      ],
+      "representative": [
+        1,
+        1,
+        3
+      ],
+      "size": 3
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        40,
+        10
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "size": 6
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        56,
+        12
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        3
+      ],
+      "size": 10
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        72,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 15
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        88,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 21
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        104,
+        18
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 28
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        106,
+        17
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 224
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        90,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 147
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        108,
+        16
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 784
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        74,
+        13
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 90
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        7,
+        92,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 441
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        110,
+        15
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 1568
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        5,
+        58,
+        11
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        4
+      ],
+      "size": 50
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        6,
+        76,
+        12
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 225
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        7,
+        94,
+        13
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 735
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        112,
+        14
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 1960
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        4,
+        42,
+        9
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        4
+      ],
+      "size": 24
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        5,
+        60,
+        10
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        4,
+        4
+      ],
+      "size": 100
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        6,
+        78,
+        11
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 300
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        7,
+        96,
+        12
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 735
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        114,
+        13
+      ],
+      "representative": [
+        1,
+        1,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 1568
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        1,
+        1,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        3,
+        26,
+        7
+      ],
+      "representative": [
+        1,
+        1,
+        4
+      ],
+      "size": 9
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        1,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        4,
+        44,
+        8
+      ],
+      "representative": [
+        1,
+        1,
+        4,
+        4
+      ],
+      "size": 36
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        1,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        5,
+        62,
+        9
+      ],
+      "representative": [
+        1,
+        1,
+        4,
+        4,
+        4
+      ],
+      "size": 100
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        6,
+        80,
+        10
+      ],
+      "representative": [
+        1,
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 225
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        1,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        7,
+        98,
+        11
+      ],
+      "representative": [
+        1,
+        1,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 441
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        1,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 3,
+      "invariant": [
+        8,
+        116,
+        12
+      ],
+      "representative": [
+        1,
+        1,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 784
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 2,
+      "canonical_normal_form": [
+        1,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        2,
+        10,
+        5
+      ],
+      "representative": [
+        1,
+        2
+      ],
+      "size": 2
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        1,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        3,
+        16,
+        7
+      ],
+      "representative": [
+        1,
+        2,
+        2
+      ],
+      "size": 3
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        22,
+        9
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "size": 4
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        28,
+        11
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 5
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        34,
+        13
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 6
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        40,
+        15
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 7
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        46,
+        17
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 8
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        58,
+        16
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 64
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        52,
+        14
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 49
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        70,
+        15
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 224
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        46,
+        12
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 36
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        64,
+        13
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 147
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        82,
+        14
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 448
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        5,
+        40,
+        10
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 25
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        58,
+        11
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 90
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        76,
+        12
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 245
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        94,
+        13
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 560
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        4,
+        34,
+        8
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        4
+      ],
+      "size": 16
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        5,
+        52,
+        9
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 50
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        70,
+        10
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 120
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        88,
+        11
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 245
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        106,
+        12
+      ],
+      "representative": [
+        1,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 448
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        1,
+        2,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        3,
+        28,
+        6
+      ],
+      "representative": [
+        1,
+        2,
+        4
+      ],
+      "size": 9
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        4,
+        46,
+        7
+      ],
+      "representative": [
+        1,
+        2,
+        4,
+        4
+      ],
+      "size": 24
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        5,
+        64,
+        8
+      ],
+      "representative": [
+        1,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 50
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        82,
+        9
+      ],
+      "representative": [
+        1,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 90
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        100,
+        10
+      ],
+      "representative": [
+        1,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 147
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        118,
+        11
+      ],
+      "representative": [
+        1,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 224
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 2,
+      "canonical_normal_form": [
+        1,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        2,
+        20,
+        5
+      ],
+      "representative": [
+        1,
+        3
+      ],
+      "size": 2
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        1,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        3,
+        36,
+        7
+      ],
+      "representative": [
+        1,
+        3,
+        3
+      ],
+      "size": 3
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        52,
+        9
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "size": 4
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        68,
+        11
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 5
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        84,
+        13
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 6
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        100,
+        15
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 7
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        116,
+        17
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 8
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        118,
+        16
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 64
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        102,
+        14
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 49
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        120,
+        15
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 224
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        86,
+        12
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 36
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        104,
+        13
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 147
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        122,
+        14
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 448
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        5,
+        70,
+        10
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 25
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        88,
+        11
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 90
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        106,
+        12
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 245
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        124,
+        13
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 560
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        4,
+        54,
+        8
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        4
+      ],
+      "size": 16
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        5,
+        72,
+        9
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 50
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        90,
+        10
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 120
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        108,
+        11
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 245
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        126,
+        12
+      ],
+      "representative": [
+        1,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 448
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        1,
+        3,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        3,
+        38,
+        6
+      ],
+      "representative": [
+        1,
+        3,
+        4
+      ],
+      "size": 9
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        4,
+        56,
+        7
+      ],
+      "representative": [
+        1,
+        3,
+        4,
+        4
+      ],
+      "size": 24
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        5,
+        74,
+        8
+      ],
+      "representative": [
+        1,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 50
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        92,
+        9
+      ],
+      "representative": [
+        1,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 90
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        110,
+        10
+      ],
+      "representative": [
+        1,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 147
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        128,
+        11
+      ],
+      "representative": [
+        1,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 224
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 2,
+      "canonical_normal_form": [
+        1,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        2,
+        22,
+        4
+      ],
+      "representative": [
+        1,
+        4
+      ],
+      "size": 4
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        1,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        3,
+        40,
+        5
+      ],
+      "representative": [
+        1,
+        4,
+        4
+      ],
+      "size": 9
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        4,
+        58,
+        6
+      ],
+      "representative": [
+        1,
+        4,
+        4,
+        4
+      ],
+      "size": 16
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        5,
+        76,
+        7
+      ],
+      "representative": [
+        1,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 25
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        1,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        6,
+        94,
+        8
+      ],
+      "representative": [
+        1,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 36
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        1,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        7,
+        112,
+        9
+      ],
+      "representative": [
+        1,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 49
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        1,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 2,
+      "invariant": [
+        8,
+        130,
+        10
+      ],
+      "representative": [
+        1,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 64
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 1,
+      "canonical_normal_form": [
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        1,
+        6,
+        2
+      ],
+      "representative": [
+        2
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 2,
+      "canonical_normal_form": [
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        2,
+        12,
+        4
+      ],
+      "representative": [
+        2,
+        2
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        3,
+        18,
+        6
+      ],
+      "representative": [
+        2,
+        2,
+        2
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        24,
+        8
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        30,
+        10
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        36,
+        12
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        42,
+        14
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        48,
+        16
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        60,
+        15
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 8
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        54,
+        13
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 7
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        72,
+        14
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 28
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        48,
+        11
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 6
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        66,
+        12
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 21
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        84,
+        13
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 56
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        42,
+        9
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 5
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        60,
+        10
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 15
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        78,
+        11
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 35
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        96,
+        12
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 70
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        36,
+        7
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        4
+      ],
+      "size": 4
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        54,
+        8
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 10
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        72,
+        9
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 20
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        90,
+        10
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 35
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        108,
+        11
+      ],
+      "representative": [
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 56
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        2,
+        2,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        3,
+        30,
+        5
+      ],
+      "representative": [
+        2,
+        2,
+        4
+      ],
+      "size": 3
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        2,
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        48,
+        6
+      ],
+      "representative": [
+        2,
+        2,
+        4,
+        4
+      ],
+      "size": 6
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        66,
+        7
+      ],
+      "representative": [
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 10
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        84,
+        8
+      ],
+      "representative": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 15
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        102,
+        9
+      ],
+      "representative": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 21
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        120,
+        10
+      ],
+      "representative": [
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 28
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 2,
+      "canonical_normal_form": [
+        2,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        2,
+        24,
+        3
+      ],
+      "representative": [
+        2,
+        4
+      ],
+      "size": 2
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        2,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        3,
+        42,
+        4
+      ],
+      "representative": [
+        2,
+        4,
+        4
+      ],
+      "size": 3
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        2,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        60,
+        5
+      ],
+      "representative": [
+        2,
+        4,
+        4,
+        4
+      ],
+      "size": 4
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        78,
+        6
+      ],
+      "representative": [
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 5
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        96,
+        7
+      ],
+      "representative": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 6
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        114,
+        8
+      ],
+      "representative": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 7
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        132,
+        9
+      ],
+      "representative": [
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 8
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 1,
+      "canonical_normal_form": [
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        1,
+        16,
+        2
+      ],
+      "representative": [
+        3
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 2,
+      "canonical_normal_form": [
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        2,
+        32,
+        4
+      ],
+      "representative": [
+        3,
+        3
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        3,
+        48,
+        6
+      ],
+      "representative": [
+        3,
+        3,
+        3
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        64,
+        8
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        80,
+        10
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        96,
+        12
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        112,
+        14
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        128,
+        16
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        130,
+        15
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 8
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        114,
+        13
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 7
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        132,
+        14
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 28
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        98,
+        11
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 6
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        116,
+        12
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 21
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        134,
+        13
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 56
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        82,
+        9
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 5
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        100,
+        10
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 15
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        118,
+        11
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 35
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        136,
+        12
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 70
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        66,
+        7
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        4
+      ],
+      "size": 4
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        84,
+        8
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 10
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        102,
+        9
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 20
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        120,
+        10
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 35
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        138,
+        11
+      ],
+      "representative": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 56
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        3,
+        3,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        3,
+        50,
+        5
+      ],
+      "representative": [
+        3,
+        3,
+        4
+      ],
+      "size": 3
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        68,
+        6
+      ],
+      "representative": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "size": 6
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        86,
+        7
+      ],
+      "representative": [
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 10
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        104,
+        8
+      ],
+      "representative": [
+        3,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 15
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        122,
+        9
+      ],
+      "representative": [
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 21
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        140,
+        10
+      ],
+      "representative": [
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 28
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 2,
+      "canonical_normal_form": [
+        3,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        2,
+        34,
+        3
+      ],
+      "representative": [
+        3,
+        4
+      ],
+      "size": 2
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        3,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        3,
+        52,
+        4
+      ],
+      "representative": [
+        3,
+        4,
+        4
+      ],
+      "size": 3
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        3,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        70,
+        5
+      ],
+      "representative": [
+        3,
+        4,
+        4,
+        4
+      ],
+      "size": 4
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        88,
+        6
+      ],
+      "representative": [
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 5
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        106,
+        7
+      ],
+      "representative": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 6
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        124,
+        8
+      ],
+      "representative": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 7
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        142,
+        9
+      ],
+      "representative": [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 8
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 1,
+      "canonical_normal_form": [
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        1,
+        18,
+        1
+      ],
+      "representative": [
+        4
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 2,
+      "canonical_normal_form": [
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        2,
+        36,
+        2
+      ],
+      "representative": [
+        4,
+        4
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 3,
+      "canonical_normal_form": [
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        3,
+        54,
+        3
+      ],
+      "representative": [
+        4,
+        4,
+        4
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 4,
+      "canonical_normal_form": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        4,
+        72,
+        4
+      ],
+      "representative": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 5,
+      "canonical_normal_form": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        5,
+        90,
+        5
+      ],
+      "representative": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 6,
+      "canonical_normal_form": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        6,
+        108,
+        6
+      ],
+      "representative": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 7,
+      "canonical_normal_form": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        7,
+        126,
+        7
+      ],
+      "representative": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 1
+    },
+    {
+      "all_same_invariant": true,
+      "all_same_normal_form": true,
+      "block_count": 8,
+      "canonical_normal_form": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "count_vector_count": 1,
+      "invariant": [
+        8,
+        144,
+        8
+      ],
+      "representative": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 1
+    }
+  ],
+  "count_vectors_checked": 495,
+  "every_component_has_one_normal_form": true,
+  "every_component_preserves_invariants": true,
+  "every_invariant_class_is_one_component": true,
+  "expected_count_vectors": 495,
+  "invariant_class_count": 285,
+  "invariant_classes": [
+    {
+      "component_count": 1,
+      "invariant": [
+        0,
+        0,
+        0
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        1,
+        4,
+        3
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        1,
+        6,
+        2
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        1,
+        16,
+        2
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        1,
+        18,
+        1
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        2,
+        8,
+        6
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        2,
+        10,
+        5
+      ],
+      "word_count": 2
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        2,
+        12,
+        4
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        2,
+        20,
+        5
+      ],
+      "word_count": 2
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        2,
+        22,
+        4
+      ],
+      "word_count": 4
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        2,
+        24,
+        3
+      ],
+      "word_count": 2
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        2,
+        32,
+        4
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        2,
+        34,
+        3
+      ],
+      "word_count": 2
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        2,
+        36,
+        2
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        12,
+        9
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        14,
+        8
+      ],
+      "word_count": 3
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        16,
+        7
+      ],
+      "word_count": 3
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        18,
+        6
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        24,
+        8
+      ],
+      "word_count": 3
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        26,
+        7
+      ],
+      "word_count": 9
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        28,
+        6
+      ],
+      "word_count": 9
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        30,
+        5
+      ],
+      "word_count": 3
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        36,
+        7
+      ],
+      "word_count": 3
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        38,
+        6
+      ],
+      "word_count": 9
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        40,
+        5
+      ],
+      "word_count": 9
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        42,
+        4
+      ],
+      "word_count": 3
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        48,
+        6
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        50,
+        5
+      ],
+      "word_count": 3
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        52,
+        4
+      ],
+      "word_count": 3
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        3,
+        54,
+        3
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        16,
+        12
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        18,
+        11
+      ],
+      "word_count": 4
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        20,
+        10
+      ],
+      "word_count": 6
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        22,
+        9
+      ],
+      "word_count": 4
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        24,
+        8
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        28,
+        11
+      ],
+      "word_count": 4
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        30,
+        10
+      ],
+      "word_count": 16
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        32,
+        9
+      ],
+      "word_count": 24
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        34,
+        8
+      ],
+      "word_count": 16
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        36,
+        7
+      ],
+      "word_count": 4
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        40,
+        10
+      ],
+      "word_count": 6
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        42,
+        9
+      ],
+      "word_count": 24
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        44,
+        8
+      ],
+      "word_count": 36
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        46,
+        7
+      ],
+      "word_count": 24
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        48,
+        6
+      ],
+      "word_count": 6
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        52,
+        9
+      ],
+      "word_count": 4
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        54,
+        8
+      ],
+      "word_count": 16
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        56,
+        7
+      ],
+      "word_count": 24
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        58,
+        6
+      ],
+      "word_count": 16
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        60,
+        5
+      ],
+      "word_count": 4
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        64,
+        8
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        66,
+        7
+      ],
+      "word_count": 4
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        68,
+        6
+      ],
+      "word_count": 6
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        70,
+        5
+      ],
+      "word_count": 4
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        4,
+        72,
+        4
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        20,
+        15
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        22,
+        14
+      ],
+      "word_count": 5
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        24,
+        13
+      ],
+      "word_count": 10
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        26,
+        12
+      ],
+      "word_count": 10
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        28,
+        11
+      ],
+      "word_count": 5
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        30,
+        10
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        32,
+        14
+      ],
+      "word_count": 5
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        34,
+        13
+      ],
+      "word_count": 25
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        36,
+        12
+      ],
+      "word_count": 50
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        38,
+        11
+      ],
+      "word_count": 50
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        40,
+        10
+      ],
+      "word_count": 25
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        42,
+        9
+      ],
+      "word_count": 5
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        44,
+        13
+      ],
+      "word_count": 10
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        46,
+        12
+      ],
+      "word_count": 50
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        48,
+        11
+      ],
+      "word_count": 100
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        50,
+        10
+      ],
+      "word_count": 100
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        52,
+        9
+      ],
+      "word_count": 50
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        54,
+        8
+      ],
+      "word_count": 10
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        56,
+        12
+      ],
+      "word_count": 10
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        58,
+        11
+      ],
+      "word_count": 50
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        60,
+        10
+      ],
+      "word_count": 100
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        62,
+        9
+      ],
+      "word_count": 100
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        64,
+        8
+      ],
+      "word_count": 50
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        66,
+        7
+      ],
+      "word_count": 10
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        68,
+        11
+      ],
+      "word_count": 5
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        70,
+        10
+      ],
+      "word_count": 25
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        72,
+        9
+      ],
+      "word_count": 50
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        74,
+        8
+      ],
+      "word_count": 50
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        76,
+        7
+      ],
+      "word_count": 25
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        78,
+        6
+      ],
+      "word_count": 5
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        80,
+        10
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        82,
+        9
+      ],
+      "word_count": 5
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        84,
+        8
+      ],
+      "word_count": 10
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        86,
+        7
+      ],
+      "word_count": 10
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        88,
+        6
+      ],
+      "word_count": 5
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        5,
+        90,
+        5
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        24,
+        18
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        26,
+        17
+      ],
+      "word_count": 6
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        28,
+        16
+      ],
+      "word_count": 15
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        30,
+        15
+      ],
+      "word_count": 20
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        32,
+        14
+      ],
+      "word_count": 15
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        34,
+        13
+      ],
+      "word_count": 6
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        36,
+        12
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        36,
+        17
+      ],
+      "word_count": 6
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        38,
+        16
+      ],
+      "word_count": 36
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        40,
+        15
+      ],
+      "word_count": 90
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        42,
+        14
+      ],
+      "word_count": 120
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        44,
+        13
+      ],
+      "word_count": 90
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        46,
+        12
+      ],
+      "word_count": 36
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        48,
+        11
+      ],
+      "word_count": 6
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        48,
+        16
+      ],
+      "word_count": 15
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        50,
+        15
+      ],
+      "word_count": 90
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        52,
+        14
+      ],
+      "word_count": 225
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        54,
+        13
+      ],
+      "word_count": 300
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        56,
+        12
+      ],
+      "word_count": 225
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        58,
+        11
+      ],
+      "word_count": 90
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        60,
+        10
+      ],
+      "word_count": 15
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        60,
+        15
+      ],
+      "word_count": 20
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        62,
+        14
+      ],
+      "word_count": 120
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        64,
+        13
+      ],
+      "word_count": 300
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        66,
+        12
+      ],
+      "word_count": 400
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        68,
+        11
+      ],
+      "word_count": 300
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        70,
+        10
+      ],
+      "word_count": 120
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        72,
+        9
+      ],
+      "word_count": 20
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        72,
+        14
+      ],
+      "word_count": 15
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        74,
+        13
+      ],
+      "word_count": 90
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        76,
+        12
+      ],
+      "word_count": 225
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        78,
+        11
+      ],
+      "word_count": 300
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        80,
+        10
+      ],
+      "word_count": 225
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        82,
+        9
+      ],
+      "word_count": 90
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        84,
+        8
+      ],
+      "word_count": 15
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        84,
+        13
+      ],
+      "word_count": 6
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        86,
+        12
+      ],
+      "word_count": 36
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        88,
+        11
+      ],
+      "word_count": 90
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        90,
+        10
+      ],
+      "word_count": 120
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        92,
+        9
+      ],
+      "word_count": 90
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        94,
+        8
+      ],
+      "word_count": 36
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        96,
+        7
+      ],
+      "word_count": 6
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        96,
+        12
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        98,
+        11
+      ],
+      "word_count": 6
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        100,
+        10
+      ],
+      "word_count": 15
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        102,
+        9
+      ],
+      "word_count": 20
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        104,
+        8
+      ],
+      "word_count": 15
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        106,
+        7
+      ],
+      "word_count": 6
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        6,
+        108,
+        6
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        28,
+        21
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        30,
+        20
+      ],
+      "word_count": 7
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        32,
+        19
+      ],
+      "word_count": 21
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        34,
+        18
+      ],
+      "word_count": 35
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        36,
+        17
+      ],
+      "word_count": 35
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        38,
+        16
+      ],
+      "word_count": 21
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        40,
+        15
+      ],
+      "word_count": 7
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        40,
+        20
+      ],
+      "word_count": 7
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        42,
+        14
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        42,
+        19
+      ],
+      "word_count": 49
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        44,
+        18
+      ],
+      "word_count": 147
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        46,
+        17
+      ],
+      "word_count": 245
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        48,
+        16
+      ],
+      "word_count": 245
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        50,
+        15
+      ],
+      "word_count": 147
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        52,
+        14
+      ],
+      "word_count": 49
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        52,
+        19
+      ],
+      "word_count": 21
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        54,
+        13
+      ],
+      "word_count": 7
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        54,
+        18
+      ],
+      "word_count": 147
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        56,
+        17
+      ],
+      "word_count": 441
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        58,
+        16
+      ],
+      "word_count": 735
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        60,
+        15
+      ],
+      "word_count": 735
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        62,
+        14
+      ],
+      "word_count": 441
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        64,
+        13
+      ],
+      "word_count": 147
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        64,
+        18
+      ],
+      "word_count": 35
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        66,
+        12
+      ],
+      "word_count": 21
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        66,
+        17
+      ],
+      "word_count": 245
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        68,
+        16
+      ],
+      "word_count": 735
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        70,
+        15
+      ],
+      "word_count": 1225
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        72,
+        14
+      ],
+      "word_count": 1225
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        74,
+        13
+      ],
+      "word_count": 735
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        76,
+        12
+      ],
+      "word_count": 245
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        76,
+        17
+      ],
+      "word_count": 35
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        78,
+        11
+      ],
+      "word_count": 35
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        78,
+        16
+      ],
+      "word_count": 245
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        80,
+        15
+      ],
+      "word_count": 735
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        82,
+        14
+      ],
+      "word_count": 1225
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        84,
+        13
+      ],
+      "word_count": 1225
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        86,
+        12
+      ],
+      "word_count": 735
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        88,
+        11
+      ],
+      "word_count": 245
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        88,
+        16
+      ],
+      "word_count": 21
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        90,
+        10
+      ],
+      "word_count": 35
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        90,
+        15
+      ],
+      "word_count": 147
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        92,
+        14
+      ],
+      "word_count": 441
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        94,
+        13
+      ],
+      "word_count": 735
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        96,
+        12
+      ],
+      "word_count": 735
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        98,
+        11
+      ],
+      "word_count": 441
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        100,
+        10
+      ],
+      "word_count": 147
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        100,
+        15
+      ],
+      "word_count": 7
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        102,
+        9
+      ],
+      "word_count": 21
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        102,
+        14
+      ],
+      "word_count": 49
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        104,
+        13
+      ],
+      "word_count": 147
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        106,
+        12
+      ],
+      "word_count": 245
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        108,
+        11
+      ],
+      "word_count": 245
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        110,
+        10
+      ],
+      "word_count": 147
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        112,
+        9
+      ],
+      "word_count": 49
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        112,
+        14
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        114,
+        8
+      ],
+      "word_count": 7
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        114,
+        13
+      ],
+      "word_count": 7
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        116,
+        12
+      ],
+      "word_count": 21
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        118,
+        11
+      ],
+      "word_count": 35
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        120,
+        10
+      ],
+      "word_count": 35
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        122,
+        9
+      ],
+      "word_count": 21
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        124,
+        8
+      ],
+      "word_count": 7
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        7,
+        126,
+        7
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        32,
+        24
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        34,
+        23
+      ],
+      "word_count": 8
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        36,
+        22
+      ],
+      "word_count": 28
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        38,
+        21
+      ],
+      "word_count": 56
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        40,
+        20
+      ],
+      "word_count": 70
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        42,
+        19
+      ],
+      "word_count": 56
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        44,
+        18
+      ],
+      "word_count": 28
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        44,
+        23
+      ],
+      "word_count": 8
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        46,
+        17
+      ],
+      "word_count": 8
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        46,
+        22
+      ],
+      "word_count": 64
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        48,
+        16
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        48,
+        21
+      ],
+      "word_count": 224
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        50,
+        20
+      ],
+      "word_count": 448
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        52,
+        19
+      ],
+      "word_count": 560
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        54,
+        18
+      ],
+      "word_count": 448
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        56,
+        17
+      ],
+      "word_count": 224
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        56,
+        22
+      ],
+      "word_count": 28
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        58,
+        16
+      ],
+      "word_count": 64
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        58,
+        21
+      ],
+      "word_count": 224
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        60,
+        15
+      ],
+      "word_count": 8
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        60,
+        20
+      ],
+      "word_count": 784
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        62,
+        19
+      ],
+      "word_count": 1568
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        64,
+        18
+      ],
+      "word_count": 1960
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        66,
+        17
+      ],
+      "word_count": 1568
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        68,
+        16
+      ],
+      "word_count": 784
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        68,
+        21
+      ],
+      "word_count": 56
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        70,
+        15
+      ],
+      "word_count": 224
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        70,
+        20
+      ],
+      "word_count": 448
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        72,
+        14
+      ],
+      "word_count": 28
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        72,
+        19
+      ],
+      "word_count": 1568
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        74,
+        18
+      ],
+      "word_count": 3136
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        76,
+        17
+      ],
+      "word_count": 3920
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        78,
+        16
+      ],
+      "word_count": 3136
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        80,
+        15
+      ],
+      "word_count": 1568
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        80,
+        20
+      ],
+      "word_count": 70
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        82,
+        14
+      ],
+      "word_count": 448
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        82,
+        19
+      ],
+      "word_count": 560
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        84,
+        13
+      ],
+      "word_count": 56
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        84,
+        18
+      ],
+      "word_count": 1960
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        86,
+        17
+      ],
+      "word_count": 3920
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        88,
+        16
+      ],
+      "word_count": 4900
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        90,
+        15
+      ],
+      "word_count": 3920
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        92,
+        14
+      ],
+      "word_count": 1960
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        92,
+        19
+      ],
+      "word_count": 56
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        94,
+        13
+      ],
+      "word_count": 560
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        94,
+        18
+      ],
+      "word_count": 448
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        96,
+        12
+      ],
+      "word_count": 70
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        96,
+        17
+      ],
+      "word_count": 1568
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        98,
+        16
+      ],
+      "word_count": 3136
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        100,
+        15
+      ],
+      "word_count": 3920
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        102,
+        14
+      ],
+      "word_count": 3136
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        104,
+        13
+      ],
+      "word_count": 1568
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        104,
+        18
+      ],
+      "word_count": 28
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        106,
+        12
+      ],
+      "word_count": 448
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        106,
+        17
+      ],
+      "word_count": 224
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        108,
+        11
+      ],
+      "word_count": 56
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        108,
+        16
+      ],
+      "word_count": 784
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        110,
+        15
+      ],
+      "word_count": 1568
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        112,
+        14
+      ],
+      "word_count": 1960
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        114,
+        13
+      ],
+      "word_count": 1568
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        116,
+        12
+      ],
+      "word_count": 784
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        116,
+        17
+      ],
+      "word_count": 8
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        118,
+        11
+      ],
+      "word_count": 224
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        118,
+        16
+      ],
+      "word_count": 64
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        120,
+        10
+      ],
+      "word_count": 28
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        120,
+        15
+      ],
+      "word_count": 224
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        122,
+        14
+      ],
+      "word_count": 448
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        124,
+        13
+      ],
+      "word_count": 560
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        126,
+        12
+      ],
+      "word_count": 448
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        128,
+        11
+      ],
+      "word_count": 224
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        128,
+        16
+      ],
+      "word_count": 1
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        130,
+        10
+      ],
+      "word_count": 64
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        130,
+        15
+      ],
+      "word_count": 8
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        132,
+        9
+      ],
+      "word_count": 8
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        132,
+        14
+      ],
+      "word_count": 28
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        134,
+        13
+      ],
+      "word_count": 56
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        136,
+        12
+      ],
+      "word_count": 70
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        138,
+        11
+      ],
+      "word_count": 56
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        140,
+        10
+      ],
+      "word_count": 28
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        142,
+        9
+      ],
+      "word_count": 8
+    },
+    {
+      "component_count": 1,
+      "invariant": [
+        8,
+        144,
+        8
+      ],
+      "word_count": 1
+    }
+  ],
+  "max_block_count": 8,
+  "move_set": [
+    "swap any adjacent block symbols",
+    "W4 W1 -> W2 W3",
+    "W2 W3 -> W4 W1"
+  ],
+  "pruning": "visited-state deduplication only",
+  "schema": "huang-hurwitz/w-block-family-audit/v2",
+  "state_cap": null,
+  "words_checked": 87381
+}

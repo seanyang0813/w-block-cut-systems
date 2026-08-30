@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "w-block-cut-systems"
+version = "1.0.0"
+description = "Proof and verification package for Baykur-Korkmaz W-block products and embedded cut systems"
+readme = "README.md"
+requires-python = "==3.11.*"
+license = { file = "LICENSE" }
+authors = [{ name = "Sean Yang" }]
+dependencies = [
+  "flipper==0.15.6",
+]
+
+[project.scripts]
+wblock-verify = "huang_hurwitz.package_verify:main"
+
+[dependency-groups]
+dev = [
+  "pytest==8.3.4",
+]
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+pythonpath = ["src"]
+testpaths = ["tests"]

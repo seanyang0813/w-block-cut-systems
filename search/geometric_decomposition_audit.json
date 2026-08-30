@@ -1,0 +1,847 @@
+{
+  "automorphism_orbit": {
+    "full_automorphism_group_computed": false,
+    "orbit_checker": "compare the exact cut-and-cap Euler multisets",
+    "orbit_result": "the m+1 systems lie in distinct orbits even under Diff(X_m), which contains the sectioned-fibration automorphism group"
+  },
+  "claim_levels": {
+    "W_word_equivalence": "exact_external",
+    "ambient_pair_inequivalence": "exact_external",
+    "cut_and_cap_euler_invariant": "exact_external",
+    "novelty": "conjecture",
+    "section_preserving_interpretation": "assumption",
+    "small_m_enumeration": "bounded_search",
+    "source_summand_identifications": "assumption",
+    "summand_arithmetic": "exact_external"
+  },
+  "distinguishing_invariant": {
+    "D_m_r_formula": "{3^(m-r),4^r,14^r,15^(m-r)} as a multiset",
+    "consequence": "the cut systems are inequivalent under arbitrary ambient diffeomorphisms, hence under section-preserving fibration automorphisms, and are not ambiently isotopic",
+    "definition": "for each complement piece P_v with d_v boundary components, record e(P_v)+d_v e(Sigma_2)=e(P_v)-2d_v",
+    "diffeomorphism_invariance_proof": "a diffeomorphism of pairs permutes complement components and preserves both their Euler characteristics and boundary counts",
+    "name": "cut-and-cap Euler multiset",
+    "recovery_of_r": "r is the multiplicity of 4 (equivalently 14)"
+  },
+  "equivalence_levels": {
+    "A_profile": "same multiset of (n,s) summand types",
+    "B_summands": "after a permutation, corresponding capped summand Lefschetz fibrations are isomorphic",
+    "C_gluing": "Level B plus matching fibered gluing classes modulo summand automorphisms",
+    "D_sectioned_embedded": "a section-preserving fibration automorphism carries the full fiber-sum neck system to the other",
+    "E_ambient_smooth_pair": "an arbitrary diffeomorphism of the total 4-manifold carries the full neck system to the other, with no fibration or section condition",
+    "hierarchy": "D-equivalence implies E-equivalence; therefore proving non-equivalence even at E is stronger than the requested D-level conclusion"
+  },
+  "limits": [
+    "The individual-neck refinement classifies only the necks occurring in the displayed D_(m,r) systems, not arbitrary fiber-sum hypersurfaces in X_m.",
+    "It does not compute gluing double cosets or the full automorphism group.",
+    "It does not prove that the displayed systems exhaust all prime decompositions of X_m.",
+    "It does not assert infinitely many decompositions of one single X; the lower bound grows along X_m.",
+    "The novelty of the exact family remains unconfirmed by authors or specialists."
+  ],
+  "native_gluing": {
+    "double_coset_computation_needed": false,
+    "mapping_class": "identity in Mod(Sigma_2) on every path edge",
+    "reason": "the complement/cap invariant distinguishes the systems before any gluing-map or automorphism-group calculation is required",
+    "section_marking": "identity in the one-pointed marking"
+  },
+  "schema": "huang-hurwitz/geometric-decomposition-audit/v1",
+  "small_m_exhaustive": {
+    "all_pairs_distinguished": true,
+    "cases": [
+      {
+        "all_pairs_distinguished": true,
+        "m": 2,
+        "pair_checks": [
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              15,
+              15
+            ],
+            "left_r": 0,
+            "right_invariant": [
+              3,
+              4,
+              14,
+              15
+            ],
+            "right_r": 1
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              15,
+              15
+            ],
+            "left_r": 0,
+            "right_invariant": [
+              4,
+              4,
+              14,
+              14
+            ],
+            "right_r": 2
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              4,
+              14,
+              15
+            ],
+            "left_r": 1,
+            "right_invariant": [
+              4,
+              4,
+              14,
+              14
+            ],
+            "right_r": 2
+          }
+        ],
+        "profiles": [
+          {
+            "block_word": [
+              "W1",
+              "W1",
+              "W4",
+              "W4"
+            ],
+            "closed_summand_euler_multiset": [
+              3,
+              3,
+              15,
+              15
+            ],
+            "r": 0,
+            "r_recovered": 0
+          },
+          {
+            "block_word": [
+              "W1",
+              "W2",
+              "W3",
+              "W4"
+            ],
+            "closed_summand_euler_multiset": [
+              3,
+              4,
+              14,
+              15
+            ],
+            "r": 1,
+            "r_recovered": 1
+          },
+          {
+            "block_word": [
+              "W2",
+              "W2",
+              "W3",
+              "W3"
+            ],
+            "closed_summand_euler_multiset": [
+              4,
+              4,
+              14,
+              14
+            ],
+            "r": 2,
+            "r_recovered": 2
+          }
+        ]
+      },
+      {
+        "all_pairs_distinguished": true,
+        "m": 3,
+        "pair_checks": [
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              3,
+              15,
+              15,
+              15
+            ],
+            "left_r": 0,
+            "right_invariant": [
+              3,
+              3,
+              4,
+              14,
+              15,
+              15
+            ],
+            "right_r": 1
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              3,
+              15,
+              15,
+              15
+            ],
+            "left_r": 0,
+            "right_invariant": [
+              3,
+              4,
+              4,
+              14,
+              14,
+              15
+            ],
+            "right_r": 2
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              3,
+              15,
+              15,
+              15
+            ],
+            "left_r": 0,
+            "right_invariant": [
+              4,
+              4,
+              4,
+              14,
+              14,
+              14
+            ],
+            "right_r": 3
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              4,
+              14,
+              15,
+              15
+            ],
+            "left_r": 1,
+            "right_invariant": [
+              3,
+              4,
+              4,
+              14,
+              14,
+              15
+            ],
+            "right_r": 2
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              4,
+              14,
+              15,
+              15
+            ],
+            "left_r": 1,
+            "right_invariant": [
+              4,
+              4,
+              4,
+              14,
+              14,
+              14
+            ],
+            "right_r": 3
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              4,
+              4,
+              14,
+              14,
+              15
+            ],
+            "left_r": 2,
+            "right_invariant": [
+              4,
+              4,
+              4,
+              14,
+              14,
+              14
+            ],
+            "right_r": 3
+          }
+        ],
+        "profiles": [
+          {
+            "block_word": [
+              "W1",
+              "W1",
+              "W1",
+              "W4",
+              "W4",
+              "W4"
+            ],
+            "closed_summand_euler_multiset": [
+              3,
+              3,
+              3,
+              15,
+              15,
+              15
+            ],
+            "r": 0,
+            "r_recovered": 0
+          },
+          {
+            "block_word": [
+              "W1",
+              "W1",
+              "W2",
+              "W3",
+              "W4",
+              "W4"
+            ],
+            "closed_summand_euler_multiset": [
+              3,
+              3,
+              4,
+              14,
+              15,
+              15
+            ],
+            "r": 1,
+            "r_recovered": 1
+          },
+          {
+            "block_word": [
+              "W1",
+              "W2",
+              "W2",
+              "W3",
+              "W3",
+              "W4"
+            ],
+            "closed_summand_euler_multiset": [
+              3,
+              4,
+              4,
+              14,
+              14,
+              15
+            ],
+            "r": 2,
+            "r_recovered": 2
+          },
+          {
+            "block_word": [
+              "W2",
+              "W2",
+              "W2",
+              "W3",
+              "W3",
+              "W3"
+            ],
+            "closed_summand_euler_multiset": [
+              4,
+              4,
+              4,
+              14,
+              14,
+              14
+            ],
+            "r": 3,
+            "r_recovered": 3
+          }
+        ]
+      },
+      {
+        "all_pairs_distinguished": true,
+        "m": 4,
+        "pair_checks": [
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              3,
+              3,
+              15,
+              15,
+              15,
+              15
+            ],
+            "left_r": 0,
+            "right_invariant": [
+              3,
+              3,
+              3,
+              4,
+              14,
+              15,
+              15,
+              15
+            ],
+            "right_r": 1
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              3,
+              3,
+              15,
+              15,
+              15,
+              15
+            ],
+            "left_r": 0,
+            "right_invariant": [
+              3,
+              3,
+              4,
+              4,
+              14,
+              14,
+              15,
+              15
+            ],
+            "right_r": 2
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              3,
+              3,
+              15,
+              15,
+              15,
+              15
+            ],
+            "left_r": 0,
+            "right_invariant": [
+              3,
+              4,
+              4,
+              4,
+              14,
+              14,
+              14,
+              15
+            ],
+            "right_r": 3
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              3,
+              3,
+              15,
+              15,
+              15,
+              15
+            ],
+            "left_r": 0,
+            "right_invariant": [
+              4,
+              4,
+              4,
+              4,
+              14,
+              14,
+              14,
+              14
+            ],
+            "right_r": 4
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              3,
+              4,
+              14,
+              15,
+              15,
+              15
+            ],
+            "left_r": 1,
+            "right_invariant": [
+              3,
+              3,
+              4,
+              4,
+              14,
+              14,
+              15,
+              15
+            ],
+            "right_r": 2
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              3,
+              4,
+              14,
+              15,
+              15,
+              15
+            ],
+            "left_r": 1,
+            "right_invariant": [
+              3,
+              4,
+              4,
+              4,
+              14,
+              14,
+              14,
+              15
+            ],
+            "right_r": 3
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              3,
+              4,
+              14,
+              15,
+              15,
+              15
+            ],
+            "left_r": 1,
+            "right_invariant": [
+              4,
+              4,
+              4,
+              4,
+              14,
+              14,
+              14,
+              14
+            ],
+            "right_r": 4
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              4,
+              4,
+              14,
+              14,
+              15,
+              15
+            ],
+            "left_r": 2,
+            "right_invariant": [
+              3,
+              4,
+              4,
+              4,
+              14,
+              14,
+              14,
+              15
+            ],
+            "right_r": 3
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              3,
+              4,
+              4,
+              14,
+              14,
+              15,
+              15
+            ],
+            "left_r": 2,
+            "right_invariant": [
+              4,
+              4,
+              4,
+              4,
+              14,
+              14,
+              14,
+              14
+            ],
+            "right_r": 4
+          },
+          {
+            "distinguished": true,
+            "left_invariant": [
+              3,
+              4,
+              4,
+              4,
+              14,
+              14,
+              14,
+              15
+            ],
+            "left_r": 3,
+            "right_invariant": [
+              4,
+              4,
+              4,
+              4,
+              14,
+              14,
+              14,
+              14
+            ],
+            "right_r": 4
+          }
+        ],
+        "profiles": [
+          {
+            "block_word": [
+              "W1",
+              "W1",
+              "W1",
+              "W1",
+              "W4",
+              "W4",
+              "W4",
+              "W4"
+            ],
+            "closed_summand_euler_multiset": [
+              3,
+              3,
+              3,
+              3,
+              15,
+              15,
+              15,
+              15
+            ],
+            "r": 0,
+            "r_recovered": 0
+          },
+          {
+            "block_word": [
+              "W1",
+              "W1",
+              "W1",
+              "W2",
+              "W3",
+              "W4",
+              "W4",
+              "W4"
+            ],
+            "closed_summand_euler_multiset": [
+              3,
+              3,
+              3,
+              4,
+              14,
+              15,
+              15,
+              15
+            ],
+            "r": 1,
+            "r_recovered": 1
+          },
+          {
+            "block_word": [
+              "W1",
+              "W1",
+              "W2",
+              "W2",
+              "W3",
+              "W3",
+              "W4",
+              "W4"
+            ],
+            "closed_summand_euler_multiset": [
+              3,
+              3,
+              4,
+              4,
+              14,
+              14,
+              15,
+              15
+            ],
+            "r": 2,
+            "r_recovered": 2
+          },
+          {
+            "block_word": [
+              "W1",
+              "W2",
+              "W2",
+              "W2",
+              "W3",
+              "W3",
+              "W3",
+              "W4"
+            ],
+            "closed_summand_euler_multiset": [
+              3,
+              4,
+              4,
+              4,
+              14,
+              14,
+              14,
+              15
+            ],
+            "r": 3,
+            "r_recovered": 3
+          },
+          {
+            "block_word": [
+              "W2",
+              "W2",
+              "W2",
+              "W2",
+              "W3",
+              "W3",
+              "W3",
+              "W3"
+            ],
+            "closed_summand_euler_multiset": [
+              4,
+              4,
+              4,
+              4,
+              14,
+              14,
+              14,
+              14
+            ],
+            "r": 4,
+            "r_recovered": 4
+          }
+        ]
+      }
+    ],
+    "profiles_checked": 12,
+    "role": "bounded falsification of the formulas; not the general proof",
+    "scope": {
+      "max_m": 4,
+      "min_m": 2
+    },
+    "unordered_pairs_checked": 19
+  },
+  "source_lock": {
+    "Baykur_Korkmaz": "https://arxiv.org/abs/1510.00089v2",
+    "factorization_correspondence": "Baykur--Hayano, arXiv:1504.03051v2, Theorems 1.1 and 3.1",
+    "fiber_sum_definition_and_indecomposability": "Baykur--Korkmaz Section 2 and Proposition 9",
+    "input_words": "source-locked by search/w_block_classification_audit.json"
+  },
+  "stretch_goal": {
+    "all_prime_decompositions_classified": false,
+    "forbidden_upgrade": "do not claim #Dec(X_m)=m+1",
+    "missing_for_equality": "a theorem forcing every prime fiber-sum cut system in X_m to arise from the displayed W-block systems",
+    "proved_statement": "the displayed D_(m,r) systems give at least m+1 ambient-diffeomorphism orbits"
+  },
+  "summands": [
+    {
+      "c1_squared": -3,
+      "critical_points": 7,
+      "euler_characteristic": 3,
+      "fundamental_group": "Z^2",
+      "indecomposability_basis": "Baykur--Korkmaz Proposition 9",
+      "indecomposable": true,
+      "label": "W1",
+      "nonseparating": 4,
+      "section_square": -1,
+      "separating": 3,
+      "signature": -3,
+      "total_space": "(S^2 x T^2) # 3 CPbar^2",
+      "total_space_status": "diffeomorphic"
+    },
+    {
+      "c1_squared": -4,
+      "critical_points": 8,
+      "euler_characteristic": 4,
+      "fundamental_group": "Z^2",
+      "indecomposability_basis": "Baykur--Korkmaz Proposition 9",
+      "indecomposable": true,
+      "label": "W2",
+      "nonseparating": 6,
+      "section_square": -1,
+      "separating": 2,
+      "signature": -4,
+      "total_space": "(S^2 x T^2) # 4 CPbar^2",
+      "total_space_status": "diffeomorphic"
+    },
+    {
+      "c1_squared": -2,
+      "critical_points": 18,
+      "euler_characteristic": 14,
+      "fundamental_group": "Z/2",
+      "indecomposability_basis": "no proper type split satisfies all three necessary conditions in Baykur--Korkmaz Lemma 5",
+      "indecomposable": true,
+      "label": "W3",
+      "nonseparating": 16,
+      "section_square": -1,
+      "separating": 2,
+      "signature": -10,
+      "total_space": "Enriques surface # 2 CPbar^2",
+      "total_space_status": "homeomorphic"
+    },
+    {
+      "c1_squared": -3,
+      "critical_points": 19,
+      "euler_characteristic": 15,
+      "fundamental_group": "1",
+      "indecomposability_basis": "Baykur--Korkmaz Proposition 9",
+      "indecomposable": true,
+      "label": "W4",
+      "nonseparating": 18,
+      "section_square": -1,
+      "separating": 1,
+      "signature": -11,
+      "total_space": "CP^2 # 12 CPbar^2",
+      "total_space_status": "diffeomorphic"
+    }
+  ],
+  "theorem": {
+    "decomposition_count_lower_bound": "d_emb(X_m,f_m,S_m)>=m+1",
+    "fibration_type": [
+      "22m",
+      "4m"
+    ],
+    "section_square": "S_m^2=-2m",
+    "statement": "For every m>=1, one fixed sectioned genus-2 Lefschetz fibration (X_m,f_m,S_m) contains m+1 iterated fiber-sum neck systems into 2m indecomposable summands, and no diffeomorphism of X_m carries the full r-system to the r'-system for r!=r'.",
+    "symplectic_kodaira_dimension": "2",
+    "total_c1_squared": "10m-8",
+    "total_euler": "26m-4",
+    "total_fundamental_group": "1",
+    "total_signature": "-14m",
+    "unboundedness": "sup d_emb(X,f,S)=infinity"
+  }
+}

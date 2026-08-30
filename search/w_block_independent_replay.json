@@ -1,0 +1,203 @@
+{
+  "certificates": {
+    "actual_closed_77": {
+      "certificate_sha256": "7d0a9b21d18d0aa478dd89af6fceea8fd8c829db8573642c3b1da1cd73e1ee59",
+      "every_local_move_checked": true,
+      "every_recorded_state_checked": true,
+      "every_step_product_checked": true,
+      "final_endpoint_checked": true,
+      "forward_hurwitz": 72,
+      "group": {
+        "chain_classes": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            -1,
+            0
+          ]
+        ],
+        "generators": "right Dehn twists t_1,...,t_5",
+        "homology_action": "x->x+(c.x)c",
+        "homology_basis": [
+          "a1",
+          "b1",
+          "a2",
+          "b2"
+        ],
+        "kernel_detection": "hyperelliptic involution acts as -I",
+        "kind": "faithful_hyperelliptic_genus2",
+        "sphere_component": {
+          "equality": "flipper Encoding equality by key-curve images",
+          "flipper_version": "0.15.6",
+          "kind": "flipper_sphere_braid",
+          "multiplication": "(left*right)(curve)=left(right(curve))",
+          "positive_letter": "inverse of flipper encode_halftwist(+1)",
+          "punctures": 6,
+          "surface": "SB_6"
+        }
+      },
+      "inverse_hurwitz": 5,
+      "operation_count": 77,
+      "title": "Capped actual genus-2 W4 W1 to W2 W3"
+    },
+    "published_77_universal": {
+      "certificate_sha256": "9cde13d6b078ee10369a454e58364b88dc29730def688ccd9f4d8e141c65c60d",
+      "every_local_move_checked": true,
+      "every_recorded_state_checked": true,
+      "every_step_product_checked": true,
+      "final_endpoint_checked": true,
+      "forward_hurwitz": 72,
+      "group": {
+        "equality": "literal equality of unique reduced normal forms",
+        "generators": [
+          "r_1",
+          "r_2",
+          "r_3",
+          "r_4",
+          "r_5",
+          "r_6",
+          "r_7",
+          "p_1",
+          "p_2",
+          "p_3",
+          "p_4",
+          "p_5",
+          "q",
+          "x",
+          "e_1",
+          "e_2",
+          "e_3",
+          "e_4",
+          "e_5",
+          "e_6",
+          "e_7",
+          "e_8",
+          "e_9",
+          "e_10",
+          "e_11"
+        ],
+        "kind": "exact_free_group",
+        "normal_form": "freely reduced signed generator word",
+        "presentation": "<r_1,...,r_7,p_1,...,p_5,q,x,e_1,...,e_12 | e_1...e_12=x>; eliminate e_12 to obtain the displayed free group",
+        "rank": 25
+      },
+      "inverse_hurwitz": 5,
+      "operation_count": 77,
+      "title": "Baykur-Korkmaz W_4 W_1 to W_2 W_3 by substitution transport"
+    },
+    "stress": {
+      "certificate_sha256": "b37acbe759880dd12f1cc7e019009231b27bfe5655862f82ea3a6916b13f903b",
+      "every_local_move_checked": true,
+      "every_recorded_state_checked": true,
+      "every_step_product_checked": true,
+      "final_endpoint_checked": true,
+      "forward_hurwitz": 144,
+      "group": {
+        "central_generator": "z",
+        "equality": "literal equality of unique F_n times Z normal forms",
+        "free_generators": [
+          "p_1",
+          "p_2",
+          "p_3",
+          "p_4",
+          "p_5",
+          "x",
+          "r_1",
+          "r_2",
+          "r_3",
+          "r_4",
+          "r_5",
+          "r_6",
+          "e_1",
+          "e_2",
+          "e_3",
+          "e_4",
+          "e_5",
+          "e_6",
+          "e_7",
+          "e_8",
+          "e_9",
+          "e_10",
+          "e_11"
+        ],
+        "free_rank": 23,
+        "kind": "exact_free_group_times_central_Z",
+        "normal_form": "freely reduced word followed by z^k",
+        "presentation": "universal presentation with product(W_1)=product(W_2)=z, product(E)=x, and central z; eliminate q, r_7, and e_12 to obtain F_23 x Z"
+      },
+      "inverse_hurwitz": 786,
+      "operation_count": 930,
+      "title": "W1^2 W2 W4^2 -> W2^3 W3^2"
+    },
+    "three_summand": {
+      "certificate_sha256": "007fab6766231ca2809d319068346c1bcee9d74b5ca9457439d6d23c22fd9a75",
+      "every_local_move_checked": true,
+      "every_recorded_state_checked": true,
+      "every_step_product_checked": true,
+      "final_endpoint_checked": true,
+      "forward_hurwitz": 72,
+      "group": {
+        "central_generator": "z",
+        "equality": "literal equality of unique F_n times Z normal forms",
+        "free_generators": [
+          "p_1",
+          "p_2",
+          "p_3",
+          "p_4",
+          "p_5",
+          "x",
+          "r_1",
+          "r_2",
+          "r_3",
+          "r_4",
+          "r_5",
+          "r_6",
+          "e_1",
+          "e_2",
+          "e_3",
+          "e_4",
+          "e_5",
+          "e_6",
+          "e_7",
+          "e_8",
+          "e_9",
+          "e_10",
+          "e_11"
+        ],
+        "free_rank": 23,
+        "kind": "exact_free_group_times_central_Z",
+        "normal_form": "freely reduced word followed by z^k",
+        "presentation": "universal presentation with product(W_1)=product(W_2)=z, product(E)=x, and central z; eliminate q, r_7, and e_12 to obtain F_23 x Z"
+      },
+      "inverse_hurwitz": 194,
+      "operation_count": 266,
+      "title": "W1 W2 W4 -> W2^2 W3"
+    }
+  },
+  "checker": "direct Factorization.forward_hurwitz/inverse_hurwitz; does not call replay_certificate or any search routine",
+  "schema": "huang-hurwitz/w-block-independent-replay/v1"
+}

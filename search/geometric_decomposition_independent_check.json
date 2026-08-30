@@ -1,0 +1,10 @@
+{
+  "all_pairs_distinguished": true,
+  "audit_sha256": "1705222deebb6aa0d89ceb0f03ad842c842e422fa967c351a20115f142c6ca86",
+  "checker": "direct integer reconstruction of every r-profile and every unordered pair; does not call d_linear_cut_system or small_m_exhaustive_audit",
+  "every_pair_checked": true,
+  "every_profile_reconstructed": true,
+  "profiles_checked": 12,
+  "schema": "huang-hurwitz/geometric-decomposition-independent-check/v1",
+  "unordered_pairs_checked": 19
+}
