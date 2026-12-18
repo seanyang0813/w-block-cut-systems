@@ -95,8 +95,15 @@ Only the type and Euler data are needed for the complete-system theorem.
 
 ## 4. Fiber-sum indecomposability
 
-For every nontrivial genus-two Lefschetz fibration of type \((n,s)\),
-Baykur--Korkmaz Lemma 5 gives
+All four factorizations \(W_1,\ldots,W_4\) consist solely of twists about
+essential curves on \(\Sigma_2\), so the resulting Lefschetz fibrations are
+relatively minimal (no fiber contains a sphere of square \(-1\)). Moreover,
+relative minimality is inherited by fiber-sum summands: any \((-1)\)-sphere
+contained in a fiber of a summand can be moved off the regular fiber along
+which the sum is taken and therefore persists in the total space.
+
+For every nontrivial relatively minimal genus-two Lefschetz fibration of type
+\((n,s)\), Baykur--Korkmaz Lemma 5 gives
 
 \[
 n+2s\equiv0\pmod {10},\qquad
