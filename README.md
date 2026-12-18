@@ -107,12 +107,37 @@ obstruction. See [the stabilization boundary](docs/05_stabilization_boundary.md)
 
 ## Read the proof
 
+0. **[Key discovery, topological meaning, and literature context](docs/00_KEY_DISCOVERY.md)**
 1. [Definitions and equivalence relation](docs/01_definitions.md)
 2. [Source-locked W-blocks and indecomposability](docs/02_W_blocks.md)
 3. [Equal-product shuttle and same-fibration proof](docs/03_same_fibration_proof.md)
 4. [Embedded-system invariant](docs/04_embedded_system_invariant.md)
 5. [Prior-art and stabilization boundary](docs/05_stabilization_boundary.md)
-6. [Conventions and evidence scope](docs/MATHEMATICAL_SPEC.md)
+6. [Dual-tree exponential nonuniqueness and all-\(m\) individual-neck classification](docs/06_dual_tree_exponential_nonuniqueness.md)
+7. [Conventions and evidence scope](docs/MATHEMATICAL_SPEC.md)
+
+## Dual-tree exponential refinement and all-\(m\) neck orbits
+
+Replacing the capped Euler multiset \(\mathcal E_2(\mathcal Y)\) by the full
+vertex-weighted dual tree \(\mathcal T_2(\mathcal Y)\) (invariant under
+arbitrary \(\operatorname{Diff}(X_m)\)) and realizing arbitrary labeled trees by
+inductive central-block leaf attachment upgrades the lower bound on
+\(d_{\mathrm{emb}}(X_m,f_m,S_m)\) from \(m+1\) to
+
+\[
+d_{\mathrm{emb}}(X_m,f_m,S_m)
+\ge
+\frac{(2m)^{2m-2}\binom{2m}{m}}{(m!)^2}
+\sim
+\frac{(16e^2)^m}{8\pi^{3/2}m^{7/2}},
+\]
+
+with exact small values \(2, 28, 820\) for \(m=1,2,3\) (even at a fixed
+summand profile and fixed interface count \(2m-1\)). See
+[`docs/06_dual_tree_exponential_nonuniqueness.md`](docs/06_dual_tree_exponential_nonuniqueness.md)
+and [`src/huang_hurwitz/dual_tree.py`](src/huang_hurwitz/dual_tree.py), which
+also closes the all-\(m\) proof of the \((m+1)^2-2\) individual-neck orbit
+count for \(D_{m,r}\).
 
 ## Reproduce the checks
 
@@ -153,6 +178,17 @@ check, not the proof of the infinite classification theorem.
 
 - `Huang/CertificateKernel.lean` proves abstract product preservation for
   elementary Hurwitz replay.
+- `Huang/BlockShuttle.lean` proves that `PureHurwitzEquiv` is an equivalence
+  relation and concatenation congruence, proves the full-twist identity, and
+  proves the universal equal-product block-shuttle theorem
+  `U ++ P ++ V ~_H V ++ P ++ U` and central-block insertion slide.
+- `Huang/WBlockClassification.lean` derives `W4 W1 ~_H W2 W3` from the
+  universal shuttle and proves the full infinite literal W-block classification
+  theorem `W(A) ~_H W(B) ↔ (k,n,s)(A) = (k,n,s)(B)`.
+- `Huang/TopologicalInvariants.lean` proves Lemma 5 indecomposability of
+  `W1..W4`, exact `m=1` prime-profile exhaustiveness, genus-2 `κ=1` type
+  rigidity, the all-`m` individual-neck collision iff theorem and orbit count
+  `(m+1)^2 - 2`, Vandermonde's identity, and the orbit-stabilizer lower bound.
 - `Huang/Generated/SubstitutionTransport.lean` computes the specialized
   77-move replay in a free group.
 - `Huang/WBlockFamily.lean` proves the primitive integer-kernel calculation.

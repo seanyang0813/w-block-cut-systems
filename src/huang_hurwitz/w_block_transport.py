@@ -321,15 +321,25 @@ def block_word_to_factorization(
     return Factorization(tuple(factors))
 
 
+def _validate_int(name: str, value: int) -> None:
+    if not isinstance(value, int) or isinstance(value, bool):
+        raise ValueError(f"{name} must be an integer")
+
+
 def family_formula_word(a: int, b: int, c: int, r: int) -> tuple[int, ...]:
     """Return `W1^(a-r) W2^(b+r) W3^r W4^(c-r)` as symbols."""
 
     _validate_nonnegative("a", a)
-    _validate_nonnegative("b", b)
+    _validate_int("b", b)
     _validate_nonnegative("c", c)
     _validate_nonnegative("r", r)
-    if r > min(a, c):
-        raise ValueError("r <= min(a,c) is required")
+    r_min = max(0, -b)
+    r_max = min(a, c)
+    if not r_min <= r <= r_max:
+        raise ValueError(
+            f"max(0, -b) <= r <= min(a, c) is required (got r={r}, "
+            f"valid interval [{r_min}, {r_max}])"
+        )
     return (
         (W1_LABEL,) * (a - r)
         + (W2_LABEL,) * (b + r)
@@ -415,15 +425,13 @@ def local_epx_to_xep_certificate() -> dict[str, Any]:
     from .substitution_transport import local_instance
 
     instance = local_instance()
-    # Build E P x explicitly from the same presentation used by local_instance().
-    # In that model we have names: R(7), E(12), P(5), x, q.
+    # local_instance().model has 25 generators: R(1..7), P(8..12), q(13), x(14), E_prefix(15..25).
     model = instance.model
-    factors = tuple(model.generator(i) for i in range(1, 29))
-    e = factors[7:19]
-    p = factors[19:24]
-    x = factors[24]
-    source = Factorization(tuple(e + p + (x,)))
-    target = Factorization(tuple((x,) + p + tuple(e)))
+    e = instance.expansion.factors
+    p = tuple(model.generator(i) for i in range(8, 13))
+    x = instance.common_factor
+    source = Factorization(e + p + (x,))
+    target = Factorization((x,) + p + e)
     builder = CertificateBuilder(
         source,
         model,
@@ -801,14 +809,22 @@ def w_family_family_certificate(
     """
 
     _validate_nonnegative("a", a)
-    _validate_nonnegative("b", b)
+    _validate_int("b", b)
     _validate_nonnegative("c", c)
     _validate_nonnegative("r", r)
     _validate_nonnegative("r_target", r_target)
-    if r > min(a, c):
-        raise ValueError("r <= min(a,c) is required")
-    if r_target > min(a, c):
-        raise ValueError("r_target <= min(a,c) is required")
+    r_min = max(0, -b)
+    r_max = min(a, c)
+    if not r_min <= r <= r_max:
+        raise ValueError(
+            f"max(0, -b) <= r <= min(a, c) is required (got r={r}, "
+            f"valid interval [{r_min}, {r_max}])"
+        )
+    if not r_min <= r_target <= r_max:
+        raise ValueError(
+            f"max(0, -b) <= r_target <= min(a, c) is required "
+            f"(got r_target={r_target}, valid interval [{r_min}, {r_max}])"
+        )
     source_word = family_formula_word(a, b, c, r)
     target_word = family_formula_word(a, b, c, r_target)
     certificate = w_block_equivalence_certificate(

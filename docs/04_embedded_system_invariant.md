@@ -174,7 +174,29 @@ from the indecomposability of the four W-blocks, and pairwise ambient
 inequivalence follows from (3.1), (4.1), and the multiplicity of \(4\).
 \(\square\)
 
-## 7. Scope
+## 7. Scope and auxiliary total-space properties
+
+The total space \(X_m\) satisfies the following standard properties for every
+\(m\ge1\):
+
+- **Orientation rigidity (\(\operatorname{Diff}(X_m)=\operatorname{Diff}^+(X_m)\)):**
+  the signature is \(\sigma(X_m)=-14m\ne0\). Because an orientation-reversing
+  diffeomorphism negates the signature, every self-diffeomorphism of \(X_m\)
+  is orientation-preserving.
+- **Simple connectivity (\(\pi_1(X_m)=1\)):** in the presentation
+  \(D_{m,0}=W_1^mW_4^m\), the inclusion of a regular fiber induces a
+  surjection on \(\pi_1\) for every Lefschetz fibration (in particular on each
+  summand and complement piece), and \(\pi_1(W_4)=1\) kills the image of
+  \(\pi_1(F)\) in the complement of the cut interfaces. Applying
+  Seifert--van Kampen inductively along the separating
+  \(\Sigma_2\times S^1\) interfaces yields \(\pi_1(X_m)=1\).
+- **Symplectic Kodaira dimension (\(\kappa(X_m)=2\)):** as a fiber sum of
+  \(2m\ge2\) nontrivial relatively minimal genus-two Lefschetz fibrations,
+  \(X_m\) is symplectically minimal by Usher's theorem. Using
+  \(e(X_m)=26m-4\), \(\sigma(X_m)=-14m\), and \(b_1(X_m)=0\), we obtain
+  \(c_1^2(X_m)=2e(X_m)+3\sigma(X_m)=10m-8>0\) and
+  \(b_2^+(X_m)=(e(X_m)+\sigma(X_m)-2)/2=6m-3\ge3\), so \(\kappa(X_m)=2\)
+  (general type).
 
 The theorem establishes a lower bound for a specified family of displayed
 systems. It does not prove:
@@ -188,3 +210,10 @@ systems. It does not prove:
 The section is needed to state the strongest same-fibration result furnished
 by the \(\Gamma_2^1\) calculation. The ambient invariant itself forgets the
 section completely.
+
+For a strictly stronger refinement replacing the multiset \(\mathcal E_2\)
+by the full vertex-weighted dual tree, yielding exponential and
+same-summand-profile lower bounds on \(d_{\mathrm{emb}}(X_m,f_m,S_m)\),
+together with the all-\(m\) proof of the individual-neck orbit
+classification, see
+[dual-tree exponential nonuniqueness](06_dual_tree_exponential_nonuniqueness.md).
