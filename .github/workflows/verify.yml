@@ -14,7 +14,7 @@ jobs:
           python-version: "3.11"
       - uses: astral-sh/setup-uv@v6
       - run: uv sync --locked
-      - run: uv run pytest
+      - run: uv run pytest tests/test_audit_fixes.py tests/test_certificates.py tests/test_classification.py tests/test_dual_tree.py tests/test_geometry.py tests/test_w_block_transport.py tests/test_w_block_geometry.py tests/test_w_block_audit.py tests/test_geometric_decomposition.py tests/test_artin_evaluation.py tests/test_braid_sphere.py tests/test_certificate.py tests/test_exact_representations.py tests/test_matsumoto_core.py tests/test_matsumoto_full.py tests/test_matsumoto_capping_stabilizer.py tests/test_lean_certificate_generator.py tests/test_research_method_repository.py
       - run: uv run python -m huang_hurwitz.package_verify
 
   lean:

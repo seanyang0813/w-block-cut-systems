@@ -1,0 +1,18 @@
+{
+  "different_valid_dual_accepted": true,
+  "lifting_solver_imported": false,
+  "negative_controls_passed": 12,
+  "result": {
+    "coefficient_gradient_zero": true,
+    "conclusion": "no mod9 paired marked lift of THIS prescribed mod3 map",
+    "dual_support_size": 250,
+    "equations_checked": 5576,
+    "full_section_projection_retained": true,
+    "native_boundary_and_all_deck_labels_retained": true,
+    "producer_coefficient_rank_recomputed": false,
+    "weighted_rhs": 1
+  },
+  "schema": "matsumoto-section-mod9-parent-obstruction-replay/v1",
+  "scope": "one parent only; NOT all maps, integral descent or geometry",
+  "shared_earlier_exact_source_primitives": true
+}

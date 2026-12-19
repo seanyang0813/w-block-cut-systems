@@ -1,0 +1,631 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,enumitem,microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\usepackage{needspace}
+\hypersetup{pdftitle={Boundary-relative comparison of two Matsumoto fiber sums},
+pdfauthor={Research manuscript for specialist review},
+pdfsubject={Source-dependent relative comparison and section-sensitive finite algebra}}
+\setlist{nosep,leftmargin=*}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{inputclaim}[theorem]{Standing input}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Lam}{\Lambda}
+\newcommand{\TOP}{\mathrm{TOP}}
+\newcommand{\DIFF}{\mathrm{DIFF}}
+\newcommand{\Id}{\operatorname{id}}
+\title{Boundary-relative comparison of two Matsumoto fiber sums\\
+\large Relative topology and section-marked algebra}
+\author{Research manuscript for specialist review}
+\date{22 October 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We assemble a boundary-relative comparison for a specific pair of
+two-Matsumoto disk fibrations with fundamental group $C_3\times C_3$.
+Under explicit source-to-handle and encoded-data hypotheses, we derive an
+integral relative-two-type comparison and then a boundary-identity homotopy equivalence,
+a boundary-identity topological homeomorphism, and a boundary-fixed
+diffeomorphism after finitely many interior $S^2\times S^2$ stabilizations.
+We then separate the stronger problem of retaining the canonical section
+disks. An independently replayed finite-field comparison preserves their
+full algebraic marking modulo three, whereas a certified obstruction
+prevents this particular residue map from lifting modulo nine. The latter
+does not obstruct every possible comparison. No unstabilized smooth,
+section-preserving geometric, all-parameter, or novelty claim is made.
+\end{abstract}
+
+\section{The pair, the claim, and the evidence boundary}
+
+Fix the source chart of the five-chain $c_1,\ldots,c_5$ on the
+one-boundary genus-two surface, and write $i=t_{c_i}$. A bar denotes
+an inverse. The Matsumoto twists in this chart are
+\[
+b_0=(1234)5(1234)^{-1},\quad
+b_1=\alpha4\alpha^{-1},\quad b_2=\beta3\beta^{-1},\quad
+x=(21)^6,\qquad \alpha=1123,\quad\beta=2112.
+\]
+Thus $b_i=t_{B_i}$, $x=t_c$, and
+$F=(b_0b_1b_2x)^2$ is the source-defined factorization with product
+$t_\delta$; see the Matsumoto lift used in~\cite{BK}. Put
+\[
+g=b_0=12345\bar4\bar3\bar2\bar1,\quad
+\theta=34\bar2\bar3^4,\quad q_0=(12345)^2,
+\qquad h_s=\alpha g^s\theta q_0.
+\]
+Let $Z_s\to D^2$ have the ordered sixteen-factor word
+$(h_s Fh_s^{-1})F$, for $s=0,-3$. Conjugation is explicitly
+$u\mapsto h_suh_s^{-1}$; products act rightmost first. Its one-boundary
+product is $t_\delta^2$. After filling the puncture in the fiber,
+\[
+\partial Z_s=Y=\Sigma_2\times S^1,
+\qquad \pi_1(Z_s)=G=C_3\times C_3.
+\]
+All boundary and deck labels below use the native identification, not an
+unspecified automorphism of $G$. The two pieces have canonical proper
+section disks $D_s$. The comparison theorem does \emph{not} match them.
+In the free surface chart with boundary word
+$\mathcal R=y_1y_2^{-1}y_3y_4^{-1}y_1^{-1}y_2y_3^{-1}y_4$,
+the native quotient sends $(y_1,y_2,y_3,y_4)$ to
+$((0,0),(1,0),(0,1),(1,1))$ and kills the boundary circle.
+The connected boundary cover is $\Sigma_{10}\times S^1$.
+
+The literal geometric source chart is an input to this note, not an
+identification inferred from similar-looking figures. The accompanying
+cellular model has $17$ orbits of two-cells and four orbits of one-cells.
+With $\Lam=\Z[G]$, set
+\[
+M_s=\pi_2(Z_s),\quad
+R=H_2(\widehat Y;\Z),\quad N=H_1(\widehat Y;\Z),\quad j_s:R\to M_s.
+\]
+The abelian ranks of $M_s,R$ are $125,21$. The intersection form $B_s$
+has radical $j_sR$ and unimodular quotient of rank $104$.
+Here $B_s$ is the identity-coefficient form; together with the labelled
+deck action it recovers the full equivariant pairing. All lattice duals
+use the involution $g\mapsto g^{-1}$.
+
+\begin{inputclaim}[Source and encoded comparison data]\label{input}
+The source-to-handle identifications above agree with the integral
+Fox-cellular models and their native boundary maps. The replayable data
+listed in Appendix~\ref{verification} have the following properties.
+\begin{enumerate}[label=(\roman*)]
+\item The rank-$125$ middle lattices have primitive marked radicals
+$j_sR$ and unimodular rank-$104$ quotients. The native modules satisfy
+$R\cong N\cong\Lam^2\oplus\Z^3$. The original fixed quotient is
+$(\Z^8,-9I_8)$.
+\item Put $O=\Z[\zeta]$, $\zeta^2+\zeta+1=0$. The normalized
+quotient has trivial factor $-\tfrac19 I_8$ and four labelled rank-$12$
+Hermitian factors of signature $(2,10)$. Each scaled form $9h$ is
+integral, has determinant $9$ and rank eight modulo $1-\zeta$.
+The normalized saturated radicals agree pointwise in $R\otimes\Q$.
+\item The native paired comparison modulo $81$, the actual integral
+relative cocycles, and the five coefficient-$27$ cone fillings are those
+specified in Section~\ref{arithmetic}. The normalized norm-line
+projections there are integral on the normalized $\Z_3$-lattice, fix the native
+radical, and have unit scaled norm at three. A nondegenerate free
+$\Z_3[G]^8$ summand accounts for the full fixed quotient.
+\end{enumerate}
+\end{inputclaim}
+
+This is a precise source/computational evidence boundary, not the
+existence of the desired integral isometry as an assumption. Independent
+replayers check integer or finite identities; they do not prove that a
+chosen curve encoding is the geometric source chart. All theorems about
+the displayed geometric pieces below are relative to Input~\ref{input}.
+The ordinary arithmetic derivation is included next, rather than left
+as an opaque reference to research reports.
+
+\begin{proposition}[Integral relative-two-type comparison]\label{comparison}
+Under Input~\ref{input}, there is an original $\Lam$-isomorphism
+$L:M_0\to M_{-3}$ such that
+\[
+Lj_0=j_{-3},\qquad L^tB_{-3}L=B_0,\qquad
+L_*\kappa_0^\partial=\kappa_{-3}^\partial.
+\]
+The relative first $k$-classes use the same actual map $Y\to BG$.
+The map exists integrally; no explicit global integer matrix is asserted.
+\end{proposition}
+
+\begin{theorem}[Relative comparison]\label{main}
+Assume Input~\ref{input}. There is an orientation-preserving homotopy
+equivalence $(Z_0,Y)\simeq(Z_{-3},Y)$ restricting to $\Id_Y$, and an
+orientation-preserving $\TOP$ homeomorphism
+\[
+\Psi:Z_0\longrightarrow Z_{-3},\qquad \Psi|_Y=\Id_Y.
+\]
+For some finite $r\geq0$ there is an orientation-preserving diffeomorphism
+\[
+Z_0\mathbin{\#}r(S^2\times S^2)
+\cong Z_{-3}\mathbin{\#}r(S^2\times S^2)
+\]
+which is the identity on a fixed boundary collar. The original smooth
+structures are used at both ends. No bound on $r$, or assertion $r=0$,
+is part of the theorem.
+\end{theorem}
+
+The result concerns this pair only. It is neither an isomorphism of its
+Lefschetz fibrations nor constancy of the original all-parameter Matsumoto
+total spaces. A previously proposed barbell proof of that latter smooth
+claim is withdrawn because its required fixed-proper-disk step is false.
+
+\section{The original-order comparison}\label{arithmetic}
+
+This section proves Proposition~\ref{comparison}. Cohomology of
+$(BG,Y)$ means the mapping-cylinder pair of the fixed map $Y\to BG$.
+The relative classes are those of~\cite{RelativeK}, not just their
+absolute images in $H^3(G;M_s)$.
+
+\subsection{Detection at a proved finite precision}
+The exact augmented cellular head is
+\begin{equation}\label{head}
+0\longrightarrow M_s\longrightarrow\Lam^{17}
+\longrightarrow\Lam^4\longrightarrow\Lam\longrightarrow\Z\longrightarrow0.
+\end{equation}
+The new direct integer replay proves exactness by unit-minor inverses,
+the full rank factorization of the cellular boundary and all nine deck
+actions. Dimension shifting gives
+\[
+H^1(G;M_s)=C_3^2,\qquad H^2(G;M_s)=0,\qquad H^3(G;M_s)=C_9.
+\]
+Homology dimension shifting gives
+$\operatorname{Tor}((M_s)_G)=H_3(G;\Z)=C_3^3$.
+Since the circle acts trivially,
+$H^2(Y;M)=H^2(\Sigma_2;M)\oplus H^1(\Sigma_2;M)$.
+Surface duality identifies the first summand with $M_G$;
+inflation--restriction identifies the torsion of the second with
+$H^1(G;M)=C_3^2$. Hence
+\[
+H^2(Y;M)=\Z^{289}\oplus C_3^5.
+\]
+The relative exact sequence expresses $H^3(BG,Y;M)$ as an extension
+of this group by a subgroup of $C_9$. Its torsion is therefore
+$3$-primary and annihilated by $27$. Reduction of coefficients modulo
+$27$ is injective on that torsion: its kernel is $27H^3$, and a
+multiple $27b$ that is torsion has $b$ torsion and is zero.
+Cover evaluation and rational transfer show that the relative-class
+difference of two actual comparisons with the same native boundary
+map is torsion. Consequently an actual coefficient-$27$ cone filling
+detects integral equality; this does not claim a finite filling lifts.
+
+Let $L_{81}$ denote the saved paired residue matrix and $p_0j_0=1$
+the certified integer boundary left inverse. Set
+\[
+T_0=j_{-3}p_0+L_{81}(1-j_0p_0),\qquad
+T=\tfrac19\sum_{g\in G}\rho_{-3}(g)^{-1}T_0\rho_0(g).
+\]
+Every summand is $T_0$ modulo $81$, so $T$ is an integer equivariant
+map fixing the boundary, agrees with $L_{81}$ modulo nine and is
+invertible over $\Z_3$. Its pairing defect is divisible by nine.
+Its actual integral relative cocycle difference has a replayed
+coefficient-$27$ filling; the detection argument gives
+$T_*\kappa_0^\partial=\kappa_{-3}^\partial$.
+
+\subsection{Pairing repair without losing the relative class}
+The quotient forms are unimodular over $\Z_3$. If $C$ is the
+self-adjoint pairing defect operator, then $C\equiv1\pmod9$ and
+the convergent inverse square root $C^{-1/2}$ gives the quotient
+isometry. Its difference from the identity is $9D$.
+This correction must be lifted through the actual radical extension.
+Choose a $\Z_3$-section $\sigma:K\to M$ and put
+\[
+\mathcal F=\Z_3[G]\otimes_{\Z_3}K,\quad
+i(k)=\sum_g g\otimes g^{-1}k,\quad
+b(g\otimes k)=g\sigma(k).
+\]
+If $\pi:M\to K$, then $\pi bi=9$. Thus $V=1+biD\pi$ fixes
+the radical, induces the desired quotient correction and is invertible.
+The first map in $V-1:M\to\mathcal F\to M$ kills $jR$.
+
+For any free $\Z_3[G]$-module $\mathcal F$, coinduction and the
+torsion-free $H_1(\widehat Y;\Z)$ identify
+$H^3(BG,Y;\mathcal F)$ with $\operatorname{Hom}(R,\mathcal F)$.
+The relative class evaluates to $j$, up to the common sign.
+Hence a map $f:M\to\mathcal F$ with $fj=0$ kills that class.
+The lift $V$ therefore preserves it. We obtain a paired local
+comparison $\ell_3$ with its actual relative class retained.
+
+\subsection{Normalization, determinants and descent}
+The normalization and conductor are
+\[
+\Gamma=\Z\oplus O^4,\qquad
+\mathfrak f=9\Z\oplus((1-\zeta)^3O)^4.
+\]
+Fourier inversion gives the isolated component conditions $9\mid n$
+and $2a-b\equiv-a-b\equiv-a+2b\equiv0\pmod9$ for $a+b\zeta$.
+These give the stated conductor. The original lattice is exactly
+the inverse image of
+$M_s/\mathfrak f\Gamma M_s$ in $\Gamma M_s/\mathfrak f\Gamma M_s$.
+Split normalized modules only at their \emph{saturated} radicals;
+normalization does not preserve primitivity of $\Gamma jR$.
+
+The four labelled normalized Hermitian pairs are globally isometric.
+Here are the arithmetic inputs to that assertion. At three the
+scaled forms have a unimodular rank-eight Jordan part and two
+$(1-\zeta)$-modular hyperbolic planes; away from three they are
+self-dual, including at two. Local Hermitian classification and
+the signatures put them in a common genus. The Eisenstein class
+group is trivial. Kirschmer's determinant formula~\cite{KirschmerDet}
+leaves at most one ramified $C_2$ factor, and the global norm-one
+unit $-1$ surjects onto it. There is one special genus; indefiniteness
+and special-unitary strong approximation make it one isometry class.
+Combining those four maps, the trivial factor and identity on the
+common saturated radical gives a global normalized map $\Phi$.
+
+The fixed-quotient actions of $\Phi_3$ and $\ell_3$ can be matched.
+On the free $\Z_3[G]^8$ summand, augmentation onto its orthogonal
+group is surjective: for a constant lifted target $P$, the defect
+$H^{-1}P^*HP-1$ lies in the augmentation ideal, whose powers tend
+to zero. Its inverse square root repairs $P$ without changing its
+augmentation. The resulting correction factors through the free
+summand with first map killing the radical, so it retains the
+relative class. Keep the fixed action matched henceforth.
+
+On each target Hermitian factor take the actual normalized $3$-integral
+norm-line projection $P_i$. Put
+\[
+q_{i,\eta}=1+(\eta-1)P_i,\qquad
+\eta_0=\frac{-5+3\zeta}{7}
+=\frac{1+3\tau}{1-3\tau},\quad\tau=1+2\zeta.
+\]
+The four saved actual cone fillings show that $q_{i,\eta_0}$ fixes
+$\kappa^\partial$. Cayley parametrization
+$\eta(t)=(1+t\tau)/(1-t\tau)$ identifies the principal norm-one
+units with $t\in3\Z_3$. Tripling sends
+$t$ to $3t(1-t^2)/(1-9t^2)$ and raises its valuation by one.
+Thus $\eta_0$ topologically generates this group. Continuity and
+coefficient-$27$ detection extend invariance to every such $q_{i,\eta}$.
+
+Now $h=\ell_3\Phi_3^{-1}$ fixes the saturated radical and trivial
+quotient. Norm-one unit residues modulo $(1-\zeta)^3$ are exactly
+the six roots $\mu_6$. Multiplying $h$ by suitable principal
+$q_{i,\eta}$ makes its four determinants global roots, without
+altering the relative class or conductor reduction. Approximate
+the resulting map in the \emph{special} unitary groups and additive
+radical shears at depth $27\mathfrak f$, using~\cite[Theorem 5.1.3]{Kirschmer}.
+Include two and every denominator prime in the integrality conditions;
+retain the fixed quotient action exactly. This gives a global normalized
+map with the same action modulo $27\mathfrak f$.
+The conductor inverse images descend it to an original integer paired
+isomorphism $L$. Its class difference from the corrected $\ell_3$ is
+torsion and zero modulo $27$, hence zero over $\Z_3$ and integrally.
+This proves Proposition~\ref{comparison}. It is an existence argument,
+not a lift of a prescribed $81$-point to an integer matrix. No
+arbitrary-depth approximation for the full unitary group is used.
+
+\Needspace{13\baselineskip}
+\section{The even-transport bridge}
+
+The algebraic reason a remaining even secondary obstruction can be removed
+is useful independently of the source coefficients.
+
+\begin{lemma}[Cohomological transport]\label{transport}
+Use the boundary two-type setup of~\cite{CK}.
+Let $Y$ be a closed oriented three-manifold with a surjection to a finite
+group $G$, with $H_1(\widehat Y;\Z)$ free abelian. Let $c:Y\to B$ map
+to a two-type inducing this quotient, and write $M=\pi_2(B)$. If
+$H^2(G;M)=0$, every sesquilinear form on $H^2(Y;\Lam)$ is realized by a
+primary-preserving boundary homotopy in the sense of
+Conway--Kasprowski's secondary-obstruction construction. Its secondary
+change is the symmetrization of that form.
+\end{lemma}
+
+\begin{proof}
+Write $N=H_1(\widehat Y;\Z)$, $R=H_2(\widehat Y;\Z)$,
+$S=H^2(Y;\Lam)$ and $p:S\to N$ for boundary duality. Finite-group
+ring duality on integral lattices is integral duality: taking the identity
+coefficient identifies $\operatorname{Hom}_{\Lam}(A,\Lam)$ with
+$\operatorname{Hom}_{\Z}(A,\Z)$. Since $N$ is free abelian, evaluation
+gives $e_Y:S\cong R^*$, and $R\cong R^{**}$.
+
+A proposed sesquilinear form $q$ determines $\varphi:S\to N^*$ by
+$q(a,b)=\overline{\varphi(b)(p(a))}$, with the source's duality convention.
+Reflexivity yields $\psi:N\to R$ with
+$\psi^*=\varphi e_Y^{-1}$. Put $u=j\psi:N\to M$, where $j=c_*$.
+The low-degree covering sequence contains
+\[
+H^1(Y;M)\longrightarrow\operatorname{Hom}_{\Lam}(N,M)
+\longrightarrow H^2(G;M)=0.
+\]
+Thus $u$ is the evaluation of an integral class $\eta\in H^1(Y;M)$.
+Crossing with the relative circle class and applying Proposition C.1
+of~\cite{CK} gives a map $H:Y\times S^1\to B$, equal to $c$ on
+$Y\times\{1\}$, inducing
+\[
+H_*(r,n)=j(r)+u(n)\quad\text{on }R\oplus N.
+\]
+The additional circle is trivial on $\pi_1$. Proposition C.1 needs a
+cofibration and a two-type target, not a $\pi_1$-isomorphism.
+
+Naturality of evaluation gives $\varphi'_H=u^*e_B=\varphi c^*$.
+In the conventions of~\cite[Construction 9.22]{CK}, this realizes $q$;
+Propositions 9.21 and 9.23 give primary preservation and secondary
+translation by $q+q^*$. Homotopy extension gives a self-equivalence
+absolutely homotopic to the identity, but not necessarily homotopic to it
+relative to $Y$. That distinction permits the secondary change.
+\end{proof}
+
+For the actual source pair, the augmented cellular sequence is exact:
+\[
+0\to M_s\to\Lam^{17}\to\Lam^4\to\Lam\to\Z\to0.
+\]
+Put $I=\ker(\Lam\to\Z)$ and $K=\ker(\Lam^4\to\Lam)$. Since $I^G=0$
+and the positive-degree cohomology of a regular lattice vanishes,
+$H^1(G;K)=0$ and $H^2(G;M_s)=0$. This is integral dimension shifting,
+not projectivity of $M_s$: in fact $H^1(G;M_s)\cong C_3^2$ is nonzero.
+
+\section{From the input to a boundary-relative homotopy equivalence}
+
+The paired map of Proposition~\ref{comparison}, together with the inverse-dual map
+on relative homology, gives a compatible triple with the actual boundary
+identity. The finite-group clause of~\cite[Proposition 7.7]{CK} applies to
+the verified boundary module $\Lam^2\oplus\Z^3$. It supplies primary-zero
+choices of boundary-compatible two-type maps.
+
+For the next step, the five parity characters are the two augmentations
+and three trivial coordinate maps on $N$. The actual invariant vector
+$w_s=(\sum_{g\in G}\rho_s(g))e_0$, with $e_0$ in the certified
+integral cycle basis, has scalar norm $-729$, hence odd. Pulling
+back its form along those characters realizes every parity change under
+the finite-group clause of~\cite[Theorem 11.2]{CK}. This adjustment may
+change the original $\pi_2$ map by a radical shear; its quotient action
+and native boundary marking are retained.
+
+Every remaining weakly even Hermitian form on
+$\Lam^2\oplus\Z^3$ is $q+q^*$. To see this, assign upper-triangular
+entries to $q$ and lower entries to zero. A free diagonal has inverse-paired
+coefficients; there is no nonidentity involution in $G$, and its identity
+coefficient is even. A trivial diagonal is an even multiple of the norm.
+Both have integral halves. Lemma~\ref{transport} removes the negative of
+this half while preserving the primary condition.
+
+The remaining finite-group hypothesis is torsion-freeness of
+$\Gamma(M_s)_G$. The module-level result of~\cite[Proposition 6.1 and
+Lemma 4.2]{KPR}, applied stably to the displayed free resolution head,
+supplies it; no closed-manifold classification theorem is applied directly
+to $Z_s$. The finite criterion of~\cite[Theorem 2.8]{CK} now gives the
+homotopy equivalence relative to $Y$. Its degree is positive because its
+boundary map is the orientation-preserving identity.
+
+\section{The topological and stabilized smooth upgrades}
+
+For $G=C_3^2$, the required algebraic surgery inputs are
+\[
+H_2(G;\F_2)=0,\qquad\operatorname{Wh}(G)=0,\qquad
+L_5^s(\Z[G])=0.
+\]
+Odd-order averaging gives the first. The Whitehead computation includes
+both the zero free rank and $\operatorname{SK}_1=0$~\cite{BR}; rank zero
+alone would not suffice. Odd-order surgery vanishing gives the last
+input~\cite{Davis}. The finite group is good.
+
+Let $f$ be the boundary-identity homotopy equivalence just constructed.
+Its surgery obstruction and relative Kirby--Siebenmann defect vanish;
+its normal invariant need not vanish.
+Khan's boundary-relative Proposition 3.5~\cite{Khan} matches it to a
+Novikov-pinch self-equivalence. The orientable assembly hypothesis holds
+because the relevant mod-two group homology is zero. Relative surgery
+exactness and $L_5^s=0$
+then give a boundary-identity TOP homeomorphism, using good-group
+$s$-cobordism~\cite{FQ}.
+
+Here is the separate smoothing argument. Smooth the topological product
+$W=Z_0\times I$ with its original bottom smoothing, the pulled-back
+original target smoothing on top, and the fixed vertical collar. The
+obstruction group is
+\[
+H^4(W,\partial W;\F_2)\cong H_1(Z_0;\F_2)=0.
+\]
+Relative smoothing in dimension five extends these data. The resulting
+smooth $s$-cobordism need not be a smooth product. Likewise the stable
+tangent defect lies in $H^3(Z_0,Y;\F_2)=0$. The relative sum-stable
+smoothing theorem~\cite[Theorem 8.15(2)]{FQ} gives concordance to a
+diffeomorphism after finitely many interior stabilizations. Its
+simply-connected isotopy clause is not used. This proves
+Theorem~\ref{main}.
+
+Because the stabilized map is fixed on a collar, it extends by the identity
+over any common compatible smooth cap. The unstabilized TOP map similarly
+extends over a common topological cap. Neither extension identifies
+fibration maps or canonical section disks.
+
+\section{What the canonical section adds}
+
+Let $U_s=Z_s\setminus\operatorname{int}\nu D_s$. The source handle
+description identifies $D_s$ with the fiber-cap handle's cocore. Drilling
+replaces $\Sigma_2$ by $\Sigma_2^1$ while retaining the vanishing handles.
+The source free-word calculation makes the surface relation redundant
+before capping, so inclusion preserves the full fundamental group.
+There is a split module sequence
+\[
+0\to\pi_2(U_s)\to M_s\xrightarrow{\mu_s}\Lam\to0,
+\qquad \operatorname{rank}_{\Z}=(116,125,9).
+\]
+The last map records intersections with the nine labeled lifted section
+disks. In the canonical cycle basis it is $(0\ I_9)$.
+
+The drilled boundary is $\operatorname{OB}(\Sigma_2^1,t_\delta^2)$, not
+$Y$. Its induced nine-sheeted cover has
+\[
+H_1(\widehat{\partial U_s};\Z)
+\cong\Z^{20}\oplus(C_2)^7\oplus C_{18}.
+\]
+This is not the universal cover of the boundary three-manifold. In
+particular, the torsion-free-boundary hypothesis used above cannot simply
+be transferred to the drilled pair. Failure of that sufficient proof does
+not prove inequivalence of disks.
+
+\begin{proposition}[Finite section-marked comparison]
+In the original, unnormalized models modulo three, an explicitly exhibited
+invertible $125\times125$ matrix $A$ satisfies
+\[
+A\rho_0(g)=\rho_{-3}(g)A\ (g\in G),\quad Aj_0=j_{-3},\quad
+A^tB_{-3}A=B_0,\quad\mu_{-3}A=\mu_0.
+\]
+Its restriction gives an invertible paired comparison of the
+$116$-dimensional section-exterior kernels with twenty inherited boundary
+sweeps fixed. This is a finite algebraic statement only.
+\end{proposition}
+
+\begin{proof}
+The supplied matrix and its two-sided inverse are independently replayed
+against reconstructed source operators, forms and marks. Conceptually,
+two constrained linear solves produce $L,C$ with
+$B_0C=L^tB_{-3}L$ and both marks retained in \emph{both} stages. The
+actual adjoint has $(C-1)^{10}=0$ and exact order $27$. Hence
+$A=LC^{13}$: self-adjointness gives
+$(LC^{13})^tB_{-3}(LC^{13})=B_0C^{27}=B_0$.
+Degeneracy of $B_0$ causes no problem. Independent exponentiation checks
+the producer's different binomial-root construction.
+\end{proof}
+
+\begin{proposition}[A chosen-map obstruction, not nonexistence]
+This particular displayed residue map $A$ has no paired, boundary-and-
+section-preserving lift modulo nine. No assertion is made about every
+other possible residue map.
+\end{proposition}
+
+\begin{proof}
+Use the complete sixteen-generator module presentation, with nineteen
+relation columns. A lift is specified by generator images $y_i+3z_i$,
+with $2000$ unknown coordinates over $\F_3$. Relations, boundary and
+section equations are affine linear. Pairings are also affine linear
+because the quadratic correction is divisible by nine. The saved dual
+combination of the first $5576$ equations has zero coefficient gradient
+and right side one. Thus any lift of this prescribed map would give
+$0=1$. A checker reconstructing the equations, not the elimination,
+verifies the contradiction. Its dual has $250$ nonzero entries.
+\end{proof}
+
+Allowing the residue map to vary produces a marked invertible linear map
+modulo nine, but the attempted adjoint correction and a chosen-residue
+joint skew/extension correction fail. These are construction diagnostics,
+not all-map nonexistence certificates. Original-order $3$-adic section
+comparison and geometric disk matching remain open.
+
+\section{Earlier results and nearby geometric input}
+
+The earlier W-block theorem concerns different objects: arbitrary positive
+products of four source-defined Baykur--Korkmaz blocks are classified by
+$(k,n,s)$, and the displayed $D_{m,r}$ produce at least $m+1$ ambiently
+inequivalent complete embedded prime cut systems in one sectioned fibration.
+Those arguments do not depend on the new section-lift attempt. Nor does
+the older closed Matsumoto power-twist monodromy classification assert
+equality of its underlying smooth total spaces.
+
+Szabo's recent paper~\cite{Szabo} gives a nearby explicit source of
+Xiao monodromies and leaves a pointed-lift verification in degree four.
+It is not a section-equivalence theorem for the pair considered here.
+A simple scope check is useful. The four W-block types give
+\[
+3n-4s=10a_2+40a_3+50a_4\geq0.
+\]
+The degree-four and degree-five source types $(6,7)$ and $(12,19)$ give
+$-10,-40$. Therefore neither is Hurwitz equivalent, even with global
+conjugation, to a positive literal W-block product. This excludes that
+particular reduction; it excludes neither other substitutions nor
+stabilized comparisons. It is elementary bookkeeping, not a novelty claim.
+
+\section*{Verification and remaining review}
+
+The repository contains independent finite-matrix and dual replayers,
+malformed-input controls, deterministic artifact checks, and Lean checks
+of encoded algebraic components. None formally proves the source handle
+identification, strong approximation, homotopy realization, surgery,
+smoothing or embedded-disk claims. Raw build counts are not proof substitutes.
+
+The key review tasks are the source/finite data of Input~\ref{input},
+Proposition~\ref{comparison}'s original-order relative-$k$ arithmetic,
+Lemma~\ref{transport}'s evaluation/realization bridge, and the
+scope of the relative surgery/smoothing applications. No complete
+classification of section disks, embedded necks or smooth total spaces
+is asserted. The companion review app is a dependency and marking guide,
+not a model of actual source curves.
+
+\appendix
+\section{Exact verification data and reproduction}\label{verification}
+
+All paths below are relative to \path{reports/diagnostics/}; run each
+Python replayer from the repository root with \texttt{uv run python}.
+Each reconstructs its stated source data and checks actual identities,
+not the search transcript. Shared source-word, covering and pairing
+primitives are disclosed dependencies. The source chart is not inferred
+from images. The distinction between finite replay, ordinary proof and
+source geometry applies to every entry.
+
+\begin{enumerate}
+\item \path{matsumoto_cellular_head_replay.py}: two integral cellular
+heads, unit-minor inverses, full rank factorizations and all nine deck
+actions; eleven invalid controls and a valid reordered witness.
+\item \path{matsumoto_normalization_replay.py} and
+\path{matsumoto_eisenstein_forms_replay.py}: original/normalized
+lattice inclusions, common saturated boundary and whole labelled
+Hermitian lattices. These do not construct the global isometry.
+\item \path{matsumoto_mod81_paired_replay.py}:
+the full paired native-boundary matrix and its two-sided inverse.
+\item \path{matsumoto_relative_cellular_replay.py}:
+actual integral cocycles before reduction, then both cone equations
+for the first average and four norm-line maps modulo $27$;
+eight rejection controls. Finite fillings alone do not prove the
+torsion bound or arithmetic patch in Section~\ref{arithmetic}.
+\item \path{matsumoto_boundary_integral_split_replay.py},
+\path{matsumoto_secondary_parity_gate.py} and
+\path{matsumoto_even_transport_algebra.py}: the actual integer
+boundary frame, invariant odd vector and full symmetrization lattice.
+The latter has factors $1^{26},2^5$, with explicit integral halves.
+\item \path{matsumoto_relative_surgery_gate_replay.py}:
+finite group-homology and Whitehead-presentation controls, not a
+formalization of surgery or smoothing.
+\item \path{matsumoto_section_exterior_replay.py},
+\path{matsumoto_mod3_section_paired_replay.py} and
+\path{matsumoto_section_mod9_obstruction_replay.py}:
+the section-exterior data, full marked $\F_3$ comparison and dual
+contradiction for the prescribed parent, with invalid and valid-alternate
+controls. No all-parent obstruction is claimed.
+\end{enumerate}
+
+Machine-readable witnesses and sorted replay logs accompany these files.
+The review package's \path{SOURCE_MAP.md} locates the longer component
+arguments; \path{VERIFICATION.json} records the actual regression and
+artifact checkpoints. The finite statements above are independently
+replayed, not all formally proved in Lean. The geometric argument
+remains an ordinary proof for specialist review under the stated input.
+
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{BK} R. I. Baykur and M. Korkmaz, \emph{Small Lefschetz fibrations
+and exotic $4$-manifolds}, Math. Ann. 367 (2017), 1333--1361.
+\bibitem{BR} S. Bouc and N. Romero, \emph{The Whitehead group of (almost)
+extra-special $p$-groups with $p$ odd}, arXiv:1604.06306v2,
+Lemma 3.3 and Theorem 3.7.
+\bibitem{CK} A. Conway and D. Kasprowski, \emph{4-manifolds with a given
+boundary}, arXiv:2510.18836v2 (2026).
+\bibitem{Davis} J. F. Davis, \emph{Evaluation of odd-dimensional surgery
+obstructions with finite fundamental group}, Topology 27 (1988), 179--204.
+The introduction recalls A. Bak's odd-order vanishing theorem.
+\bibitem{FQ} M. H. Freedman and F. Quinn, \emph{Topology of 4-Manifolds},
+Princeton University Press, 1990; 2013 reformatted edition, Sections 7, 8, 11.
+\bibitem{Khan} Q. Khan, \emph{On smoothable surgery for 4-manifolds},
+arXiv:math/0702074v6, Proposition 3.5.
+\bibitem{Kirschmer} M. Kirschmer, \emph{Definite quadratic and Hermitian
+forms with small class number}, habilitation thesis, RWTH Aachen,
+Theorem 5.1.3, p.~74.
+\bibitem{KirschmerDet} M. Kirschmer, \emph{Determinant groups of hermitian
+lattices over local fields}, arXiv:1904.04518v1 (2019),
+Corollary 3.6, Theorem 3.7, Lemma 4.6 and Remark 4.8.
+\bibitem{KPR} D. Kasprowski, M. Powell and B. Ruppik, \emph{Homotopy
+classification of 4-manifolds with finite abelian 2-generator fundamental
+groups}, Math. Proc. Cambridge Philos. Soc. 177 (2024), 263--283.
+\bibitem{RelativeK} A. Conway and D. Kasprowski,
+\emph{The first relative $k$-invariant}, arXiv:2510.18796v1 (2025).
+\bibitem{Szabo} Z. Szabo, \emph{The monodromy of Xiao's genus-two
+fibrations in degrees 3, 4 and 5}, arXiv:2609.34042v1 (2026).
+\end{thebibliography}
+\end{document}

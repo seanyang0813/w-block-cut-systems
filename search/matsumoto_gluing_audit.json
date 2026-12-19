@@ -1,0 +1,4113 @@
+{
+  "claim_status": {
+    "ambient_neck_equivalence_or_inequivalence": "conjecture",
+    "closed_monodromy_normalizer": "exact_external",
+    "geometric_double_coset_interpretation": "assumption",
+    "global_conjugation_obstruction": "exact_external",
+    "global_conjugation_word_checks": "exact_external",
+    "integral_homology_image": "exact_external",
+    "permutation_image": "exact_external",
+    "pointed_capping_model": "exact_external",
+    "separating_partition_orbits": "exact_external",
+    "source_word_and_raw_braid_checks": "exact_external",
+    "stabilizer_certificates": "exact_external",
+    "standard_candidate_self_sum_H1": "exact_external",
+    "torelli_centralizer_obstruction": "exact_external"
+  },
+  "closed_normalizer": {
+    "center_input": {
+      "actual_liftable_kernel": "K=H/<J> is ker(LMod_p2(T^2,{two points})->Mod(T^2))",
+      "center_argument": "K is finite index in the non-virtually-cyclic free product P; the centralizer in P of every nonidentity element is virtually cyclic, so Z(K)=1",
+      "full_surface_braid_kernel": "P=ker(Mod(T^2,{two points})->Mod(T^2)) is B_2(T^2)/Z(B_2(T^2))",
+      "liftable_index": "[P:K]=4",
+      "literature_identification": "Bellingeri--Godelle, Questions on surface braid groups, Proposition 4.4: P is C_2*C_2*C_2",
+      "quotient_center_is_trivial": true
+    },
+    "closed_centralizer_generators": {
+      "all_commute_with_J": true,
+      "homology_block_pairs_L_then_L_perp": {
+        "A=t_1_t_5": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "B=t_2_t_4": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              -1,
+              1
+            ]
+          ]
+        ],
+        "C=t_3": [
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "D=hyperelliptic": [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ]
+        ],
+        "J": [
+          [
+            [
+              -1,
+              0
+            ],
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        ]
+      },
+      "normalizes_H": {
+        "A=t_1_t_5": "two-move exact Hurwitz stabilizer certificate",
+        "B=t_2_t_4": "two-move exact Hurwitz stabilizer certificate",
+        "C=t_3": "four-move exact Hurwitz stabilizer certificate",
+        "D=hyperelliptic": "central in Gamma_2",
+        "J": "J lies in H and centralizes every Matsumoto factor"
+      },
+      "right_twist_words": {
+        "A=t_1_t_5": [
+          1,
+          5
+        ],
+        "B=t_2_t_4": [
+          2,
+          4
+        ],
+        "C=t_3": [
+          3
+        ],
+        "D=hyperelliptic": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "J": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          -4,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          -3,
+          -2,
+          -1,
+          -1,
+          2,
+          1,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      "source": "Kapari, arXiv:2509.11788v2, Proposition 4.2 and Corollary 4.2.1, specialized to p_2:S_2->S_(1,2)"
+    },
+    "elliptic_cover_identification": {
+      "J_chain_images": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "J_homology_blocks": [
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "J_squared_is_identity": true,
+      "J_word": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        -4,
+        -3,
+        -2,
+        1,
+        2,
+        3,
+        4,
+        -3,
+        -2,
+        -1,
+        -1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        -2,
+        -1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "interpretation": "J is the genus-two elliptic involution; its quotient is a torus with two branch points"
+    },
+    "evidence_boundary": {
+      "machine_checked": "source words, involution and chain action, homology blocks, three kernel identities, specialized B_3 presentation checks, and the Hurwitz stabilizer certificates",
+      "not_formalized": "the covering-space identification and the group-theoretic normalizer proof are not formalized in Lean",
+      "ordinary_mathematics": "Birman-Hilden, the exceptional Birman exact sequence for the torus, Kapari/Ghaswala's liftable-group generators and presentation, and Bellingeri-Godelle's surface-braid center"
+    },
+    "exact_kernel_identities": [
+      {
+        "equal_in_faithful_closed_model": true,
+        "left": "t_3 (t_1 t_5)^-2",
+        "left_word": [
+          3,
+          -5,
+          -1,
+          -5,
+          -1
+        ],
+        "right": "c^-1 B_2^-1",
+        "right_word": [
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          -1,
+          -2
+        ]
+      },
+      {
+        "equal_in_faithful_closed_model": true,
+        "left": "hyperelliptic ((t_1 t_5)(t_2 t_4))^-3",
+        "left_word": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          4,
+          3,
+          2,
+          1,
+          -4,
+          -2,
+          -5,
+          -1,
+          -4,
+          -2,
+          -5,
+          -1,
+          -4,
+          -2,
+          -5,
+          -1
+        ],
+        "right": "c^-1",
+        "right_word": [
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2
+        ]
+      },
+      {
+        "equal_in_faithful_closed_model": true,
+        "left": "((t_1 t_5)(t_2 t_4))^6",
+        "left_word": [
+          1,
+          5,
+          2,
+          4,
+          1,
+          5,
+          2,
+          4,
+          1,
+          5,
+          2,
+          4,
+          1,
+          5,
+          2,
+          4,
+          1,
+          5,
+          2,
+          4,
+          1,
+          5,
+          2,
+          4
+        ],
+        "right": "c^2",
+        "right_word": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "kernel_presentation": {
+      "downstairs_presentation_source": "Ghaswala, The Liftable Mapping Class Group (2017), Section 5.1.3, presentation of LMod_2(Sigma_1,B)",
+      "lambda_on_generators": {
+        "A": "T",
+        "B": "U",
+        "C": "T^2",
+        "D": "-I=(T U)^3",
+        "J": "I"
+      },
+      "normal_generators_upstairs": [
+        "J",
+        "C A^-2",
+        "D (A B)^-3"
+      ],
+      "right_twist_lift_checks": {
+        "(B A C)^3=J_upstairs": true,
+        "A B A=B A B": true,
+        "B C B C=C B C B": true,
+        "D^2=1": true,
+        "[A,C]=1": true,
+        "[A,D]=1": true,
+        "[B,D]=1": true,
+        "[C,D]=1": true
+      },
+      "specialized_presentation_checks_in_faithful_B3": {
+        "(B A^3)^3_equals_(A B)^6": true,
+        "B A^2 B A^2_equals_A^2 B A^2 B": true
+      }
+    },
+    "literature_sources": {
+      "closed_centralizer": {
+        "citation": "Pankaj Kapari, Liftable mapping class groups of certain branched covers of torus, arXiv:2509.11788v2, Proposition 4.2 and Corollary 4.2.1",
+        "convention_translation": "Kapari uses left Dehn twists; the project uses the inverse right-twist generators, which generate the same subgroup",
+        "pdf_sha256": "430b2476a0c17d0b574dc4be0e0cb623476a83a2e04a7c1353b0dc2da25f9bbd",
+        "url": "https://arxiv.org/abs/2509.11788v2"
+      },
+      "liftable_group_presentation": {
+        "citation": "Tyrone Ghaswala, The Liftable Mapping Class Group (2017), Section 5.1.3 and Corollary 5.1.6",
+        "pdf_sha256": "54e36be5f68dc4220d53ef21cb599343152fa55cfd8843ee7fd09ad78de7ea0b",
+        "url": "https://uwspace.uwaterloo.ca/items/074c2187-8a60-4680-b5ea-079d861b1396"
+      },
+      "torus_braid_center": {
+        "citation": "Paolo Bellingeri and Eddy Godelle, Questions on surface braid groups, arXiv:math/0503658v1, Proposition 4.4",
+        "pdf_sha256": "28e2750c198ec9ecda90ffbb3f1d61005a3db5cdf59f9d745443daba131d681e",
+        "url": "https://arxiv.org/abs/math/0503658v1"
+      }
+    },
+    "notation": {
+      "elliptic_involution": "J=B_0 B_1 B_2 c",
+      "monodromy_subgroup": "H=<B_0,B_1,B_2,c> in Gamma_2",
+      "quotient_action": "lambda:C_Gamma2(J)->Mod(T^2)=SL(2,Z), induced on the +1 eigenspace L_perp of J"
+    },
+    "proved_group_theorems": {
+      "center": "Z(H)=<J>",
+      "closed_factorization_stabilizer": "A_F^closed=N_Gamma2(H)=C_Gamma2(J)",
+      "monodromy_kernel": "H=ker(lambda) inside C_Gamma2(J)",
+      "normalizer": "N_Gamma2(H)=C_Gamma2(J)",
+      "torelli_intersection": "N_Gamma2(H) intersect I_2 = H intersect I_2"
+    },
+    "search_verdict": {
+      "action": "stop the Matsumoto normalizer branch",
+      "finite_non_Birman_candidate_list": [],
+      "method": "finite covering-group presentations and exact word identities; no bounded word-ball nonmembership claim",
+      "statement": "the closed normalizer supplies no useful non-Birman Torelli candidate: every such element already lies in the Matsumoto monodromy subgroup and hence has a factor-word lift in the pointed Hurwitz stabilizer"
+    }
+  },
+  "conventions": {
+    "conjugation": "phi g phi^-1",
+    "factor_product": "left-to-right",
+    "forward_hurwitz": "(a,b)->(a b a^-1,a)",
+    "inverse_hurwitz": "(a,b)->(b,b^-1 a b)",
+    "mapping_class_action": "rightmost first"
+  },
+  "factorization": {
+    "closed_genus2_total_is_identity": true,
+    "factors": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        -4,
+        -3,
+        -2,
+        -1
+      ],
+      [
+        1,
+        1,
+        2,
+        3,
+        4,
+        -3,
+        -2,
+        -1,
+        -1
+      ],
+      [
+        2,
+        1,
+        1,
+        2,
+        3,
+        -2,
+        -1,
+        -1,
+        -2
+      ],
+      [
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        -4,
+        -3,
+        -2,
+        -1
+      ],
+      [
+        1,
+        1,
+        2,
+        3,
+        4,
+        -3,
+        -2,
+        -1,
+        -1
+      ],
+      [
+        2,
+        1,
+        1,
+        2,
+        3,
+        -2,
+        -1,
+        -1,
+        -2
+      ],
+      [
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ]
+    ],
+    "labels": [
+      "B_0",
+      "B_1",
+      "B_2",
+      "c",
+      "B_0",
+      "B_1",
+      "B_2",
+      "c"
+    ],
+    "one_boundary_source_relation": "Baykur--Korkmaz arXiv:1510.00089v2, Section 3.3: (t_B0 t_B1 t_B2 t_c)^2=t_delta in Gamma_2^1",
+    "raw_B6_total": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      -4,
+      -3,
+      -2,
+      1,
+      2,
+      3,
+      4,
+      -3,
+      -2,
+      -1,
+      -1,
+      2,
+      1,
+      1,
+      2,
+      3,
+      -2,
+      -1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      3,
+      4,
+      5,
+      -4,
+      -3,
+      -2,
+      1,
+      2,
+      3,
+      4,
+      -3,
+      -2,
+      -1,
+      -1,
+      2,
+      1,
+      1,
+      2,
+      3,
+      -2,
+      -1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1
+    ],
+    "raw_B6_total_is_full_twist": true
+  },
+  "global_conjugation_obstruction": {
+    "evidence_boundary": {
+      "bounded_search_used": false,
+      "machine_checked": "the concrete words, involutions, centrality, homology actions, noncommutation, and exact Klein-group intersection",
+      "ordinary_mathematics": "the quotient-torus proof that the displayed groups are the full subgroup centralizers, generated-subgroup invariance, and the standard factorization-to-fibration implication"
+    },
+    "exact_closed_checks": {
+      "D_commutes_with_standard_chain": true,
+      "D_squared_is_identity": true,
+      "J_squared_is_identity": true,
+      "claim_status": "exact_external",
+      "d_J_d_inverse_has_same_homology_as_J": true,
+      "d_J_d_inverse_in_source_centralizer": false,
+      "d_commutes_with_J": false,
+      "d_homology_is_identity": true,
+      "homology_distinguishes_J_from_1_D_JD": true,
+      "intersection": [
+        {
+          "name": "1",
+          "word": []
+        },
+        {
+          "name": "D",
+          "word": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        }
+      ],
+      "intersection_order": 2,
+      "moved_centralizer_elements": [
+        {
+          "name": "1",
+          "word": []
+        },
+        {
+          "name": "d J d^-1",
+          "word": [
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            1,
+            2,
+            3,
+            4,
+            5,
+            -4,
+            -3,
+            -2,
+            1,
+            2,
+            3,
+            4,
+            -3,
+            -2,
+            -1,
+            -1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            -3,
+            -4,
+            -3,
+            -4,
+            -3,
+            -4,
+            -3,
+            -4,
+            -3,
+            -4,
+            -3,
+            -4
+          ]
+        },
+        {
+          "name": "D",
+          "word": [
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            4,
+            3,
+            2,
+            1,
+            -3,
+            -4,
+            -3,
+            -4,
+            -3,
+            -4,
+            -3,
+            -4,
+            -3,
+            -4,
+            -3,
+            -4
+          ]
+        },
+        {
+          "name": "(d J d^-1) D",
+          "word": [
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            4,
+            3,
+            1,
+            2,
+            3,
+            4,
+            5,
+            -4,
+            -3,
+            -2,
+            1,
+            2,
+            3,
+            4,
+            -3,
+            -2,
+            -1,
+            -1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            4,
+            3,
+            2,
+            1,
+            -3,
+            -4,
+            -3,
+            -4,
+            -3,
+            -4,
+            -3,
+            -4,
+            -3,
+            -4,
+            -3,
+            -4
+          ]
+        }
+      ],
+      "source_centralizer_elements": [
+        {
+          "name": "1",
+          "word": []
+        },
+        {
+          "name": "J",
+          "word": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -4,
+            -3,
+            -2,
+            1,
+            2,
+            3,
+            4,
+            -3,
+            -2,
+            -1,
+            -1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1
+          ]
+        },
+        {
+          "name": "D",
+          "word": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "name": "J D",
+          "word": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -4,
+            -3,
+            -2,
+            1,
+            2,
+            3,
+            4,
+            -3,
+            -2,
+            -1,
+            -1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        }
+      ],
+      "source_centralizer_homology_matrices": {
+        "1": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "D": [
+          [
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ]
+        ],
+        "J": [
+          [
+            0,
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            -1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0,
+            0
+          ]
+        ],
+        "J D": [
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "generated_subgroup_invariant": {
+      "consequence": "generalized Hurwitz equivalence forces the generated subgroups, and hence their centralizers, to be conjugate",
+      "global_conjugation_statement": "simultaneous conjugation by phi replaces that subgroup by phi H phi^-1",
+      "hurwitz_statement": "elementary Hurwitz moves preserve the subgroup generated by all factors"
+    },
+    "literature_sources": {
+      "irreducible_subgroups": {
+        "citation": "Nikolai V. Ivanov, Subgroups of Teichmuller Modular Groups, AMS Translations of Mathematical Monographs 115 (1992), Chapters 5--7",
+        "edition": "AMS Translations of Mathematical Monographs 115, 1992, ISBN 978-1-4704-4526-3",
+        "input": "an infinite irreducible mapping-class subgroup contains a pseudo-Anosov element",
+        "url": "https://bookstore.ams.org/mmono-115/"
+      },
+      "pseudo_anosov_centralizers": {
+        "citation": "John D. McCarthy, Normalizers and centralizers of pseudo-Anosov mapping classes, preprint revised 1994, Theorem 1",
+        "input": "the centralizer and normalizer of a pseudo-Anosov cyclic subgroup are virtually cyclic",
+        "source_version": "preprint dated June 8, 1994; author page last revised September 2, 1999",
+        "url": "https://users.math.msu.edu/users/mccarthy/publications/normcent.abstract.html"
+      }
+    },
+    "notation": {
+      "combined_subgroup": "H_d=<H,d H d^-1>",
+      "factor_subgroup": "H=<B_0,B_1,B_2,c> in Gamma_2",
+      "half_monodromy": "J=B_0 B_1 B_2 c",
+      "hyperelliptic_involution": "D",
+      "separating_conjugator": "d=(t_4 t_3)^6"
+    },
+    "ordinary_group_theorem": {
+      "claim_status": "exact_external",
+      "combined_centralizer": "C_Gamma2(H_d)=<D> has order two",
+      "off_monodromy_centralizer": "for phi in I_2 minus H, C_Gamma2(<H,phi H phi^-1>)=<D>",
+      "proof_location": "reports/MATSUMOTO_GLOBAL_CONJUGATION_OBSTRUCTION.md",
+      "quotient_torus_inputs": [
+        "H/<J> is the index-four liftable kernel K inside the full torus Birman kernel P",
+        "P is C_2*C_2*C_2 and every nonidentity element has virtually cyclic centralizer",
+        "Mod(T^2,{two points}) is PMod(T^2,{two points}) times <D>",
+        "PMod(T^2,{two points}) is B_4/Z(B_4)",
+        "Ivanov: an infinite irreducible mapping-class subgroup contains a pseudo-Anosov element",
+        "the centralizer and virtual normalizer of a pseudo-Anosov cyclic subgroup are virtually cyclic"
+      ],
+      "source_centralizer": "C_Gamma2(H)=<J,D> is Klein four",
+      "torelli_classification": "for every phi in I_2, F F^phi is generalized-Hurwitz equivalent to F F if and only if phi lies in H intersect I_2"
+    },
+    "proved_conclusion": {
+      "closed_generalized_hurwitz": "F F^d is not equivalent to F F by Hurwitz moves and arbitrary simultaneous global conjugation in Gamma_2",
+      "geometric_consequence": "the twisted and untwisted Matsumoto self-sums are not isomorphic as genus-two Lefschetz fibrations",
+      "not_proved": [
+        "the underlying four-manifolds are nondiffeomorphic",
+        "either fibration has a second prime neck",
+        "all Matsumoto self-sum gluing classes are classified"
+      ],
+      "pointed_consequence": "no such generalized equivalence exists in Gamma_(2,1), since it would survive after forgetting the marked point",
+      "torelli_iff": "for phi in I_2, F F^phi is equivalent to F F under Hurwitz moves and arbitrary simultaneous global conjugation if and only if phi is in H intersect I_2"
+    }
+  },
+  "homology_image": {
+    "basis": [
+      "a_1",
+      "b_1",
+      "a_2",
+      "b_2"
+    ],
+    "finite_quotient_cross_checks": {
+      "2": {
+        "full_Sp4_image_order": 720,
+        "full_lattice_stabilizer_order": 48,
+        "generated_image_order": 48,
+        "saturated": true
+      },
+      "3": {
+        "expected_SL2xSL2_order": 576,
+        "generated_image_order": 576,
+        "saturated": true
+      },
+      "5": {
+        "expected_SL2xSL2_order": 14400,
+        "generated_image_order": 14400,
+        "saturated": true
+      }
+    },
+    "half_monodromy": {
+      "interpretation": "(-I) on L and (+I) on L-perp; it is not -I on all H_1",
+      "standard_basis_matrix": [
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ]
+      ],
+      "uv_basis_matrix": [
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "word": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        -4,
+        -3,
+        -2,
+        1,
+        2,
+        3,
+        4,
+        -3,
+        -2,
+        -1,
+        -1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        -2,
+        -1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    "integral_stabilizer_theorem_inputs": {
+      "Gamma_2_generators_on_first_block": [
+        "B_0",
+        "B_1",
+        "B_2"
+      ],
+      "ambient_stabilizer": "P_L={(A,D) in SL(2,Z)^2 : A congruent to D mod 2} in the rational basis (u_1,u_2,v_1,v_2)",
+      "claim_status": "exact_external",
+      "conclusion": "rho(A_F)=Stab_Sp4Z(L)",
+      "decomposition": "(A,D)=(A D^-1,I)(D,D)",
+      "diagonal_SL2_generators": [
+        "t_1_t_5",
+        "t_2_t_4"
+      ],
+      "relations_checked": {
+        "B_0_B_1_B_2_is_(-I,I)": true,
+        "B_0_is_(U_squared,I)": true,
+        "B_2_is_(T_squared,I)": true
+      }
+    },
+    "known_stabilizer_generators": {
+      "B_0": {
+        "L_block": [
+          [
+            1,
+            0
+          ],
+          [
+            -2,
+            1
+          ]
+        ],
+        "L_perp_block": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "standard_basis_matrix": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            -1,
+            0,
+            -1,
+            1
+          ]
+        ],
+        "word": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          -4,
+          -3,
+          -2,
+          -1
+        ]
+      },
+      "B_1": {
+        "L_block": [
+          [
+            -1,
+            2
+          ],
+          [
+            -2,
+            3
+          ]
+        ],
+        "L_perp_block": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "standard_basis_matrix": [
+          [
+            0,
+            1,
+            -1,
+            1
+          ],
+          [
+            -1,
+            2,
+            -1,
+            1
+          ],
+          [
+            -1,
+            1,
+            0,
+            1
+          ],
+          [
+            -1,
+            1,
+            -1,
+            2
+          ]
+        ],
+        "word": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          -3,
+          -2,
+          -1,
+          -1
+        ]
+      },
+      "B_2": {
+        "L_block": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "L_perp_block": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "standard_basis_matrix": [
+          [
+            1,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "word": [
+          2,
+          1,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -1,
+          -2
+        ]
+      },
+      "t_1_t_5": {
+        "L_block": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "L_perp_block": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "standard_basis_matrix": [
+          [
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "word": [
+          1,
+          5
+        ]
+      },
+      "t_2_t_4": {
+        "L_block": [
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        "L_perp_block": [
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ]
+        ],
+        "standard_basis_matrix": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1,
+            1
+          ]
+        ],
+        "word": [
+          2,
+          4
+        ]
+      },
+      "t_3": {
+        "L_block": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "L_perp_block": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "standard_basis_matrix": [
+          [
+            1,
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "word": [
+          3
+        ]
+      }
+    },
+    "representation": {
+      "chain_classes": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "generators": "right Dehn twists t_1,...,t_5",
+      "homology_action": "x->x+(c.x)c",
+      "homology_basis": [
+        "a1",
+        "b1",
+        "a2",
+        "b2"
+      ],
+      "kernel_detection": "hyperelliptic involution acts as -I",
+      "kind": "faithful_hyperelliptic_genus2",
+      "sphere_component": {
+        "equality": "flipper Encoding equality by key-curve images",
+        "flipper_version": "0.15.6",
+        "kind": "flipper_sphere_braid",
+        "multiplication": "(left*right)(curve)=left(right(curve))",
+        "positive_letter": "inverse of flipper encode_halftwist(+1)",
+        "punctures": 6,
+        "surface": "SB_6"
+      }
+    },
+    "self_sum_homology_formula": "H_1(X_phi)=Z^4/(L+rho(phi)L)",
+    "separating_factor_c_homology_matrix": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "standard_gluing_candidates": {
+      "identity": {
+        "H1_quotient": {
+          "determinantal_divisors": [
+            1,
+            1
+          ],
+          "free_rank": 2,
+          "torsion_invariant_factors": []
+        },
+        "conjugator": [],
+        "moved_lattice_basis": [
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "preserves_L": true
+      },
+      "t_1": {
+        "H1_quotient": {
+          "determinantal_divisors": [
+            1,
+            1,
+            1
+          ],
+          "free_rank": 1,
+          "torsion_invariant_factors": []
+        },
+        "conjugator": [
+          1
+        ],
+        "moved_lattice_basis": [
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1
+          ]
+        ],
+        "preserves_L": false
+      },
+      "t_2": {
+        "H1_quotient": {
+          "determinantal_divisors": [
+            1,
+            1,
+            1
+          ],
+          "free_rank": 1,
+          "torsion_invariant_factors": []
+        },
+        "conjugator": [
+          2
+        ],
+        "moved_lattice_basis": [
+          [
+            1,
+            -1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "preserves_L": false
+      },
+      "t_3": {
+        "H1_quotient": {
+          "determinantal_divisors": [
+            1,
+            1
+          ],
+          "free_rank": 2,
+          "torsion_invariant_factors": []
+        },
+        "conjugator": [
+          3
+        ],
+        "moved_lattice_basis": [
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "preserves_L": true
+      },
+      "t_4": {
+        "H1_quotient": {
+          "determinantal_divisors": [
+            1,
+            1,
+            1
+          ],
+          "free_rank": 1,
+          "torsion_invariant_factors": []
+        },
+        "conjugator": [
+          4
+        ],
+        "moved_lattice_basis": [
+          [
+            1,
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            1,
+            0,
+            1
+          ]
+        ],
+        "preserves_L": false
+      },
+      "t_5": {
+        "H1_quotient": {
+          "determinantal_divisors": [
+            1,
+            1,
+            1
+          ],
+          "free_rank": 1,
+          "torsion_invariant_factors": []
+        },
+        "conjugator": [
+          5
+        ],
+        "moved_lattice_basis": [
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1
+          ]
+        ],
+        "preserves_L": false
+      }
+    },
+    "vanishing_cycle_classes": {
+      "B_0": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "B_1": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "B_2": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "vanishing_lattice": {
+      "basis": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "description": "L={(x,y,x,y): x,y in Z}",
+      "primitive_minor_determinant": 1,
+      "primitive_minor_rows": [
+        0,
+        1
+      ],
+      "rank": 2,
+      "symplectic_orthogonal_basis": [
+        [
+          1,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          -1
+        ]
+      ]
+    }
+  },
+  "permutation_image": {
+    "conclusion": {
+      "claim_status": "exact_external",
+      "statement": "the permutation image of A_F is exactly C_2 wreath S_3"
+    },
+    "factor_permutations": [
+      {
+        "images": [
+          5,
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        "label": "B_0"
+      },
+      {
+        "images": [
+          0,
+          4,
+          2,
+          3,
+          1,
+          5
+        ],
+        "label": "B_1"
+      },
+      {
+        "images": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ],
+        "label": "B_2"
+      },
+      {
+        "images": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "label": "c"
+      },
+      {
+        "images": [
+          5,
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        "label": "B_0"
+      },
+      {
+        "images": [
+          0,
+          4,
+          2,
+          3,
+          1,
+          5
+        ],
+        "label": "B_1"
+      },
+      {
+        "images": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ],
+        "label": "B_2"
+      },
+      {
+        "images": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "label": "c"
+      }
+    ],
+    "lower_bound": {
+      "equals_matching_normalizer": true,
+      "exact_stabilizer_generators": {
+        "B_0": [
+          5,
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        "B_1": [
+          0,
+          4,
+          2,
+          3,
+          1,
+          5
+        ],
+        "B_2": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ],
+        "t_1_t_5": [
+          1,
+          0,
+          2,
+          3,
+          5,
+          4
+        ],
+        "t_2_t_4": [
+          0,
+          2,
+          1,
+          4,
+          3,
+          5
+        ],
+        "t_3": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      "generated_order": 48
+    },
+    "matching_normalizer": {
+      "description": "C_2 wreath S_3",
+      "elements": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          1,
+          4,
+          3,
+          5
+        ],
+        [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ],
+        [
+          0,
+          3,
+          1,
+          4,
+          2,
+          5
+        ],
+        [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ],
+        [
+          0,
+          4,
+          2,
+          3,
+          1,
+          5
+        ],
+        [
+          0,
+          4,
+          3,
+          2,
+          1,
+          5
+        ],
+        [
+          1,
+          0,
+          2,
+          3,
+          5,
+          4
+        ],
+        [
+          1,
+          0,
+          3,
+          2,
+          5,
+          4
+        ],
+        [
+          1,
+          2,
+          0,
+          5,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          5,
+          0,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          0,
+          5,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          5,
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          5,
+          2,
+          3,
+          0,
+          4
+        ],
+        [
+          1,
+          5,
+          3,
+          2,
+          0,
+          4
+        ],
+        [
+          2,
+          0,
+          1,
+          4,
+          5,
+          3
+        ],
+        [
+          2,
+          0,
+          4,
+          1,
+          5,
+          3
+        ],
+        [
+          2,
+          1,
+          0,
+          5,
+          4,
+          3
+        ],
+        [
+          2,
+          1,
+          5,
+          0,
+          4,
+          3
+        ],
+        [
+          2,
+          4,
+          0,
+          5,
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          5,
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          5,
+          1,
+          4,
+          0,
+          3
+        ],
+        [
+          2,
+          5,
+          4,
+          1,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          1,
+          4,
+          5,
+          2
+        ],
+        [
+          3,
+          0,
+          4,
+          1,
+          5,
+          2
+        ],
+        [
+          3,
+          1,
+          0,
+          5,
+          4,
+          2
+        ],
+        [
+          3,
+          1,
+          5,
+          0,
+          4,
+          2
+        ],
+        [
+          3,
+          4,
+          0,
+          5,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          5,
+          1,
+          4,
+          0,
+          2
+        ],
+        [
+          3,
+          5,
+          4,
+          1,
+          0,
+          2
+        ],
+        [
+          4,
+          0,
+          2,
+          3,
+          5,
+          1
+        ],
+        [
+          4,
+          0,
+          3,
+          2,
+          5,
+          1
+        ],
+        [
+          4,
+          2,
+          0,
+          5,
+          3,
+          1
+        ],
+        [
+          4,
+          2,
+          5,
+          0,
+          3,
+          1
+        ],
+        [
+          4,
+          3,
+          0,
+          5,
+          2,
+          1
+        ],
+        [
+          4,
+          3,
+          5,
+          0,
+          2,
+          1
+        ],
+        [
+          4,
+          5,
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          4,
+          5,
+          3,
+          2,
+          0,
+          1
+        ],
+        [
+          5,
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        [
+          5,
+          1,
+          3,
+          2,
+          4,
+          0
+        ],
+        [
+          5,
+          2,
+          1,
+          4,
+          3,
+          0
+        ],
+        [
+          5,
+          2,
+          4,
+          1,
+          3,
+          0
+        ],
+        [
+          5,
+          3,
+          1,
+          4,
+          2,
+          0
+        ],
+        [
+          5,
+          3,
+          4,
+          1,
+          2,
+          0
+        ],
+        [
+          5,
+          4,
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "elements_sha256": "ae103b9c4872c681a22d03255ff04816cf87f429c0fa90c5c23d3b89143bf904",
+      "order": 48
+    },
+    "perfect_matching": [
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "projected_factors_pairwise_commute": true,
+    "projected_hurwitz_orbit": {
+      "description": "all reorderings of {id^2,(05)^2,(14)^2,(23)^2}",
+      "enumeration": "all 8! permutations with exact duplicate removal",
+      "state_count": 2520,
+      "states_sha256": "ed7e5d13a04fc61680e98b4527f5c459f25aadf8e1b3932aa3bf721965fbdb09"
+    },
+    "projection": "B_6 -> S_6 by strand permutation",
+    "upper_bound": {
+      "reason": "projected Hurwitz moves only reorder the commuting factor multiset",
+      "statement": "the S_6 image of every factorization stabilizer element normalizes the displayed perfect matching"
+    }
+  },
+  "pointed_capping": {
+    "calibration": {
+      "adjacent_braid_relations": true,
+      "b6_full_twist_is_identity": true,
+      "chain_intersection_matrix": [
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "chain_intersections_are_standard": true,
+      "closed_centrality_relator_survives": true,
+      "closed_three_chain_relator_survives": true,
+      "far_commutations": true,
+      "flipper_version": "0.15.6",
+      "genus": 2,
+      "marked_points": 1,
+      "palindrome_is_nonidentity": true,
+      "palindrome_square_is_identity": true,
+      "right_twist_assignment": true
+    },
+    "capping_hierarchy": {
+      "after_forgetting_marked_point": {
+        "commutator_is_identity": true,
+        "three_chain_relator_is_identity": true
+      },
+      "closed_three_chain_relator": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        -5,
+        -5
+      ],
+      "commutator_[r,sigma_1]": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        5,
+        4,
+        3,
+        2,
+        1,
+        -2,
+        -3,
+        -4,
+        -5,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        -1
+      ],
+      "pointed_equalities": {
+        "commutator_is_identity": false,
+        "r_is_identity": false,
+        "r_squared_is_identity": true,
+        "three_chain_relator_is_identity": false,
+        "z_is_identity": true
+      },
+      "proved_kernel_information_only": "z and r^2 lie in the pointed kernel, while [r,sigma_1] does not; no complete kernel presentation is asserted here",
+      "r": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "r_squared": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        5,
+        4,
+        3,
+        2,
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "z": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        1,
+        2,
+        3,
+        4,
+        5,
+        1,
+        2,
+        3,
+        4,
+        5,
+        1,
+        2,
+        3,
+        4,
+        5,
+        1,
+        2,
+        3,
+        4,
+        5,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "explicit_point_push": {
+      "closed_homology_identity": true,
+      "closed_identity": true,
+      "conjugate_loop_homology_vectors": [
+        [
+          -1,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          -2,
+          1,
+          -1,
+          1
+        ]
+      ],
+      "four_conjugators": [
+        [],
+        [
+          -2
+        ],
+        [
+          -3,
+          -2
+        ],
+        [
+          -4,
+          -3,
+          -2
+        ]
+      ],
+      "interpretation": "r sends the first chain curve to a disjoint curve which becomes isotopic after forgetting p; k is the resulting point-pushing bounding-pair map",
+      "notation": "k=[r,sigma_1]",
+      "pointed_nonidentity": true,
+      "primitive": true,
+      "pushing_loop_homology_in_cover_basis": [
+        -1,
+        1,
+        0,
+        0
+      ],
+      "vectors_form_integral_basis": true,
+      "word": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        5,
+        4,
+        3,
+        2,
+        1,
+        -2,
+        -3,
+        -4,
+        -5,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        -1
+      ]
+    },
+    "factorization": {
+      "interpretation": "the one-boundary relation F=t_delta becomes an identity factorization after capping while retaining the section point",
+      "pointed_total_is_identity": true
+    },
+    "homomorphism": {
+      "exact_checker": {
+        "chain_curves": [
+          "f",
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "equality": "flipper Encoding equality by key-curve images",
+        "flipper_version": "0.15.6",
+        "genus": 2,
+        "geometric_scope": "five-chain subgroup after capping one of the two boundary components and retaining the other cap centre",
+        "kind": "flipper_pointed_genus2_five_chain",
+        "marked_points": 1,
+        "multiplication": "(left*right)(curve)=left(right(curve))",
+        "positive_letter": "inverse of flipper encode_twist(+1)",
+        "surface": "S_2_1"
+      },
+      "generator_map": "sigma_i maps to the right Dehn twist about curve i in the standard five-chain",
+      "independent_checker": {
+        "action": "exact Aut(F_4) action modulo simultaneous inner conjugacy",
+        "boundary_word": [
+          1,
+          -2,
+          3,
+          -4,
+          -1,
+          2,
+          -3,
+          4
+        ],
+        "capped_generator": "a5=a1^-1*a2*a3^-1*a4",
+        "cover_basis": [
+          "a1=x1*x6",
+          "a2=x2*x6",
+          "a3=x3*x6",
+          "a4=x4*x6"
+        ],
+        "equality_basis": "Dehn-Nielsen-Baer for the once-punctured surface",
+        "kind": "pointed_genus2_outer_automorphism",
+        "multiplication": "(left*right)(x)=left(right(x))",
+        "source": "B_6 standard five-chain"
+      },
+      "source": "B_6 = Mod(D^2,{1,...,6}) ~= SMod(Sigma_2^2)",
+      "target": "Gamma_(2,1)=Mod(Sigma_2,p)",
+      "topological_definition": "lift across the double branched cover, cap both boundary components, retain one cap centre p, and forget the other"
+    },
+    "independent_checker_agrees_on_recorded_words": true,
+    "independent_outer_calibration": {
+      "adjacent_braid_relations": true,
+      "closed_centrality_relator_survives": true,
+      "far_commutations": true,
+      "full_twist_is_inner_by_boundary": true,
+      "generator_inverses": true,
+      "generators_fix_boundary_word": true,
+      "palindrome_is_nonidentity": true,
+      "palindrome_square_is_inner_by_boundary": true,
+      "rank": 4
+    },
+    "known_stabilizer_certificates": {
+      "all_raw_B6_endpoints_remain_equal_pointedly": true,
+      "endpoint_checks": {
+        "b0": true,
+        "b1": true,
+        "b2": true,
+        "c": true,
+        "t_1_t_5": true,
+        "t_2_t_4": true,
+        "t_3": true
+      }
+    }
+  },
+  "research_reduction": {
+    "not_proved": [
+      "that the full pointed factorization stabilizer A_F has been computed",
+      "that any two Torelli gluing classes yield isomorphic total fibrations",
+      "that two native necks are inequivalent under arbitrary ambient diffeomorphisms"
+    ],
+    "proved_statement": "if a twisted Matsumoto self-sum has the same H1 free rank as the untwisted sum, its gluing class has a representative in the genus-two Torelli group after left multiplication by a factorization stabilizer element",
+    "reason": [
+      "free rank two forces rho(phi)L=L because L and rho(phi)L are primitive rank-two lattices",
+      "rho(A_F)=Stab_Sp4Z(L)",
+      "choose alpha in A_F with rho(alpha)=rho(phi), so alpha^-1 phi is Torelli"
+    ]
+  },
+  "schema": "huang-hurwitz/matsumoto-gluing-audit/v6",
+  "separating_curve_orbits": {
+    "all_partition_count": 10,
+    "dictionary": "a genus-two separating curve corresponds downstairs to an unordered 3+3 partition of the six branch points",
+    "matching_normalizer": "C_2 wreath S_3",
+    "not_proved": "this orbit separation does not prove d is outside A_F or that the gluing double coset of d is nontrivial",
+    "orbits": [
+      {
+        "kind": "transversal",
+        "partitions": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            0,
+            3,
+            4
+          ]
+        ],
+        "size": 4
+      },
+      {
+        "kind": "nontransversal",
+        "partitions": [
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            0,
+            4,
+            5
+          ]
+        ],
+        "size": 6
+      }
+    ],
+    "proved_consequence": "no factorization stabilizer element can conjugate c to d, since its mod-two/S_6 image must normalize the matching",
+    "source_c": {
+      "orbit": "transversal",
+      "support_partition": [
+        0,
+        1,
+        2
+      ],
+      "word": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    "targeted_d": {
+      "closed_homology_is_identity": true,
+      "orbit": "nontransversal",
+      "pointed_nonidentity": true,
+      "support_partition": [
+        0,
+        1,
+        5
+      ],
+      "word": [
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3
+      ]
+    }
+  },
+  "source": {
+    "arxiv": "math/0103135",
+    "paper": "Mustafa Korkmaz, Noncomplex smooth 4-manifolds with Lefschetz fibrations",
+    "source_archive_sha256": "2d8a6af46aa043ab51fc49cd0a3d4dd29c54917b902e71f170bd900033afcc42",
+    "textual_input": "Section 2 beta_k and beta formulas specialized to g=2, followed by Theorem 3.4",
+    "url": "https://arxiv.org/abs/math/0103135"
+  },
+  "stabilizer_certificates": {
+    "b0": {
+      "all_steps_verified": true,
+      "operation_counts": {
+        "forward_hurwitz": 14,
+        "inverse_hurwitz": 0
+      },
+      "sha256": "c72b6af9d280040cfb3935ef4c0f4203ff74e41207dfd11e4cc4beb08688501b",
+      "step_count": 14
+    },
+    "b1": {
+      "all_steps_verified": true,
+      "operation_counts": {
+        "forward_hurwitz": 21,
+        "inverse_hurwitz": 7
+      },
+      "sha256": "f9c258cbdef81d5769e76b026b9fcc5c9686ae69c8803cb2c774069c9215e493",
+      "step_count": 28
+    },
+    "b2": {
+      "all_steps_verified": true,
+      "operation_counts": {
+        "forward_hurwitz": 28,
+        "inverse_hurwitz": 14
+      },
+      "sha256": "684298766bbe2883f95a6b6c39eb5d0666ddd4f9b232ba31444a3969ea12afa6",
+      "step_count": 42
+    },
+    "c": {
+      "all_steps_verified": true,
+      "operation_counts": {
+        "forward_hurwitz": 35,
+        "inverse_hurwitz": 21
+      },
+      "sha256": "c77120c95da3a517e5dc8d38295515879e1cbadfc884d1b38bf3b958b4bea9ca",
+      "step_count": 56
+    },
+    "t_1_t_5": {
+      "all_steps_verified": true,
+      "operation_counts": {
+        "forward_hurwitz": 0,
+        "inverse_hurwitz": 2
+      },
+      "sha256": "396e987f5e1318c85e8cd1baa0a21b01492579e7cafc3a612b4e867d4ff93bd5",
+      "step_count": 2
+    },
+    "t_2_t_4": {
+      "all_steps_verified": true,
+      "operation_counts": {
+        "forward_hurwitz": 0,
+        "inverse_hurwitz": 2
+      },
+      "sha256": "f78b04d0fee4e2c944df647dd1607481fa23c6bf4a2c039f0963f8fa3faeb9af",
+      "step_count": 2
+    },
+    "t_3": {
+      "all_steps_verified": true,
+      "operation_counts": {
+        "forward_hurwitz": 0,
+        "inverse_hurwitz": 4
+      },
+      "sha256": "580cad5acb1b794da6c773c865f7d582d344a868945906e1af981fc5f3f4972e",
+      "step_count": 4
+    }
+  },
+  "torelli_stabilizer": {
+    "certified_torelli_stabilizer_elements": {
+      "construction": "J and every factor lie in A_F, so [J,g] lies in A_F intersect I_(2,1) for g=B_0,B_1,B_2,c",
+      "elements": [
+        {
+          "closed_identity": true,
+          "notation": "[J,B_0]",
+          "pointed_nonidentity": true,
+          "pushing_loop_homology": [
+            -1,
+            0,
+            0,
+            0
+          ],
+          "word": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -4,
+            -3,
+            -2,
+            1,
+            2,
+            3,
+            4,
+            -3,
+            -2,
+            -1,
+            -1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            -4,
+            -3,
+            -2,
+            -1,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            1,
+            2,
+            -3,
+            -2,
+            -1,
+            -1,
+            -2,
+            1,
+            1,
+            2,
+            3,
+            -4,
+            -3,
+            -2,
+            -1,
+            2,
+            3,
+            4,
+            -5,
+            -5,
+            -4,
+            -3,
+            -2,
+            -1
+          ]
+        },
+        {
+          "closed_identity": true,
+          "notation": "[J,B_1]",
+          "pointed_nonidentity": true,
+          "pushing_loop_homology": [
+            -3,
+            2,
+            -1,
+            1
+          ],
+          "word": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -4,
+            -3,
+            -2,
+            1,
+            2,
+            3,
+            4,
+            -3,
+            -2,
+            -1,
+            -1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            1,
+            2,
+            3,
+            4,
+            -3,
+            -2,
+            -1,
+            -1,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            1,
+            2,
+            -3,
+            -2,
+            -1,
+            -1,
+            -2,
+            1,
+            1,
+            2,
+            3,
+            -4,
+            -3,
+            -2,
+            -1,
+            2,
+            3,
+            4,
+            -5,
+            -4,
+            -3,
+            -2,
+            1,
+            2,
+            3,
+            -4,
+            -3,
+            -2,
+            -1,
+            -1
+          ]
+        },
+        {
+          "closed_identity": true,
+          "notation": "[J,B_2]",
+          "pointed_nonidentity": true,
+          "pushing_loop_homology": [
+            -2,
+            2,
+            -1,
+            1
+          ],
+          "word": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -4,
+            -3,
+            -2,
+            1,
+            2,
+            3,
+            4,
+            -3,
+            -2,
+            -1,
+            -1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            1,
+            2,
+            -3,
+            -2,
+            -1,
+            -1,
+            -2,
+            1,
+            1,
+            2,
+            3,
+            -4,
+            -3,
+            -2,
+            -1,
+            2,
+            3,
+            4,
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            2,
+            1,
+            1,
+            2,
+            -3,
+            -2,
+            -1,
+            -1,
+            -2
+          ]
+        },
+        {
+          "closed_identity": true,
+          "notation": "[J,c]",
+          "pointed_nonidentity": true,
+          "pushing_loop_homology": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            -4,
+            -3,
+            -2,
+            1,
+            2,
+            3,
+            4,
+            -3,
+            -2,
+            -1,
+            -1,
+            2,
+            1,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            1,
+            2,
+            -3,
+            -2,
+            -1,
+            -1,
+            -2,
+            1,
+            1,
+            2,
+            3,
+            -4,
+            -3,
+            -2,
+            -1,
+            2,
+            3,
+            4,
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -2
+          ]
+        }
+      ],
+      "minus_eigenspace": {
+        "basis": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -2,
+            1,
+            -1
+          ]
+        ],
+        "definition": "V_- = ker(J_*+I) in H_1(Sigma_2;Z)",
+        "integer_kernel_equations_in_cover_basis": [
+          "x_4=-x_3",
+          "x_2=-2*x_3",
+          "x_1 is free"
+        ],
+        "spanned_by": [
+          "-[J,B_0]",
+          "-([J,B_1]-3[J,B_0])"
+        ]
+      },
+      "proved_conclusion": "the pushing-loop homology image of (A_F intersect Push(pi_1(Sigma_2))) contains all of V_-"
+    },
+    "claim_status": {
+      "FFd_not_pure_hurwitz_FF": "exact_external",
+      "ambient_neck_statement": "conjecture",
+      "d_not_in_A_F": "exact_external",
+      "d_relative_double_coset_nontrivial": "exact_external",
+      "k_membership": "conjecture",
+      "k_not_in_monodromy_subgroup_M": "exact_external"
+    },
+    "class_two_monodromy_screen": {
+      "construction": "degree-two Magnus automorphisms of F_4 modulo 3, quotiented by all 3^4 inner states",
+      "d_in_projected_M": true,
+      "inner_state_count": 81,
+      "k_conjugates_each_factor_into_projected_M": true,
+      "k_in_projected_M": false,
+      "limitation": "the quotient does not exclude k from the larger Hurwitz stabilizer A_F and does not obstruct normalization of M",
+      "monodromy_subgroup": "M=<B_0,B_1,B_2,c>",
+      "projected_M_order": 216,
+      "projected_M_sha256": "c596643ed9dd8026a1ad2ec642de21faa53965a78c8d992eef2ee4e69a43bb52",
+      "proved_conclusion": "k is not in the pointed monodromy subgroup M",
+      "state_coordinate_count": 80
+    },
+    "exact_pushing_loops": {
+      "half_monodromy_commutators": [
+        {
+          "all_four_inner_automorphism_images_verified": true,
+          "equals_inverse_vanishing_cycle": true,
+          "image_in_vanishing_quotient_Z2": [
+            0,
+            0
+          ],
+          "notation": "[J,B_0]",
+          "pushing_loop": [
+            -1
+          ]
+        },
+        {
+          "all_four_inner_automorphism_images_verified": true,
+          "equals_inverse_vanishing_cycle": true,
+          "image_in_vanishing_quotient_Z2": [
+            0,
+            0
+          ],
+          "notation": "[J,B_1]",
+          "pushing_loop": [
+            -1,
+            2,
+            -3,
+            4,
+            -1,
+            2,
+            -1
+          ]
+        },
+        {
+          "all_four_inner_automorphism_images_verified": true,
+          "equals_inverse_vanishing_cycle": true,
+          "image_in_vanishing_quotient_Z2": [
+            0,
+            0
+          ],
+          "notation": "[J,B_2]",
+          "pushing_loop": [
+            4,
+            -1,
+            2,
+            -3,
+            2,
+            -1
+          ]
+        },
+        {
+          "all_four_inner_automorphism_images_verified": true,
+          "equals_inverse_vanishing_cycle": true,
+          "image_in_vanishing_quotient_Z2": [
+            0,
+            0
+          ],
+          "notation": "[J,c]",
+          "pushing_loop": [
+            3,
+            -2,
+            1,
+            -3,
+            2,
+            -1
+          ]
+        }
+      ],
+      "point_push_k": {
+        "all_four_inner_automorphism_images_verified": true,
+        "image_in_vanishing_quotient_Z2": [
+          1,
+          0
+        ],
+        "notation": "x_2 x_1^-1",
+        "proved_not_in_normal_closure_of_vanishing_cycles": true,
+        "pushing_loop": [
+          2,
+          -1
+        ]
+      },
+      "scope": "this separates k from the normal subgroup generated by the four certified vanishing-cycle pushes, not from A_F",
+      "surface_group_presentation": {
+        "generators": [
+          "x_1",
+          "x_2",
+          "x_3",
+          "x_4"
+        ],
+        "relator": [
+          1,
+          -2,
+          3,
+          -4,
+          -1,
+          2,
+          -3,
+          4
+        ],
+        "word_problem": "exact symmetrized Dehn reduction for the genus-two polygon relator"
+      }
+    },
+    "factorwise_centralizer_invariant": {
+      "closure_proof": "if a and b commute with J, then a*b*a^-1 and a commute with J; the inverse Hurwitz pair b,b^-1*a*b does too",
+      "doubled_d_target_pattern": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "doubled_source_pattern": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pure_hurwitz_invariant": true,
+      "source_pattern": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "subgroup": "C_Gamma2(J)"
+    },
+    "fundamental_group_screen": {
+      "candidate_actions_on_Z2": {
+        "d": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -2,
+            1
+          ]
+        ],
+        "k": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            -2,
+            1
+          ]
+        ]
+      },
+      "cover_basis": [
+        "x_1",
+        "x_2",
+        "x_3",
+        "x_4"
+      ],
+      "geometric_scope": "under the standard sectioned Lefschetz-fibration pi_1 presentation, ordinary fundamental group does not distinguish F F^d or F F^k from F F",
+      "proved_algebraic_conclusion": "d and k preserve the vanishing-cycle normal closure and act trivially on its quotient Z^2",
+      "quotient_map_to_Z2": {
+        "x_1": [
+          0,
+          0
+        ],
+        "x_2": [
+          1,
+          0
+        ],
+        "x_3": [
+          0,
+          1
+        ],
+        "x_4": [
+          -2,
+          1
+        ]
+      },
+      "tietze_reduction": [
+        "B_0 sets x_1=1",
+        "c then gives [x_2,x_3]=1",
+        "B_1 and B_2 reduce to x_4=x_3*x_2^-2",
+        "the quotient is freely generated abelianly by x_2,x_3"
+      ],
+      "vanishing_curve_words": {
+        "B_0": [
+          1
+        ],
+        "B_1": [
+          1,
+          -2,
+          1,
+          -4,
+          3,
+          -2,
+          1
+        ],
+        "B_2": [
+          1,
+          -2,
+          3,
+          -2,
+          1,
+          -4
+        ],
+        "c": [
+          1,
+          -2,
+          3,
+          -1,
+          2,
+          -3
+        ]
+      }
+    },
+    "half_monodromy": {
+      "closed_homology_matrix": [
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ]
+      ],
+      "closed_square_is_identity": true,
+      "geometric_interpretation": "the nonhyperelliptic genus-two involution commuting with the four Matsumoto vanishing twists after forgetting the section point",
+      "notation": "J=B_0 B_1 B_2 c",
+      "word": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        -4,
+        -3,
+        -2,
+        1,
+        2,
+        3,
+        4,
+        -3,
+        -2,
+        -1,
+        -1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        -2,
+        -1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ]
+    },
+    "point_push_k": {
+      "closed_homology_is_identity": true,
+      "closed_identity": true,
+      "conjugated_factor_centralizer_pattern": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "conjugated_point_push_cocycle_vectors": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          -2,
+          1,
+          -1
+        ],
+        [
+          -2,
+          2,
+          -1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          -2,
+          1,
+          -1
+        ],
+        [
+          -2,
+          2,
+          -1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "notation": "k=[r,t_1]",
+      "source_point_push_cocycle_vectors": [
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -3,
+          2,
+          -1,
+          1
+        ],
+        [
+          -2,
+          2,
+          -1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -3,
+          2,
+          -1,
+          1
+        ],
+        [
+          -2,
+          2,
+          -1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "status": "the closed centralizer invariant is silent; an exact finite outer quotient proves k is not in the monodromy subgroup M, while membership in A_F remains unresolved",
+      "word": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        5,
+        4,
+        3,
+        2,
+        1,
+        -2,
+        -3,
+        -4,
+        -5,
+        -5,
+        -4,
+        -3,
+        -2,
+        -1,
+        -1
+      ]
+    },
+    "separating_twist_d": {
+      "closed_homology_is_identity": true,
+      "conjugated_factor_centralizer_pattern": [
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "noncommuting_zero_based_factor_indices": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "notation": "d=(t_4 t_3)^6",
+      "proof_scope": "pointed equivalence would descend to closed equivalence, where the exact factorwise centralizer invariant separates both pairs",
+      "proved_conclusions": [
+        "F^d is not pure-Hurwitz equivalent to F in Gamma_(2,1)",
+        "d is not in A_F",
+        "the Torelli gluing double coset of d is nontrivial",
+        "F F^d is not pure-Hurwitz equivalent to F F in Gamma_(2,1)"
+      ],
+      "sphere_witness": {
+        "after_coordinates": [
+          64,
+          55,
+          39,
+          17,
+          73,
+          73,
+          17,
+          17,
+          9,
+          16,
+          56,
+          0
+        ],
+        "before_coordinates": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "commutator_is_nonidentity": true,
+        "commutator_word": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          -4,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          -3,
+          -2,
+          -1,
+          -1,
+          2,
+          1,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          2,
+          1,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -1,
+          -2,
+          -3,
+          -4,
+          -3,
+          -4,
+          -3,
+          -4,
+          -3,
+          -4,
+          -3,
+          -4,
+          -3,
+          -4,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          -1,
+          -2,
+          1,
+          1,
+          2,
+          3,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          4,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          2,
+          1,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          -1,
+          -2,
+          -3,
+          -4,
+          -3,
+          -4,
+          -3,
+          -4,
+          -3,
+          -4,
+          -3,
+          -4,
+          -3,
+          -4
+        ],
+        "test_lamination": "SB_6:a",
+        "zero_based_factor_index": 2
+      },
+      "word": [
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3,
+        4,
+        3
+      ]
+    }
+  }
+}

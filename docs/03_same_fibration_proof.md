@@ -241,7 +241,11 @@ The repository retains:
 - a deterministic independent replayer that checks every local move and
   the ordered product;
 - longer generated examples of the substitution algorithm; and
-- a Lean proof of the integer-kernel calculation.
+- Lean 4 formalizations of the abstract Hurwitz kernel
+  (`Huang/CertificateKernel.lean`), the universal equal-product block shuttle
+  (`Huang/BlockShuttle.lean`), the integer-kernel calculation
+  (`Huang/WBlockFamily.lean`), and the full infinite literal W-block
+  classification (`Huang/WBlockClassification.lean`).
 
 These artifacts check encoded algebra. They do not replace the
 source-identification, mapping-class, or geometric arguments above.

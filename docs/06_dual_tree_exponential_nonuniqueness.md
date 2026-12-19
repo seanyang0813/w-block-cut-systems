@@ -109,10 +109,14 @@ is pure-Hurwitz equivalent in \(\Gamma_2^1\) to \(W(A)\).
   from all separating circles \(\gamma_e\), and choose a regular point
   \(p\in\operatorname{int}(D_p)\).
 
-  Form the fiber sum along the regular fiber \(f(A')^{-1}(p)\): remove
+  Form the fiber sum along the regular fiber \(f(A')^{-1}(p)\): fix a
+  basepoint \(q_0\in S^2\) and choose an embedded arc \(\alpha\) from \(q_0\)
+  to \(\partial D_p\) disjoint from the existing Hurwitz arc tree \(\Gamma\)
+  (possible since \(S^2\setminus\Gamma\cong\mathbb R^2\)). Remove
   \(\operatorname{int}(D_p)\) and glue in the punctured base of
   \(W_{\ell(v)}\) along \(\gamma_{\{u,v\}}=\partial D_p\) via the identity
-  in \(\Gamma_2^1\). Geometrically:
+  in \(\Gamma_2^1\) with respect to the fiber trivialization transported
+  along \(\alpha\). Geometrically:
   1. every existing separating circle \(\gamma_e\) (\(e\in E(T')\)) remains a
      separating circle in the new base \(S^2\);
   2. \(\gamma_{\{u,v\}}\) is a new separating circle bounding a disk containing
@@ -122,7 +126,9 @@ is pure-Hurwitz equivalent in \(\Gamma_2^1\) to \(W(A)\).
      (indecomposable), and the complement piece for every \(w\in V(T')\) keeps
      the exact same capped fibration \(W_{\ell(w)}\) (only \(u\) gains one
      extra boundary component, corresponding to gluing \(W_{\ell(v)}\) in
-     \(\operatorname{int}(D)\));
+     \(\operatorname{int}(D_p)\); because \(\pi_1(\operatorname{Diff}^+(\Sigma_2))=1\)
+     by Earle--Eells, capping each \(\Sigma_2\times S^1\) boundary component
+     with \(\Sigma_2\times D^2\) yields a unique closed fibration);
   4. hence the new system \(\mathcal Y'=\mathcal Y_{T',\ell|_{T'}}\cup\{f^{-1}(\gamma_{\{u,v\}})\}\)
      is complete and has dual tree \((T,\,w\mapsto e(W_{\ell(w)}))\).
 
@@ -324,7 +330,9 @@ Notice \(w(L)+w(R)=3m\) and \(f(L)+f(R)=10m\) for every cut.
 Partition the cuts into:
 
 - **Left-pure** (\(1\le e\le m\)): \(L=W_1^{a_1}W_2^{a_2}\) with
-  \(a_1=\min(e,m-r)\), \(a_2=e-a_1\ge0\); \(R=W_2^{m-e}W_3^rW_4^{m-r}\).
+  \(a_1=\min(e,m-r)\), \(a_2=e-a_1\ge0\);
+  \(R=W_1^{m-r-a_1}W_2^{r-a_2}W_3^rW_4^{m-r}\) (note that
+  \((m-r-a_1)+(r-a_2)=m-e\)).
   Here:
   \[
   w(L)=e\le m,
@@ -367,10 +375,17 @@ system \(\mathcal Y_{m,r}\) contains \(2m-1\) distinct orbits.*
 
 **Proof.**
 
-**Necessity (unordered \((n,s)\) invariant).** Any self-diffeomorphism
-carrying \(Y_1\) to \(Y_2\) restricts to diffeomorphisms between the two
-complementary pieces (possibly swapped), preserving their Euler
-characteristics and signatures. For genus two,
+**Necessity (unordered \((n,s)\) invariant).** Because
+\(\sigma(X_m)=-14m\ne0\), every self-diffeomorphism
+\(\Psi\in\operatorname{Diff}(X_m)\) is orientation-preserving
+(\(\operatorname{Diff}(X_m)=\operatorname{Diff}^+(X_m)\)). Any
+\(\Psi\) carrying \(Y_1\) to \(Y_2\) therefore restricts to
+orientation-preserving diffeomorphisms between the two complementary
+pieces \(P_L,P_R\) (possibly swapped), preserving their Euler
+characteristics and signatures. Since \(e(X_S)=e(P_S)-2\) and
+\(\sigma(X_S)=\sigma(P_S)\) by Novikov additivity
+(\(\sigma(\Sigma_2\times D^2)=0\)), \(\Psi\) preserves the unordered pair
+\(\{(e(X_L),\sigma(X_L)),(e(X_R),\sigma(X_R))\}\). For genus two,
 \(e(X_S)=n+s-4\) and \(\sigma(X_S)=-(3n+s)/5\) invert linearly to
 \[
 n=\frac{-e-5\sigma-4}{2},

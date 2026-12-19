@@ -54,14 +54,21 @@ The W family is not separated by component count:
 - every displayed system has \(2m-1\) splitting hypersurfaces;
 - the equivalence is proved in \(\Gamma_2^1\), preserving a section of square
   \(-2m\);
-- the intrinsic complement Euler multiset, rather than cardinality, recovers
-  the parameter \(r\); and
+- the intrinsic complement Euler multiset — and more sharply the full
+  vertex-weighted dual tree \(\mathcal T_2(\mathcal Y)\) in
+  `06_dual_tree_exponential_nonuniqueness.md` — separates exponentially many
+  ambient orbits even at fixed summand multiset, fixed interface count, and
+  fixed dual graph \(P_{2m}\);
+- individual-neck orbits are classified for all sorted `D_{m,r}` path cuts in
+  `06_dual_tree_exponential_nonuniqueness.md` and refined across all literal
+  W-block tree cuts (with complement-\(\pi_1\) separation beyond \((e,\sigma)\))
+  in `07_single_neck_lattice_and_pi1_separation.md`; and
 - all literal W-products are classified by the monoid
   \(\mathbb N^4/\langle e_1+e_4=e_2+e_3\rangle\).
 
 These are the precise distinctions recorded by this repository. No exhaustive
-classification of all decompositions, no individual-interface theorem, and no
-literature novelty are claimed.
+classification of all (possibly non-W) decompositions of \(X_m\) and no
+unconfirmed literature novelty are claimed.
 
 ## Sources
 

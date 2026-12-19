@@ -1,0 +1,31 @@
+{
+  "negative_controls_passed": 8,
+  "new_producer_or_adjoint_inverse_Smith_solver_imported": false,
+  "result": {
+    "cases": [
+      {
+        "adjoint_columns": 8,
+        "fiber_shear_counterexample_to_automatic_mu_preservation": true,
+        "maximum_lift_coefficient": 6,
+        "native_deck_actions_checked": 9,
+        "parameter": 0,
+        "primitive_embedding": "-2 A8"
+      },
+      {
+        "adjoint_columns": 8,
+        "fiber_shear_counterexample_to_automatic_mu_preservation": true,
+        "maximum_lift_coefficient": 6,
+        "native_deck_actions_checked": 9,
+        "parameter": -3,
+        "primitive_embedding": "-2 A8"
+      }
+    ],
+    "discriminant_group": "(C2)^7 + C18",
+    "lattice_determinant": 2304,
+    "paired_section_comparison_constructed": false,
+    "relative_k_or_geometric_realization_checked": false
+  },
+  "schema": "matsumoto-section-augmentation-replay/v1",
+  "shared_earlier_exact_source_constructor": true,
+  "valid_radical_shift_of_lift_accepted": true
+}

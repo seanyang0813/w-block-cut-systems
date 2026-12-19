@@ -1,0 +1,26 @@
+{
+  "negative_controls_passed": 9,
+  "new_linear_or_adjoint_or_binomial_root_producer_imported": false,
+  "old_paired_map_rejected_specifically_for_section_defect": true,
+  "result": {
+    "Z3_or_integral_descent_proved": false,
+    "adjoint_exact_nilpotence": 10,
+    "coefficient_ring": "F3[C3 x C3]",
+    "dimension": 125,
+    "exterior_kernel_dimension": 116,
+    "exterior_restriction_inverse_and_form_checked": true,
+    "full_pairing_congruence_checked": true,
+    "geometric_equivalence_inferred": false,
+    "independent_root_is_adjoint_power": 13,
+    "inherited_exterior_boundary_sweeps_checked": 20,
+    "linear_and_marked_adjoint_stages_checked": true,
+    "native_boundary_columns_checked": 21,
+    "native_deck_elements_checked": 9,
+    "section_projection_rows_checked": 9,
+    "solver_coefficient_ranks_independently_recomputed": false,
+    "two_sided_inverse_checked": true
+  },
+  "schema": "matsumoto-mod3-section-paired-replay/v1",
+  "shared_earlier_exact_source_basis": true,
+  "valid_section_preserving_radical_shear_accepted": true
+}

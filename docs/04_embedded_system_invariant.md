@@ -183,13 +183,14 @@ The total space \(X_m\) satisfies the following standard properties for every
   the signature is \(\sigma(X_m)=-14m\ne0\). Because an orientation-reversing
   diffeomorphism negates the signature, every self-diffeomorphism of \(X_m\)
   is orientation-preserving.
-- **Simple connectivity (\(\pi_1(X_m)=1\)):** in the presentation
-  \(D_{m,0}=W_1^mW_4^m\), the inclusion of a regular fiber induces a
-  surjection on \(\pi_1\) for every Lefschetz fibration (in particular on each
-  summand and complement piece), and \(\pi_1(W_4)=1\) kills the image of
-  \(\pi_1(F)\) in the complement of the cut interfaces. Applying
-  Seifert--van Kampen inductively along the separating
-  \(\Sigma_2\times S^1\) interfaces yields \(\pi_1(X_m)=1\).
+- **Simple connectivity (\(\pi_1(X_m)=1\)):** because \((X_m,f_m,S_m)\) is a
+  closed Lefschetz fibration over \(S^2\) admitting a section \(S_m\), the
+  inclusion of a regular fiber \(F\hookrightarrow X_m\) induces a surjection
+  \(\pi_1(F)\twoheadrightarrow\pi_1(X_m)\) whose kernel is normally generated
+  by the vanishing cycles of \(D_{m,0}=W_1^mW_4^m\) (Gompf--Stipsicz,
+  Proposition 8.1.9). Since \(D_{m,0}\) contains a copy of \(W_4\) and
+  \(\pi_1(X_{W_4})=1\) (so the vanishing cycles of \(W_4\) already normally
+  generate \(\pi_1(F)\)), it follows immediately that \(\pi_1(X_m)=1\).
 - **Symplectic Kodaira dimension (\(\kappa(X_m)=2\)):** as a fiber sum of
   \(2m\ge2\) nontrivial relatively minimal genus-two Lefschetz fibrations,
   \(X_m\) is symplectically minimal by Usher's theorem. Using

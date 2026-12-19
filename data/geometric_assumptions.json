@@ -1,0 +1,80 @@
+{
+  "assumptions": [
+    {
+      "id": "GEO-STANDARD-CHAIN",
+      "source": "Huang Figure 1",
+      "statement": "The pictured standard curves c_1,...,c_5 correspond in order to the five algebraic chain generators, to the stated homology classes, and to the five adjacent right half-twists in the selected SB_6 chart.",
+      "status": "geometric_assumption",
+      "needed_evidence": "A labelled six-branch-point chart, exact flipper coordinate records for all five quotient arcs, and an independently reviewed braid/path encoding."
+    },
+    {
+      "id": "GEO-FIGURE-ORIENTATION",
+      "source": "Huang Figures 1-9",
+      "statement": "The page orientation, point at infinity, and above/below winding choices match the right-handed adapter convention used by the exact engines.",
+      "status": "geometric_assumption",
+      "needed_evidence": "An oriented local comparison between a labelled paper arc, the flipper coordinate, and the Artin generator action."
+    },
+    {
+      "id": "GEO-FIGURE-CROSSINGS",
+      "source": "Huang vector PDF figures",
+      "statement": "Every manually transcribed crossing, endpoint, puncture-passing order, and closed-curve puncture partition matches the intended isotopy class relative to all six branch points.",
+      "status": "geometric_assumption",
+      "needed_evidence": "Reviewed combinatorial path records; vector-path proximity alone is not enough."
+    },
+    {
+      "id": "GEO-BK-FIGURE-3",
+      "source": "Huang Figure 3",
+      "statement": "The seven Baykur-Korkmaz labels e,x_1,x_2,x_3,d,B_2,C are the pictured curves and have the stated separating types.",
+      "status": "geometric_assumption",
+      "needed_evidence": "Independent 12-coordinate flipper and braid/path transcriptions of all seven quotient curves, checked against Figure 3 rather than derived from Figure 8."
+    },
+    {
+      "id": "GEO-BK-FIGURE-8",
+      "source": "Huang Section 4 and Figure 8",
+      "statement": "For phi=t_1^-2 t_5, the six direct quotient identifications and the z -> z' -> z'' -> bar(E) calculation in Figure 8 are correct.",
+      "status": "geometric_assumption",
+      "needed_evidence": "Exact flipper coordinates for every input/intermediate and independent Artin path words replaying all displayed actions."
+    },
+    {
+      "id": "GEO-BK-UPSTAIRS-LIFT",
+      "source": "Huang Section 3 and Figure 8",
+      "statement": "The checked quotient identities lift to the asserted genus-2 curve identities, with no untracked hyperelliptic central discrepancy.",
+      "status": "geometric_assumption",
+      "needed_evidence": "An explicit branched-cover lift rule and agreement with the exact homology/central component."
+    },
+    {
+      "id": "GEO-XIAO-FIGURES-5-7",
+      "source": "Huang Figures 5, 6, and 7",
+      "statement": "The pictured branch-point isotopy transports Xiao's labelled P,Q_i,R_i curves to the standardized quotient curves and chosen genus-2 lifts in Figure 7.",
+      "status": "geometric_assumption",
+      "needed_evidence": "A full labelled ambient braid for Figure 6, exact transported curve coordinates, and a proof that each Figure 7 lift projects to its claimed quotient curve."
+    },
+    {
+      "id": "GEO-XIAO-FIGURE-9",
+      "source": "Huang Section 4 and Figure 9",
+      "statement": "The five direct Xiao-Hamada identifications and the two nontrivial quotient actions producing bar(E) and bar(gamma) are correct; the omitted input bars in Figure 9 are interpreted downstairs.",
+      "status": "geometric_assumption",
+      "needed_evidence": "Exact flipper and independent Artin checks of every Figure 9 input, intermediate, and output."
+    },
+    {
+      "id": "GEO-XIAO-UPSTAIRS-LIFT",
+      "source": "Huang Sections 3-4 and Figures 7-9",
+      "statement": "The Xiao quotient computations lift to the asserted genus-2 factors with the recorded separating types and no untracked hyperelliptic central discrepancy.",
+      "status": "geometric_assumption",
+      "needed_evidence": "Explicit double-cover lift data, connectedness/type checks, and agreement with homology/central data."
+    },
+    {
+      "id": "GEO-RED-RAMIFICATION-POINTS",
+      "source": "Huang Figures 2 and 5 and Remark 4.1",
+      "statement": "The three red branch points and their lifted ramification/section points are tracked consistently, and any claimed Mod(Sigma_2^3) lift fixes the parameterized boundaries pointwise.",
+      "status": "geometric_assumption",
+      "needed_evidence": "A labelled branch-point correspondence and boundary-parameterized lift certificate."
+    }
+  ],
+  "policy": {
+    "accepted_status_for_unconditional_geometry": "verified_exact",
+    "current_status": "all entries remain geometric_assumption",
+    "prohibition": "No entry may be discharged by raster-image similarity alone."
+  },
+  "schema": "huang-hurwitz/geometric-assumptions/v1"
+}

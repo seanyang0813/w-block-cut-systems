@@ -1,0 +1,511 @@
+{
+  "geometric_assumptions": [
+    "GEO-STANDARD-CHAIN",
+    "GEO-FIGURE-ORIENTATION",
+    "GEO-FIGURE-CROSSINGS",
+    "GEO-XIAO-FIGURES-5-7",
+    "GEO-XIAO-FIGURE-9",
+    "GEO-XIAO-UPSTAIRS-LIFT"
+  ],
+  "goal": "Hamada",
+  "initial": "Xiao",
+  "result": {
+    "algorithm": "deterministic bidirectional breadth-first search",
+    "all_shortest_move_sequences_enumerated": true,
+    "all_shortest_paths_enumerated": true,
+    "bounds": {
+      "max_depth": 4,
+      "move_set": [
+        "forward_hurwitz at every adjacent position",
+        "inverse_hurwitz at every adjacent position",
+        "cyclic left by every nonzero amount"
+      ],
+      "state_cap_per_direction": 100000
+    },
+    "canonicalization": {
+      "digest": "SHA-256 is report-only; equality uses the full exact tuple",
+      "goal_digest": "d139d7232bf05c074b04fbd9ecb3cb8bdfd292e83f38105d4de0ac35dd3c2249",
+      "model_kind": "faithful_hyperelliptic_genus2",
+      "start_digest": "9ec92cbd4c9a0527ba6a1ebff1eccf45f41123fd460a359d11ba91d25444e230",
+      "state": "ordered tuple of per-factor (flipper identify, integral H_1 matrix) keys"
+    },
+    "depth": 4,
+    "exhausted_within_bound": false,
+    "found": true,
+    "minimality_certified": true,
+    "operations": [
+      {
+        "amount": 6,
+        "kind": "cyclic_permutation"
+      },
+      {
+        "index": 4,
+        "kind": "forward_hurwitz"
+      },
+      {
+        "index": 1,
+        "kind": "inverse_hurwitz"
+      },
+      {
+        "index": 2,
+        "kind": "inverse_hurwitz"
+      }
+    ],
+    "pruning_invariants": [
+      "fixed factor count",
+      "identity total monodromy in the exact faithful_hyperelliptic_genus2 model",
+      "canonical visited-state deduplication",
+      "every declared move generated from every expanded state",
+      "no heuristic or beam pruning"
+    ],
+    "shortest_move_sequence_count": 12,
+    "shortest_move_sequences": [
+      [
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 4,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      [
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 4,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      [
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 4,
+          "kind": "forward_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 3,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 3,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 3,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 4,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 4,
+          "kind": "forward_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 3,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 3,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 4,
+          "kind": "forward_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 3,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        }
+      ]
+    ],
+    "shortest_path_count": 12,
+    "shortest_path_count_exact": true,
+    "shortest_path_counting": "distinct canonical state sequences",
+    "shortest_paths": [
+      [
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 4,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      [
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 4,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      [
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 4,
+          "kind": "forward_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 3,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 3,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 3,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 4,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 4,
+          "kind": "forward_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 3,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 3,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 4,
+          "kind": "forward_hurwitz"
+        }
+      ],
+      [
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 3,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        }
+      ]
+    ],
+    "statistics": {
+      "generated_edges": 684,
+      "truncated": false,
+      "visited_backward": 195,
+      "visited_forward": 195,
+      "visited_total_before_intersection_dedup": 390
+    }
+  },
+  "schema": "huang-hurwitz/all-shortest-paths/v1",
+  "title": "All Xiao-to-Hamada depth-4 geodesics"
+}

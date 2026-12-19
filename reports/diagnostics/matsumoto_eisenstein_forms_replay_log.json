@@ -1,0 +1,254 @@
+{
+  "negative_controls_passed": 6,
+  "producer_Hermite_Smith_Euclid_LLL_used_at_this_layer": false,
+  "results": [
+    {
+      "components": [
+        {
+          "O_rank": 12,
+          "both_trace_inversion_equations_checked": true,
+          "character": [
+            1,
+            0
+          ],
+          "form_denominator": 9,
+          "local_determinant_input": {
+            "congruence_det_surjectivity_is_ordinary_proof_not_finite_test": true,
+            "exact_quasi_reflection_controls": 9,
+            "global_unitary_surjectivity_mod_lambda5_is_false": true,
+            "scaled_unit_norm": -11,
+            "unit_norm_basis_index": 0
+          },
+          "scaled_Z_cokernel": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "scaled_determinant": 9,
+          "scaled_rank_mod_lambda": 8,
+          "signature": [
+            2,
+            10
+          ]
+        },
+        {
+          "O_rank": 12,
+          "both_trace_inversion_equations_checked": true,
+          "character": [
+            0,
+            1
+          ],
+          "form_denominator": 9,
+          "local_determinant_input": {
+            "congruence_det_surjectivity_is_ordinary_proof_not_finite_test": true,
+            "exact_quasi_reflection_controls": 9,
+            "global_unitary_surjectivity_mod_lambda5_is_false": true,
+            "scaled_unit_norm": -38,
+            "unit_norm_basis_index": 4
+          },
+          "scaled_Z_cokernel": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "scaled_determinant": 9,
+          "scaled_rank_mod_lambda": 8,
+          "signature": [
+            2,
+            10
+          ]
+        },
+        {
+          "O_rank": 12,
+          "both_trace_inversion_equations_checked": true,
+          "character": [
+            1,
+            1
+          ],
+          "form_denominator": 9,
+          "local_determinant_input": {
+            "congruence_det_surjectivity_is_ordinary_proof_not_finite_test": true,
+            "exact_quasi_reflection_controls": 9,
+            "global_unitary_surjectivity_mod_lambda5_is_false": true,
+            "scaled_unit_norm": -74,
+            "unit_norm_basis_index": 1
+          },
+          "scaled_Z_cokernel": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "scaled_determinant": 9,
+          "scaled_rank_mod_lambda": 8,
+          "signature": [
+            2,
+            10
+          ]
+        },
+        {
+          "O_rank": 12,
+          "both_trace_inversion_equations_checked": true,
+          "character": [
+            1,
+            2
+          ],
+          "form_denominator": 9,
+          "local_determinant_input": {
+            "congruence_det_surjectivity_is_ordinary_proof_not_finite_test": true,
+            "exact_quasi_reflection_controls": 9,
+            "global_unitary_surjectivity_mod_lambda5_is_false": true,
+            "scaled_unit_norm": -11,
+            "unit_norm_basis_index": 4
+          },
+          "scaled_Z_cokernel": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "scaled_determinant": 9,
+          "scaled_rank_mod_lambda": 8,
+          "signature": [
+            2,
+            10
+          ]
+        }
+      ],
+      "parameter": 0,
+      "whole_global_integer_basis_checked": true
+    },
+    {
+      "components": [
+        {
+          "O_rank": 12,
+          "both_trace_inversion_equations_checked": true,
+          "character": [
+            1,
+            0
+          ],
+          "form_denominator": 9,
+          "local_determinant_input": {
+            "congruence_det_surjectivity_is_ordinary_proof_not_finite_test": true,
+            "exact_quasi_reflection_controls": 9,
+            "global_unitary_surjectivity_mod_lambda5_is_false": true,
+            "scaled_unit_norm": -11,
+            "unit_norm_basis_index": 0
+          },
+          "scaled_Z_cokernel": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "scaled_determinant": 9,
+          "scaled_rank_mod_lambda": 8,
+          "signature": [
+            2,
+            10
+          ]
+        },
+        {
+          "O_rank": 12,
+          "both_trace_inversion_equations_checked": true,
+          "character": [
+            0,
+            1
+          ],
+          "form_denominator": 9,
+          "local_determinant_input": {
+            "congruence_det_surjectivity_is_ordinary_proof_not_finite_test": true,
+            "exact_quasi_reflection_controls": 9,
+            "global_unitary_surjectivity_mod_lambda5_is_false": true,
+            "scaled_unit_norm": -38,
+            "unit_norm_basis_index": 2
+          },
+          "scaled_Z_cokernel": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "scaled_determinant": 9,
+          "scaled_rank_mod_lambda": 8,
+          "signature": [
+            2,
+            10
+          ]
+        },
+        {
+          "O_rank": 12,
+          "both_trace_inversion_equations_checked": true,
+          "character": [
+            1,
+            1
+          ],
+          "form_denominator": 9,
+          "local_determinant_input": {
+            "congruence_det_surjectivity_is_ordinary_proof_not_finite_test": true,
+            "exact_quasi_reflection_controls": 9,
+            "global_unitary_surjectivity_mod_lambda5_is_false": true,
+            "scaled_unit_norm": -74,
+            "unit_norm_basis_index": 1
+          },
+          "scaled_Z_cokernel": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "scaled_determinant": 9,
+          "scaled_rank_mod_lambda": 8,
+          "signature": [
+            2,
+            10
+          ]
+        },
+        {
+          "O_rank": 12,
+          "both_trace_inversion_equations_checked": true,
+          "character": [
+            1,
+            2
+          ],
+          "form_denominator": 9,
+          "local_determinant_input": {
+            "congruence_det_surjectivity_is_ordinary_proof_not_finite_test": true,
+            "exact_quasi_reflection_controls": 9,
+            "global_unitary_surjectivity_mod_lambda5_is_false": true,
+            "scaled_unit_norm": -11,
+            "unit_norm_basis_index": 4
+          },
+          "scaled_Z_cokernel": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "scaled_determinant": 9,
+          "scaled_rank_mod_lambda": 8,
+          "signature": [
+            2,
+            10
+          ]
+        }
+      ],
+      "parameter": -3,
+      "whole_global_integer_basis_checked": true
+    }
+  ],
+  "schema": "matsumoto-eisenstein-forms-replay/v1",
+  "scope": "exact global O-bases and forms; not conductor-gluing or geometry",
+  "standard_model_control": {
+    "actual_global_standardization_is_ordinary_proof_not_matrix_certificate": true,
+    "rank_mod_lambda": 8,
+    "scaled_determinant": 9,
+    "scaled_form": "-I8 orthogonal H_lambda orthogonal H_lambda",
+    "signature": [
+      2,
+      10
+    ]
+  }
+}

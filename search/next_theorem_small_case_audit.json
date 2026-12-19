@@ -1,0 +1,86 @@
+{
+  "claim_levels": {
+    "W5_Humphries_generation": "assumption",
+    "W5_conjugation_collapse": "exact_external",
+    "W5_source_word": "assumption",
+    "genus2_geography_constraints": "assumption",
+    "kappa_one_same_profile_existence": "conjecture",
+    "m1_ambient_orbit_exhaustiveness": "conjecture",
+    "m1_type_profile_exhaustiveness": "exact_external"
+  },
+  "direction_A_m1": {
+    "admissible_prime_type_profiles": [
+      [
+        [
+          4,
+          3
+        ],
+        [
+          18,
+          1
+        ]
+      ],
+      [
+        [
+          6,
+          2
+        ],
+        [
+          16,
+          2
+        ]
+      ]
+    ],
+    "m2_started": false,
+    "maximum_number_of_nontrivial_summands": 2,
+    "minimum_nontrivial_summand_n_plus_7s": 20,
+    "not_proved": "there are exactly two ambient Diff(X_1)-orbits of prime cut systems; same-profile summand fibrations, gluings, and neck embeddings remain unclassified",
+    "proved": "every prime fiber-sum decomposition has exactly two summands and one of the two displayed numerical profiles",
+    "reason_m2_deferred": "m=1 reveals no invariant or classification mechanism that upgrades numerical profile exhaustiveness to neck-orbit exhaustiveness",
+    "total_n_plus_7s": 50,
+    "total_type": [
+      22,
+      4
+    ]
+  },
+  "direction_B_kappa_one": {
+    "Baykur_problem_9_relation": "the genus-two specialization is rigid at the coarse level of summand total-space diffeomorphism types; same-profile gluing or embedded-neck nonuniqueness would be a strictly finer question, not a positive answer to Problem 9 as stated",
+    "profiles": {
+      "(12,4)": "(6,2)+(6,2)",
+      "(26,2)": "(6,2)+(20,0)",
+      "(40,0)": "(20,0)+(20,0)"
+    },
+    "smallest_surviving_test": "the homogeneous (12,4) profile built from two type-(6,2) blocks, where the Matsumoto monodromy subgroup is not assumed to be the full mapping class group",
+    "standard_mixed_profile_screen": {
+      "W5_factor_labels": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c5",
+        "c4",
+        "c3",
+        "c2",
+        "c1",
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c5",
+        "c4",
+        "c3",
+        "c2",
+        "c1"
+      ],
+      "candidate": "W2 W5^phi of total type (26,2)",
+      "double_coset_consequence": "the W5-side automorphism image is the whole mapping class group, so the ordinary gluing double-coset set is a singleton",
+      "generation_input": "the five source chain twists are the standard Humphries generators of Gamma_2^1",
+      "relative_consequence": "W2 W5^phi ~_H W2 W5 by moves confined to the W5 side, so the selected native neck is preserved",
+      "structural_result": "because W5 factors the central t_delta and its factors generate the relevant group, Auroux Lemma 6(b) gives W5^phi ~_H W5 for every phi",
+      "verdict": "the standard W2/W5 conjugation family cannot produce same-profile neck nonuniqueness"
+    }
+  },
+  "schema": "huang-hurwitz/next-theorem-small-case-audit/v1"
+}

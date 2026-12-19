@@ -1,0 +1,54 @@
+{
+  "claim_status": "exact_external integer and finite-field controls; geometric realization is an ordinary published-theorem application",
+  "parity_character_dimension": 5,
+  "results": [
+    {
+      "all_five_parity_characters_have_integral_invariant_lifts": true,
+      "augmentation_plus_13_free_fixed_dimension_mod3": 14,
+      "dual_fixed_dimension_mod3": 16,
+      "finite_even_realization_module_hypothesis_fails": true,
+      "group_ring_norm_coefficients": [
+        -729,
+        -729,
+        -729,
+        -729,
+        -729,
+        -729,
+        -729,
+        -729,
+        -729
+      ],
+      "homology_fixed_dimension_mod3": 15,
+      "integer_norm": -729,
+      "native_deck_labels_checked": 9,
+      "odd_fixed_vector": "sum_g rho(g) e_0",
+      "parameter": 0,
+      "theorem9_4_module_is": "H_2(B;Lambda)=M, NOT its cohomological dual"
+    },
+    {
+      "all_five_parity_characters_have_integral_invariant_lifts": true,
+      "augmentation_plus_13_free_fixed_dimension_mod3": 14,
+      "dual_fixed_dimension_mod3": 16,
+      "finite_even_realization_module_hypothesis_fails": true,
+      "group_ring_norm_coefficients": [
+        -729,
+        -729,
+        -729,
+        -729,
+        -729,
+        -729,
+        -729,
+        -729,
+        -729
+      ],
+      "homology_fixed_dimension_mod3": 15,
+      "integer_norm": -729,
+      "native_deck_labels_checked": 9,
+      "odd_fixed_vector": "sum_g rho(g) e_0",
+      "parameter": -3,
+      "theorem9_4_module_is": "H_2(B;Lambda)=M, NOT its cohomological dual"
+    }
+  ],
+  "schema": "matsumoto-secondary-parity-gate/v1",
+  "scope": "parity can be removed; no claim that the remaining even secondary form is geometrically removable"
+}

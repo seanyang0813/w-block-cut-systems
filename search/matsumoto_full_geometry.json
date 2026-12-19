@@ -1,0 +1,174 @@
+{
+  "closed_tuple_equal": true,
+  "d_conjugate": [
+    4,
+    5,
+    3,
+    -5,
+    -3,
+    -4
+  ],
+  "explicit_braid_word": [
+    4,
+    5,
+    4,
+    5,
+    4,
+    5,
+    4,
+    5,
+    4,
+    5,
+    4,
+    5,
+    -1,
+    -2,
+    -1,
+    -2,
+    -1,
+    -2,
+    -1,
+    -2,
+    -1,
+    -2,
+    -1,
+    -2
+  ],
+  "exponent_sum": 0,
+  "kernel_braid_word": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    -4,
+    -3,
+    -2,
+    1,
+    2,
+    3,
+    4,
+    -3,
+    -2,
+    -1,
+    -1,
+    2,
+    1,
+    1,
+    2,
+    3,
+    -2,
+    -1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    -3,
+    -2,
+    -1,
+    -1,
+    -2,
+    1,
+    1,
+    2,
+    3,
+    -4,
+    -3,
+    -2,
+    -1,
+    2,
+    3,
+    4,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    -1,
+    -2,
+    -1,
+    -2,
+    -1,
+    -2,
+    -1,
+    -2,
+    -1,
+    -2,
+    -1,
+    -2
+  ],
+  "kernel_identity_closed": true,
+  "kernel_nonidentity_raw": true,
+  "kernel_word": [
+    5,
+    3,
+    -5,
+    -3
+  ],
+  "lost_projection_control": {
+    "is_in_H": false,
+    "normal_form": {
+      "j_parity": 0,
+      "syllables": [
+        {
+          "a_power": 0,
+          "kind": "ad",
+          "word": [
+            1
+          ]
+        },
+        {
+          "a_power": 0,
+          "kind": "bc",
+          "word": [
+            1
+          ]
+        },
+        {
+          "a_power": 1,
+          "kind": "ad",
+          "word": []
+        },
+        {
+          "a_power": 0,
+          "kind": "bc",
+          "word": [
+            -1
+          ]
+        },
+        {
+          "a_power": 0,
+          "kind": "ad",
+          "word": [
+            -1
+          ]
+        }
+      ]
+    },
+    "word": [
+      4,
+      2,
+      1,
+      -2,
+      -4
+    ]
+  },
+  "not_checked": [
+    "two-boundary Hurwitz equivalence of the capped-equal tuples",
+    "existence or nonexistence of a section-preserving isomorphism"
+  ],
+  "raw_tuple_equal": false,
+  "relation_registry": "matsumoto-full-capping/v1",
+  "schema": "huang-hurwitz/matsumoto-full-geometry/v1",
+  "scope": "A noncentral Birman-kernel difference; unequal raw tuples do not prove marked Hurwitz inequivalence."
+}

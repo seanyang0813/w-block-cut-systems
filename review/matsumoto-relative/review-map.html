@@ -1,0 +1,171 @@
+<div id="matsumoto-review-map">
+  <style>
+    #matsumoto-review-map { color:var(--foreground); }
+    #matsumoto-review-map .review-view { margin-block:1.1rem; }
+    #matsumoto-review-map .proof-lanes { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem; }
+    #matsumoto-review-map .proof-lane { min-width:0; }
+    #matsumoto-review-map .lane-label { margin-block:0 0.75rem;font-weight:500; }
+    #matsumoto-review-map .claim-slot { display:grid;gap:0.4rem; }
+    #matsumoto-review-map .claim-status { color:var(--muted-foreground); }
+    #matsumoto-review-map .dependency { text-align:center;color:var(--muted-foreground);margin-block:0.4rem; }
+    #matsumoto-review-map .unfinished { text-decoration:underline dotted;text-underline-offset:0.3em; }
+    #matsumoto-review-map .historical { margin-block:1.25rem; }
+    #matsumoto-review-map .marking-flow { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;align-items:start; }
+    #matsumoto-review-map .marking-part { display:grid;gap:0.7rem;min-width:0; }
+    #matsumoto-review-map .rank { font-weight:500; }
+    #matsumoto-review-map .boundary-change { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-block:1.5rem; }
+    #matsumoto-review-map .section-sketch { width:100%;height:6rem;display:block; }
+    #matsumoto-review-map .sketch-outline { fill:none;stroke:currentColor;stroke-width:1.5; }
+    #matsumoto-review-map .sketch-disk { fill:var(--viz-series-1);fill-opacity:0.12;stroke:var(--viz-series-1);stroke-width:1.5; }
+    #matsumoto-review-map .sketch-removed { fill:none;stroke:var(--viz-series-1);stroke-width:1.5;stroke-dasharray:4 4; }
+    #matsumoto-review-map table { border-collapse:collapse;width:100%;margin-block:1rem; }
+    #matsumoto-review-map th,#matsumoto-review-map td { text-align:left;padding:0.6rem 0.25rem;border-bottom:1px solid var(--border);vertical-align:top; }
+    #matsumoto-review-map th { font-weight:500; }
+    #matsumoto-review-map .review-detail { margin:0;overflow-wrap:anywhere; }
+    #matsumoto-review-map .review-evidence { margin-block:0.8rem 0;overflow-wrap:anywhere; }
+    #matsumoto-review-map .review-command { display:block;margin-block:0.7rem 0;white-space:normal;overflow-wrap:anywhere; }
+    #matsumoto-review-map .review-legend { display:flex;flex-wrap:wrap;gap:0.5rem 1rem;margin-block:1rem; }
+    #matsumoto-review-map [hidden] { display:none; }
+    @media(max-width:520px) {
+      #matsumoto-review-map .proof-lanes,#matsumoto-review-map .boundary-change,#matsumoto-review-map .marking-flow { grid-template-columns:minmax(0,1fr); }
+    }
+  </style>
+  <div class="viz-controls" role="group" aria-label="Review topic">
+    <button class="btn" type="button" data-view="proof" aria-pressed="true">Proof dependencies</button>
+    <button class="btn" type="button" data-view="section" aria-pressed="false">Section marking</button>
+    <button class="btn" type="button" data-view="context" aria-pressed="false">Earlier results</button>
+  </div>
+  <div class="review-view" data-panel="proof">
+    <div class="proof-lanes">
+      <section class="proof-lane" aria-label="Boundary-relative comparison">
+        <p class="lane-label">Boundary-relative pair Z₀, Z₋₃</p>
+        <div class="claim-slot"><button class="btn btn-block" type="button" data-claim="input">Source and encoded data</button><span class="text-small claim-status">Input 1.1 · assumptions retained</span></div>
+        <div class="dependency" aria-label="used in the original-order arithmetic derivation">↓</div>
+        <div class="claim-slot"><button class="btn btn-block" type="button" data-claim="arithmetic">Original-order relative 2-type</button><span class="text-small claim-status">Proposition 1.2 · arithmetic proof</span></div>
+        <div class="dependency" aria-label="relative class allows the homotopy comparison">↓</div>
+        <div class="claim-slot"><button class="btn btn-block" type="button" data-claim="transport">Even secondary transport</button><span class="text-small claim-status">Lemma 3.1 · H²(G;M) = 0</span></div>
+        <div class="dependency" aria-label="used in the next argument">↓</div>
+        <div class="claim-slot"><button class="btn btn-block" type="button" data-claim="homotopy">Homotopy equivalence rel Y</button><span class="text-small claim-status">Theorem 1.3 · under stated inputs</span></div>
+        <div class="dependency" aria-label="used in the next argument">↓</div>
+        <div class="claim-slot"><button class="btn btn-block" type="button" data-claim="top">TOP homeomorphism rel Y</button><span class="text-small claim-status">Normal invariants + relative surgery</span></div>
+        <div class="dependency" aria-label="used in the next argument">↓</div>
+        <div class="claim-slot"><button class="btn btn-block" type="button" data-claim="stable">Finite stabilization · DIFF rel Y</button><span class="text-small claim-status">No bound; no cancellation</span></div>
+      </section>
+      <section class="proof-lane" aria-label="Additional section-sensitive problem">
+        <p class="lane-label">Additional canonical section data</p>
+        <div class="claim-slot"><button class="btn btn-block" type="button" data-claim="mu">Full section projection μ</button><span class="text-small claim-status">Exact integer marking · nine labels</span></div>
+        <div class="dependency" aria-label="marking retained in the finite comparison">↓</div>
+        <div class="claim-slot"><button class="btn btn-block" type="button" data-claim="mod3">Marked diagram agrees mod 3</button><span class="text-small claim-status">Independent matrix replay</span></div>
+        <div class="dependency" aria-label="this particular residue was tested">↓</div>
+        <div class="claim-slot"><button class="btn btn-block" type="button" data-claim="parent">Chosen residue A cannot lift mod 9</button><span class="text-small claim-status">Exact dual · this map only</span></div>
+        <div class="dependency unfinished">Other residue maps?</div>
+        <div class="claim-slot"><button class="btn btn-block" type="button" data-claim="open">Integral and geometric section match</button><span class="text-small claim-status">OPEN · two separate gates</span></div>
+      </section>
+    </div>
+    <div class="historical"><button class="btn" type="button" data-claim="withdrawn">Old smooth-constancy claim</button> <span class="text-small">WITHDRAWN / OPEN</span></div>
+  </div>
+  <div class="review-view" data-panel="section" hidden>
+    <div class="boundary-change">
+      <section aria-label="Piece before drilling"><p class="lane-label">Zₛ with canonical disk Dₛ</p>
+        <svg class="section-sketch" viewBox="0 0 240 100" role="img" aria-label="Schematic piece containing a marked section disk; not a source curve encoding"><rect class="sketch-outline" x="16" y="12" width="208" height="76" rx="25"/><ellipse class="sketch-disk" cx="120" cy="50" rx="17" ry="38"/></svg>
+        <div>Boundary Σ₂ × S¹</div><div class="text-small">Induced cover H₁: ℤ²¹</div>
+      </section>
+      <section aria-label="Piece after drilling"><p class="lane-label">Uₛ = Zₛ minus νDₛ</p>
+        <svg class="section-sketch" viewBox="0 0 240 100" role="img" aria-label="Schematic drilled piece; dashed locus is the removed section neighborhood"><path class="sketch-outline" d="M102 12H42Q16 12 16 38V62Q16 88 42 88H102M138 12H198Q224 12 224 38V62Q224 88 198 88H138"/><ellipse class="sketch-removed" cx="120" cy="50" rx="18" ry="38"/></svg>
+        <div>Boundary OB(Σ₂¹, tδ²)</div><div class="text-small">Induced cover H₁: ℤ²⁰ ⊕ (C₂)⁷ ⊕ C₁₈</div>
+      </section>
+    </div>
+    <div class="marking-flow" aria-label="Exact split sequence of section exterior modules">
+      <div class="marking-part"><button class="btn btn-block" type="button" data-claim="kernel">π₂(Uₛ) ↪ π₂(Zₛ)</button><span class="rank">116 → 125</span><span class="text-small">Kernel of the section projection</span></div>
+      <div class="marking-part"><button class="btn btn-block" type="button" data-claim="mu">μₛ : π₂(Zₛ) → ℤ[G]</button><span class="rank">125 → 9</span><span class="text-small">Nine labeled lifted cocores</span></div>
+      <div class="marking-part"><button class="btn btn-block" type="button" data-claim="boundary">Boundary realization gate</button><span class="rank">Torsion appears</span><span class="text-small">Old torsion-free proof does not transfer</span></div>
+    </div>
+  </div>
+  <div class="review-view" data-panel="context" hidden>
+    <table aria-label="Distinct earlier theorem families and current scope"><thead><tr><th>Family</th><th>Surviving statement</th></tr></thead><tbody>
+      <tr><td><button class="btn" type="button" data-claim="wblocks">W-blocks</button></td><td>Classification by (k,n,s); at least m+1 displayed ambient cut-system orbits.</td></tr>
+      <tr><td><button class="btn" type="button" data-claim="closed">Power twists</button></td><td>Monodromy classification by |n|; not smooth total-space constancy.</td></tr>
+      <tr><td><button class="btn" type="button" data-claim="top">Current pair</button></td><td>Boundary-relative TOP and stabilized DIFF arguments; section matching open.</td></tr>
+    </tbody></table>
+  </div>
+  <div class="review-legend text-small" aria-label="Evidence boundary"><span>Ordinary proof ≠ formal geometry</span><span>One failed lift ≠ all-map obstruction</span><span>Schematics ≠ encoded vanishing curves</span></div>
+  <div class="card"><p class="review-detail" data-detail role="status" aria-live="polite">Select a claim to inspect its exact scope.</p>
+    <div class="review-evidence" data-evidence hidden>
+      <div class="viz-row"><a data-paper target="_blank" rel="noopener">Paper</a><a data-report target="_blank" rel="noopener">Proof report</a><a data-artifact target="_blank" rel="noopener">Exact evidence</a></div>
+      <code class="review-command text-small" data-command></code>
+    </div>
+  </div>
+  <script>
+  (() => {
+    const root = document.getElementById('matsumoto-review-map');
+    const details = {
+      input:'Input 1.1: the literal geometric chart and exact encoded source data are hypotheses; replay does not identify curves from figures.',
+      arithmetic:'Proposition 1.2: Section 2 derives the original integer paired relative-k comparison from Input 1.1; finite cone fillings do not prove the arithmetic patch by themselves.',
+      transport:'Lemma 3.1: H²(G;M)=0 lifts the needed integral homology map and realizes every even secondary change; this is an ordinary proof, not formal geometry.',
+      homotopy:'Theorem 1.3 under Input 1.1: primary adjustment, parity and even transport extend the native boundary identity; canonical section disks are not retained.',
+      top:'Theorem 1.3 under Input 1.1: normal-invariant adjustment and relative TOP surgery give a boundary-identity homeomorphism; the new section lift is not a hypothesis.',
+      stable:'Theorem 1.3 under Input 1.1: some finite number of interior S² × S² stabilizations gives a boundary-collar-fixed diffeomorphism; neither r=0 nor r=1 is asserted.',
+      mu:'Extra marking: μ records intersections with the nine labeled lifted section disks. An unmarked paired comparison need not preserve it; preserving μ algebraically does not realize disks.',
+      mod3:'Exact finite result: an invertible 125-dimensional map preserves all nine deck actions, 21 boundary columns, the full form and all nine section rows. This is not an integral or geometric theorem.',
+      parent:'Exact negative result: a dual combination of 5,576 correction equations gives zero coefficients and right side one in F₃. Only the displayed residue A is obstructed; other residues remain possible.',
+      open:'OPEN: some original 3-adic/integer section-marked paired map, and separately a geometric comparison carrying the canonical disks. Neither follows from finite diagram agreement.',
+      withdrawn:'WITHDRAWN: the old barbell argument required fixed proper disks incompatible with cocore variation. Its failure does not refute every other extension, or the independent closed classification.',
+      kernel:'Exact module statement: drilling gives a split sequence 0 → π₂(Uₛ) → π₂(Zₛ) → ℤ[G] → 0. The splitting is not a geometric splitting or a disk-preserving equivalence.',
+      boundary:'Exact boundary warning: the induced cover after drilling has torsion. The earlier torsion-free-boundary even-transport proof cannot be reused verbatim; that is not a nonexistence theorem.',
+      wblocks:'Separate earlier family: positive literal W-block products are classified by (k,n,s). The displayed complete prime cut systems have at least m+1 ambient orbits, not an exhaustive decomposition classification.',
+      closed:'Separate earlier result: the source-locked closed Matsumoto power-twist family is classified up to Hurwitz moves and global conjugation by |n|. It does not classify smooth underlying four-manifolds.'
+    };
+    const evidence = {
+      input:[2,'Input 1.1','MATSUMOTO_RELATIVE_K_INPUT_AUDIT.md','matsumoto_cellular_head_witness.json','matsumoto_cellular_head_replay.py'],
+      arithmetic:[3,'Proposition 1.2 · §2','MATSUMOTO_RELATIVE_TWO_TYPE_EQUIVALENCE.md','matsumoto_relative_cellular_witness.json','matsumoto_relative_cellular_replay.py'],
+      transport:[5,'Lemma 3.1','MATSUMOTO_RELATIVE_HOMOTOPY_EQUIVALENCE.md','matsumoto_even_transport_algebra_log.json','matsumoto_even_transport_algebra.py'],
+      homotopy:[5,'Theorem 1.3 · §4','MATSUMOTO_RELATIVE_HOMOTOPY_EQUIVALENCE.md','matsumoto_boundary_integral_split_witness.json','matsumoto_boundary_integral_split_replay.py'],
+      top:[6,'Theorem 1.3 · §5','MATSUMOTO_RELATIVE_HOMEOMORPHISM.md','matsumoto_relative_surgery_gate_replay_log.json','matsumoto_relative_surgery_gate_replay.py'],
+      stable:[6,'Theorem 1.3 · §5','MATSUMOTO_RELATIVE_SMOOTH_STABILIZATION.md',null,null],
+      mu:[7,'Section 6','MATSUMOTO_SECTION_EXTERIOR_GATE.md','matsumoto_section_exterior_witness.json','matsumoto_section_exterior_replay.py'],
+      mod3:[7,'Proposition 6.1','MATSUMOTO_MOD3_SECTION_COMPARISON.md','matsumoto_mod3_section_paired_witness.json','matsumoto_mod3_section_paired_replay.py'],
+      parent:[7,'Proposition 6.2','MATSUMOTO_SECTION_LIFT_FRONTIER.md','matsumoto_section_mod9_parent_obstruction.json','matsumoto_section_mod9_obstruction_replay.py'],
+      open:[7,'Section 6 · open frontier','MATSUMOTO_SECTION_LIFT_FRONTIER.md',null,null],
+      withdrawn:[2,'Section 1 · limitation','MATSUMOTO_GPT6_CORRECTNESS_AUDIT.md',null,null],
+      kernel:[7,'Section 6','MATSUMOTO_SECTION_EXTERIOR_GATE.md','matsumoto_section_exterior_witness.json','matsumoto_section_exterior_replay.py'],
+      boundary:[7,'Section 6 · boundary change','MATSUMOTO_SECTION_EXTERIOR_GATE.md','matsumoto_section_exterior_witness.json','matsumoto_section_exterior_replay.py'],
+      wblocks:[8,'Section 7 · different family','CURRENT_THEOREM_HOSTILE_AUDIT.md',null,null],
+      closed:[8,'Section 7 · different family','MATSUMOTO_CURRENT_SCOPE_AUDIT.md',null,null]
+    };
+    const detail = root.querySelector('[data-detail]');
+    const evidencePanel = root.querySelector('[data-evidence]');
+    const paperLink = root.querySelector('[data-paper]');
+    const reportLink = root.querySelector('[data-report]');
+    const artifactLink = root.querySelector('[data-artifact]');
+    const command = root.querySelector('[data-command]');
+    // Resource paths are relative to the repository review package. Keep
+    // them out of the inline host, where that base path does not exist.
+    const resourcesAvailable = typeof location !== 'undefined' &&
+      (location.protocol === 'file:' || location.pathname.includes('/review/matsumoto-relative/'));
+    evidencePanel.hidden = !resourcesAvailable;
+    root.querySelectorAll('[data-claim]').forEach(button => {
+      button.addEventListener('click', () => {
+        root.querySelectorAll('[data-claim]').forEach(other => other.setAttribute('aria-pressed', String(other === button)));
+        detail.textContent = details[button.dataset.claim];
+        const [page, reference, report, artifact, replay] = evidence[button.dataset.claim];
+        paperLink.textContent = reference+' · p. '+page;
+        paperLink.href = '../../output/pdf/MATSUMOTO_RELATIVE_COMPARISON.pdf#page='+page;
+        reportLink.href = '../../reports/'+report;
+        artifactLink.hidden = artifact === null;
+        artifactLink.href = artifact ? '../../reports/diagnostics/'+artifact : '';
+        command.hidden = replay === null;
+        command.textContent = replay ? 'uv run python reports/diagnostics/'+replay : '';
+      });
+    });
+    root.querySelectorAll('[data-view]').forEach(button => {
+      button.addEventListener('click', () => {
+        root.querySelectorAll('[data-view]').forEach(other => other.setAttribute('aria-pressed', String(other === button)));
+        root.querySelectorAll('[data-panel]').forEach(panel => { panel.hidden = panel.dataset.panel !== button.dataset.view; });
+        const first = root.querySelector('[data-panel="'+button.dataset.view+'"] [data-claim]');
+        if (first) first.click();
+      });
+    });
+    root.querySelector('[data-claim="arithmetic"]').click();
+  })();
+  </script>
+</div>

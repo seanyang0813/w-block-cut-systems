@@ -1,0 +1,47 @@
+{
+  "negative_controls_passed": 7,
+  "producer_or_cohomology_Smith_affine_solver_used_at_this_layer": false,
+  "remaining_generator_units_mod9": [
+    1,
+    4,
+    7
+  ],
+  "results": [
+    {
+      "basis_class_images_mod9": [
+        3,
+        0,
+        0
+      ],
+      "cellular_class_exact_order": 9,
+      "integer_boundary_H3": [
+        3,
+        3,
+        3
+      ],
+      "integer_cocycles_not_just_finite_cocycles_checked": true,
+      "native_fiber_gamma_image_mod9": 3,
+      "parameter": 0,
+      "primal_fillings_and_duals_checked": true
+    },
+    {
+      "basis_class_images_mod9": [
+        3,
+        0,
+        0
+      ],
+      "cellular_class_exact_order": 9,
+      "integer_boundary_H3": [
+        3,
+        3,
+        3
+      ],
+      "integer_cocycles_not_just_finite_cocycles_checked": true,
+      "native_fiber_gamma_image_mod9": 3,
+      "parameter": -3,
+      "primal_fillings_and_duals_checked": true
+    }
+  ],
+  "schema": "matsumoto-cellular-extension-replay/v1",
+  "scope": "boundary forces 3*kappa; full kappa orbit and geometry not settled"
+}

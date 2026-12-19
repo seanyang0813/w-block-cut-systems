@@ -1,0 +1,283 @@
+{
+  "block_decomposition": {
+    "A": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        -4,
+        -3,
+        -2,
+        -1
+      ],
+      [
+        1,
+        1,
+        2,
+        3,
+        4,
+        -3,
+        -2,
+        -1,
+        -1
+      ],
+      [
+        2,
+        1,
+        1,
+        2,
+        3,
+        -2,
+        -1,
+        -1,
+        -2
+      ],
+      [
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ]
+    ],
+    "H": [
+      1,
+      2,
+      1,
+      3,
+      2,
+      1,
+      4,
+      3,
+      2,
+      1,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "H_is_garside_half_twist": true,
+    "H_squared": [
+      1,
+      2,
+      1,
+      3,
+      2,
+      1,
+      4,
+      3,
+      2,
+      1,
+      5,
+      4,
+      3,
+      2,
+      1,
+      1,
+      2,
+      1,
+      3,
+      2,
+      1,
+      4,
+      3,
+      2,
+      1,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "H_squared_is_full_twist_z": true,
+    "M": "A*A",
+    "R": "A*(H*A*H^-1)"
+  },
+  "candidate_invariant_falsification": {
+    "b6_abelianization": {
+      "all_kappa_exponent_sums_zero": true,
+      "factor_exponent_profiles_equal": true
+    },
+    "closed_symplectic_homology": "identical factorwise before any move; cannot distinguish",
+    "factor_conjugacy_multiset": "identical: the second R block is H*A*H^-1",
+    "generated_subgroup": "identical, since H=product(A) lies in <A> and R=A*(H*A*H^-1)",
+    "lower_central_nilpotent_configuration_and_cohomology_quotients": "none can separate under the declared equivalence: the raw B_6 certificate maps to a valid equivalence in every functorial quotient",
+    "point_push_abelianization_F5": {
+      "initial_vectors": [
+        [
+          -2,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          -1,
+          1,
+          0
+        ],
+        [
+          -2,
+          -2,
+          -2,
+          0,
+          0
+        ]
+      ],
+      "not_invariant_under_full_equivalence": true
+    },
+    "products_commutators_and_cocycle_class": "the ordered cocycle is in the stabilizer orbit of the trivial cocycle by the explicit certificate",
+    "relative_boundary_homology": {
+      "destroying_forward_hurwitz_positions": [
+        4,
+        4,
+        5,
+        4,
+        4,
+        5
+      ],
+      "factorwise_equal_after_destroying_path": true,
+      "initial_factorwise_equal": false,
+      "model": "integral five-chain transvections on the rank-5 degenerate intersection lattice H_1(Sigma_2^2;Z)"
+    }
+  },
+  "claim_status": {
+    "literature_novelty_absence": "conjecture",
+    "marked_fibration_interpretation": "exact_external",
+    "raw_b6_equivalence": "exact_external",
+    "relative_cocycle_formulas": "exact_external"
+  },
+  "conclusion": {
+    "classification": "presentation-level pure-Hurwitz coboundary",
+    "genuine_marked_lift_invariant": false,
+    "marked_section_pairs_inequivalent": false,
+    "strongest_result": "the displayed lifts are pure-Hurwitz equivalent in raw B_6, with both boundary components fixed individually"
+  },
+  "conventions": {
+    "conjugation": "phi*g*phi^-1",
+    "difference": "kappa_i=R_i*M_i^-1",
+    "indices": "zero-based",
+    "product": "ordered left-to-right; mapping classes act rightmost first"
+  },
+  "equivalence": {
+    "certificate": "certificates/baykur_korkmaz_matsumoto_marked_equivalence.json",
+    "certificate_sha256": "05451b0655907df672d3b78ce21974b3affb8bf7a07b1cc0b61061e99fc6300c",
+    "direction": "R to M",
+    "holds_in_boundary_fixing_b6_subgroup": true,
+    "operation_count": 12,
+    "operations": [
+      {
+        "index": 6,
+        "kind": "inverse_hurwitz"
+      },
+      {
+        "index": 5,
+        "kind": "inverse_hurwitz"
+      },
+      {
+        "index": 4,
+        "kind": "inverse_hurwitz"
+      },
+      {
+        "index": 6,
+        "kind": "inverse_hurwitz"
+      },
+      {
+        "index": 5,
+        "kind": "inverse_hurwitz"
+      },
+      {
+        "index": 4,
+        "kind": "inverse_hurwitz"
+      },
+      {
+        "index": 6,
+        "kind": "inverse_hurwitz"
+      },
+      {
+        "index": 5,
+        "kind": "inverse_hurwitz"
+      },
+      {
+        "index": 4,
+        "kind": "inverse_hurwitz"
+      },
+      {
+        "index": 6,
+        "kind": "inverse_hurwitz"
+      },
+      {
+        "index": 5,
+        "kind": "inverse_hurwitz"
+      },
+      {
+        "index": 4,
+        "kind": "inverse_hurwitz"
+      }
+    ],
+    "pure_hurwitz_equivalent": true,
+    "uses_boundary_permutation": false,
+    "uses_framing_conjugation": false,
+    "uses_global_conjugation": false
+  },
+  "relative_cocycle_transformation_laws": {
+    "forward_hurwitz": {
+      "kappa_(i+1)_prime": "kappa_i",
+      "kappa_i_prime": "kappa_i * {}^a(kappa_(i+1)) * {}^(a*b*a^-1)(kappa_i^-1)"
+    },
+    "framing_conjugation": "trivial on these factors: all are interior Dehn twists for a pure two-section, hence commute with boundary twists",
+    "global_conjugation": "kappa_i_prime={}^phi(kappa_i)",
+    "inverse_hurwitz": {
+      "kappa_(i+1)_prime": "{}^(b^-1)(kappa_(i+1)^-1 * kappa_i * {}^a(kappa_(i+1)))",
+      "kappa_i_prime": "kappa_(i+1)"
+    },
+    "machine_checked_global_conjugator": [
+      1,
+      2,
+      1,
+      3,
+      2,
+      1,
+      4,
+      3,
+      2,
+      1,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "machine_checked_hurwitz_positions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "notation": "{}^g k means g*k*g^-1; a=M_i, b=M_(i+1)",
+    "section_relabeling": "the canonical boundary swap is the deck involution and centralizes ell(B_6), so it fixes every kappa_i"
+  },
+  "schema": "huang-hurwitz/marked-lift-equivalence-audit/v2"
+}

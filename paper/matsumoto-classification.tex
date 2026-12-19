@@ -1,0 +1,684 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,mathrsfs}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs,array,etoolbox}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Exact classification of a Matsumoto genus-two partial-conjugation family},pdfauthor={Sean Yang},pdfsubject={Preprint; closed monodromy classification; total-space classification unresolved}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Ftwo}{\mathbb F_2}
+\newcommand{\I}{\mathcal I_2}
+\newcommand{\G}{\Gamma_2}
+\newcommand{\Spl}{\mathscr S}
+\newcommand{\Sp}{\operatorname{Sp}}
+\newcommand{\Mod}{\operatorname{Mod}}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\SL}{\operatorname{SL}}
+\newcommand{\PSL}{\operatorname{PSL}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\nc}[1]{\langle\!\langle #1\rangle\!\rangle}
+\newcommand{\heq}{\mathrel{\sim_{H,\mathrm{conj}}}}
+\newcommand{\prodF}{\operatorname{prod}}
+\newcommand{\LMod}{\operatorname{LMod}}
+\newcommand{\publicationdoi}{}
+\IfFileExists{doi.tex}{\input{doi.tex}}{}
+\title{Exact classification of a Matsumoto genus-two\newline partial-conjugation family}
+\author{Sean Yang}
+\date{September 8, 2026\quad---\quad Preprint\ifdefempty{\publicationdoi}{}{\\\small\href{https://doi.org/\publicationdoi}{doi:\ \publicationdoi}}}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $F$ be Matsumoto's eight-twist factorization in the closed oriented
+genus-two mapping class group, and let $d=(t_4t_3)^6$ be the separating
+twist determined by the indicated standard two-chain. We classify the
+factorizations $W_n=F F^{d^n}$ for every integer $n$: two members are
+equivalent under Hurwitz moves and simultaneous orientation-preserving
+conjugation exactly when their exponents have the same absolute value.
+The detector is the image of the Torelli part of the generated monodromy
+group in Mess's splitting-indexed abelianization. It is the direct sum
+of a fixed permutation lattice and an augmentation lattice multiplied
+by $n$. Mod-two splitting profiles prevent a possible global conjugator
+from exchanging these parts. The smooth classification of the
+associated total spaces is not determined here.
+\end{abstract}
+
+\section{The family and the statement}
+\label{sec:intro}
+
+Write $\G=\Mod(\Sigma_2)$ for the mapping class group of a closed,
+connected, oriented surface of genus two. All mapping classes preserve
+orientation. Let $t_1,\ldots,t_5$ be right Dehn twists along the standard
+five-chain. Consecutive curves meet once; other pairs are disjoint, and
+the complement of a regular neighborhood consists of two disks.
+Digits in a word denote these twists. Products act on curves rightmost
+first, and $\phi g\phi^{-1}$ is conjugation by $\phi$.
+
+Korkmaz's textual braid formulas \cite[Section 2, Lemma 3.3 and
+Theorem 3.4]{Korkmaz}, specialized to genus two, give
+\begin{equation}\label{eq:words}
+\begin{aligned}
+B_0&=(1234)5(1234)^{-1},&B_1&=(1123)4(1123)^{-1},\\
+B_2&=(2112)3(2112)^{-1},&c&=(21)^6.
+\end{aligned}
+\end{equation}
+Thus $B_i$ denote twists, not just curves. Set
+\begin{equation}\label{eq:family}
+F=(B_0,B_1,B_2,c,B_0,B_1,B_2,c),\qquad
+d=(43)^6,\qquad W_n=F F^{d^n}\quad(n\in\Z).
+\end{equation}
+Here juxtaposition of tuples denotes concatenation and
+$F^g=(g f_1g^{-1},\ldots,g f_8g^{-1})$ denotes factorwise conjugation,
+not a tuple power. Korkmaz's relation says $\prodF(F)=1$ in $\G$.
+Both $c$ and $d$ are positive separating twists by the two-chain relation.
+The four factors in the first half of $F$ have types $(3,1)$, so every
+$W_n$ has twelve nonseparating and four separating twists.
+
+Our forward and inverse Hurwitz moves at adjacent positions are
+\begin{equation}\label{eq:hurwitz}
+(a,b)\longmapsto(aba^{-1},a),\qquad
+(a,b)\longmapsto(b,b^{-1}ab).
+\end{equation}
+We write $F_1\heq F_2$ if the tuples are related by these moves and
+simultaneous conjugation by arbitrary elements of $\G$. No extra
+marked-point, boundary-framing, orientation-reversing or section data
+are included in this equivalence relation.
+
+\begin{theorem}\label{thm:main}
+For all $m,n\in\Z$,
+\[
+\boxed{W_m\heq W_n\quad\Longleftrightarrow\quad |m|=|n|.}
+\]
+Consequently $W_0,W_1,W_2,\ldots$ determine pairwise nonisomorphic
+oriented genus-two Lefschetz fibrations over the oriented sphere.
+\end{theorem}
+
+In the last assertion, an isomorphism intertwines the fibrations by
+orientation-preserving diffeomorphisms of total spaces and base, and
+preserves fiber orientation. The passage between this category and
+positive identity factorizations up to the stated equivalence is the
+standard monodromy correspondence; see \cite[Section 2]{Auroux}.
+
+The theorem concerns the fibration structure, not just the underlying
+four-manifold. If $f_n:X_n\to S^2$ is the fibration encoded by $W_n$,
+we do not determine whether the $X_n$ are mutually diffeomorphic.
+There is no section-preserving classification in the statement.
+
+\subsection*{Context and the detector}
+
+Twisted sums of Matsumoto fibrations are classical. In particular,
+Korkmaz \cite[Section 4]{Korkmaz}, extending work of Ozbagci and Stipsicz,
+constructs infinite families already in genus two; the genus-two
+specialization uses a nonseparating conjugating twist and varying
+fundamental groups. Thus merely producing infinitely many genus-two
+Lefschetz fibrations is not the assertion of this paper. We classify
+the specific separating-twist family \eqref{eq:family}, including
+negative exponents and arbitrary simultaneous conjugation.
+
+Lee and Serv\'an \cite[Section 4]{LeeServan} use the Torelli part of
+generated monodromy and the Johnson homomorphism to distinguish
+higher-genus partial conjugations. In closed genus two the usual
+Johnson target $\Lambda^3\HH/\HH$ is zero, where
+$\HH=H_1(\Sigma_2;\Z)$. Indeed wedge with the symplectic class gives
+an isomorphism $\HH\to\Lambda^3\HH$ in a symplectic basis.
+We instead use Mess's theorem \cite[Theorem 1.5 and Section 8]{BBM}.
+
+Put $H=\langle B_0,B_1,B_2,c\rangle$ and
+$K_n=\langle H,d^nHd^{-n}\rangle$. The central calculation is
+\begin{equation}\label{eq:centerpiece}
+\boxed{\mu(K_n\cap\I)=\Z[O_c]\oplus nI(O_d).}
+\end{equation}
+The notation will be defined below. The first summand is fixed, and
+the second carries the integer content $|n|$. The key point is not just
+to find a divisible commutator: one must prove equality in
+\eqref{eq:centerpiece} and prevent a global conjugator from mixing its
+two supports. Neither the block-exchange mechanism nor the abstract
+existence of infinitely many genus-two fibrations is claimed as new.
+
+\section{The Matsumoto subgroup}
+\label{sec:subgroup}
+
+We give the group-theoretic inputs in detail so that the proof does not
+depend on a computational report. Let
+\[
+J=B_0B_1B_2c,\qquad D=1234554321,
+\qquad A=15,\quad B=24,\quad C=3.
+\]
+Here $J$ is an elliptic involution; $D$ is the central hyperelliptic
+involution. They are different elements.
+
+\subsection{The cover and its generators}
+
+The homomorphism $q:B_6\to\G$, $\sigma_i\mapsto t_i$, comes from
+the double cover of the six-branched disk, followed by capping the two
+boundary components of the covering surface. In $B_6$, the word $J$
+equals the Garside half twist
+$\Delta=(12345)(1234)(123)(12)1$; this is the $g=2$ instance of
+Korkmaz's braid identity \cite[Theorem 2.4]{Korkmaz}. In the closed
+group, $J^2=1$, $Jt_iJ^{-1}=t_{6-i}$, and $D^2=1$.
+The equality $q(\Delta^2)=1$ is not an assertion that $\Delta^2$
+alone generates $\ker q$.
+
+Choose a symplectic basis $(a_1,b_1,a_2,b_2)$ with chain homology classes
+\begin{equation}\label{eq:chain}
+a_1,\quad b_1,\quad -a_1+a_2,\quad b_2,\quad -a_2.
+\end{equation}
+Changing the orientation of an individual curve does not change its
+twist. Define primitive sublattices
+\begin{equation}\label{eq:L}
+L=\langle a_1+a_2,b_1+b_2\rangle,\qquad
+L^\perp=\langle a_1-a_2,b_1-b_2\rangle.
+\end{equation}
+Their direct sum has finite index in $\HH$; it is a direct decomposition
+only over $\Q$. The restrictions of the intersection form are twice
+the standard symplectic form. On $L_\Q\oplus L^\perp_\Q$, $J$ acts
+by $(-I,I)$. Its quotient is a torus with two branch points.
+
+Let $\mathcal C=C_{\G}(J)$. Descent through this cover followed by
+forgetting the branch points defines
+\begin{equation}\label{eq:lambda}
+\lambda:\mathcal C\longrightarrow\Mod(T^2)=\SL(2,\Z).
+\end{equation}
+The fully ramified double cover has the Birman--Hilden exact sequence
+\begin{equation}\label{eq:BH}
+1\longrightarrow\langle J\rangle\longrightarrow\mathcal C
+\longrightarrow\LMod_{p_2}(T^2,\mathcal B)\longrightarrow1.
+\end{equation}
+The normalizer of this order-two deck group is its centralizer.
+Kapari \cite[Introduction, Proposition 4.2 and Corollary 4.2.1]{Kapari}
+records this exact sequence and the generators
+\begin{equation}\label{eq:Cgens}
+\mathcal C=\langle J,A,B,C,D\rangle.
+\end{equation}
+
+For clarity about the cover chart, the exchanged pairs of chain curves
+$(c_1,c_5)$ and $(c_2,c_4)$ lift the two simple quotient curves customarily
+called $a,b$; the invariant middle curve $c_3$ is the connected lift of
+a quotient curve $u$ parallel to $a$ with branch points between them.
+The quotient $b$ meets each of $a,u$ once. Consequently $A,B,C$
+descend to $t_a,t_b,t_u^2$, respectively. (Kapari calls this downstairs
+curve $c$ and its connected upstairs lift $c'$.) This identifies regular
+neighborhoods of the chain and their quotient annuli, not equality of
+curves inferred from visual resemblance. Kapari uses left twists:
+inverting those generators gives the right-twist generating set above.
+The quotient image of $D$ is the elliptic involution of the torus.
+
+With
+\[
+T=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad
+U=\begin{pmatrix}1&0\\-1&1\end{pmatrix},
+\]
+we have
+\begin{equation}\label{eq:lambda-images}
+\lambda(J)=I,\quad \lambda(A)=T,\quad \lambda(B)=U,
+\quad\lambda(C)=T^2,\quad\lambda(D)=-I=(TU)^3.
+\end{equation}
+In particular $\lambda$ is onto. These are actions on quotient-torus
+homology, where homology is faithful; we do not infer genus-two
+mapping-class equality from homology alone.
+
+\subsection{The kernel and the index-four distinction}
+
+\begin{proposition}\label{prop:H}
+The Matsumoto subgroup is $H=\ker\lambda$. Moreover
+\[
+H\cong F(B_0,B_1,B_2)\times\langle J\rangle,
+\qquad J^2=1,
+\]
+where the first factor is free on the indicated three generators.
+\end{proposition}
+
+\begin{proof}
+Ghaswala \cite[Section 5.1.3, unnumbered $k=2$ presentation, p.~58]{Ghaswala}
+gives the following presentation of the quotient group in \eqref{eq:BH},
+using the images of $A,B,C,D$:
+\begin{equation}\label{eq:presentation}
+\begin{gathered}
+[A,D]=[A,C]=[C,D]=[B,D]=1,\qquad D^2=1,\\
+ABA=BAB,\qquad BCBC=CBCB,\qquad (BAC)^3=1.
+\end{gathered}
+\end{equation}
+Impose $C=A^2$ and $D=(AB)^3$. The resulting group is
+\[
+\langle A,B\mid ABA=BAB,\ (AB)^6=1\rangle\cong\SL(2,\Z).
+\]
+There are no additional relations: in the three-strand braid group,
+$BA^2BA^2=A^2BA^2B$ and $(BA^3)^3=(AB)^6$ follow from $ABA=BAB$;
+also $(AB)^3$ is central. It follows from \eqref{eq:BH} that
+$\ker\lambda$ is normally generated in $\mathcal C$ by
+$J,CA^{-2},D(AB)^{-3}$.
+
+The concrete word identities needed upstairs are
+\begin{equation}\label{eq:kernel-words}
+CA^{-2}=c^{-1}B_2^{-1},\qquad D(AB)^{-3}=c^{-1},\qquad
+(AB)^6=c^2,\qquad (BAC)^3=J.
+\end{equation}
+They are identities in the closed group, with the last equation
+displaying the deck ambiguity. They can be checked using the closed
+genus-two chain relations, including $[D,t_i]=1$ for every $i$ and
+$J^2=D^2=1$. The two involution relations alone, together with the
+braid relations, are not sufficient.
+Appendix~\ref{app:checks} specifies their independent exact checks.
+
+Here is a short check of the normality required to use these normal
+generators. Applying inverse Hurwitz moves to the eight-factor tuple
+$F$ at the following zero-based positions gives the stated conjugate:
+\begin{equation}\label{eq:short-paths}
+\begin{array}{c|c}
+\text{positions, in order}&\text{endpoint}\\\hline
+(4,0)&F^A\\
+(1,5)&F^B\\
+(6,2,2,6)&F^C.
+\end{array}
+\end{equation}
+This table specifies ordinary applications of \eqref{eq:hurwitz}, not
+new block operations. Since Hurwitz moves preserve the generated
+subgroup, $A,B,C$ normalize $H$. Also $J\in H$ and $D$ is central.
+Thus \eqref{eq:Cgens} gives $H\triangleleft\mathcal C$.
+Every factor of $F$ has trivial action on the quotient torus, so
+$H\subseteq\ker\lambda$. The normal generators above lie in $H$
+by \eqref{eq:kernel-words}; therefore equality holds.
+
+The full kernel of forgetting the two unordered points of a torus is
+\begin{equation}\label{eq:P}
+P=\ker\bigl(\Mod(T^2,\mathcal B)\to\Mod(T^2)\bigr)
+\cong B_2(T^2)/Z(B_2(T^2))\cong C_2*C_2*C_2.
+\end{equation}
+The first isomorphism is the torus Birman sequence: simultaneous
+translations account for the center of the two-strand torus braid group.
+The second is Bellingeri--Godelle \cite[Proposition 4.4]{BG}.
+Ghaswala's Corollary 5.1.6 gives index four for the liftable subgroup
+in the full twice-marked torus group. Since that liftable subgroup maps
+onto $\SL(2,\Z)$, every ambient coset has a representative in $P$.
+Consequently
+\begin{equation}\label{eq:index}
+K:=H/\langle J\rangle<P,\qquad [P:K]=4.
+\end{equation}
+The liftable kernel $K$ is emphatically not all of $P$.
+
+By the subgroup theorem for free products, write
+$K\cong F_r*(C_2)^{*q}$. Euler characteristic in the finite-index
+virtually free groups gives
+$1-r-q/2=4(1-3/2)=-2$, or $2r+q=6$.
+The images of $B_0,B_1,B_2$ generate $K$, because
+$c=(B_0B_1B_2)^{-1}J$. Mod-two abelianization then gives $r+q\le3$.
+Hence $(r,q)=(3,0)$. A generating triple of a free group of rank three
+is a free basis (finite-rank free groups are Hopfian). Lifting this basis
+to $B_0,B_1,B_2$ splits the central extension, proving the result.
+The elementary group facts used here are recalled in
+Appendix~\ref{app:groups}.
+\end{proof}
+
+\section{The Torelli kernel of \texorpdfstring{$H$}{H}}
+\label{sec:torelli}
+
+Let $\rho:\G\to\Sp(\HH)$ be the integral homology action and
+$\I=\ker\rho$. A right twist along a curve of class $v$ acts by
+$w\mapsto w+(v\cdot w)v$. Substitution of \eqref{eq:words} and
+\eqref{eq:chain}, on the rational decomposition in \eqref{eq:L}, gives
+\begin{equation}\label{eq:R}
+\rho(B_0)=(U^2,I),\qquad \rho(B_2)=(T^2,I),\qquad
+\rho(J)=(-I,I).
+\end{equation}
+The remaining generator satisfies
+$\rho(B_0B_1B_2)=\rho(J)$ since $c$ is separating.
+Thus $R:=\rho(H)$ is the level-two congruence subgroup on $L$, with
+identity action on $L^\perp$. We write it as $\Gamma(2)$ to distinguish
+it from the surface group $\Gamma_2$.
+
+\begin{lemma}\label{lem:kernel}
+\[
+H\cap\I=\nc{c}_H.
+\]
+\end{lemma}
+\begin{proof}
+From Proposition~\ref{prop:H}, imposing $c=1$ amounts to the relation
+$B_0B_1B_2=J$. Eliminate $B_1$ to obtain
+$H/\nc{c}_H\cong F(B_0,B_2)\times C_2$.
+On the other hand,
+$\Gamma(2)=F(U^2,T^2)\times\{\pm I\}$: modulo $\pm I$ it is the
+free group on these two unipotents, and the chosen lifts form a free
+subgroup not containing $-I$. The assignment in \eqref{eq:R} is therefore
+an isomorphism from $H/\nc{c}_H$ to $\rho(H)$, proving the kernel claim.
+\end{proof}
+
+For the concrete congruence-group fact, left multiplication by powers
+of $T^2,U^2$ performs even row operations. On the primitive first
+column $(a,c)$ of an element of $\Gamma(2)$, $a$ is odd and $c$ even.
+Reducing the larger absolute entry by an even multiple of the other
+strictly decreases it (equality is excluded by parity), until
+$(a,c)=(\pm1,0)$. The remaining upper-right entry is even. This proves
+generation by $T^2,U^2,-I$. On the real projective line, nonzero powers
+of $T^2$ take $\{|x|<1\}$ into $\{|x|>1\}$, while nonzero powers
+of $U^2$ take the latter set into the former. Ping-pong shows their
+projective images freely generate. Their lifts therefore freely generate
+and do not contain $-I$, proving the asserted direct-product description.
+
+\section{Mess abelianization and the exact image}
+\label{sec:mess}
+
+Let $\Spl$ be the set of \emph{unordered integral unimodular symplectic
+splittings} $\HH=P\oplus P^\perp$ into rank-two sublattices. This is
+not merely a set of rational decompositions. A separating curve
+$\gamma$ defines $s_\gamma\in\Spl$ by its two complementary one-holed
+tori. Let $\Z[\Spl]$ denote finite-support integer functions on
+$\Spl$, with basis $e_s$.
+
+Mess's theorem, as stated and proved in \cite[Theorem 1.5 and
+Section 8]{BBM}, says that $\I$ is a free group with one separating
+twist generator for each symplectic splitting. It yields
+\begin{equation}\label{eq:mu}
+\mu:\I\longrightarrow\Z[\Spl],\qquad
+\mu(t_\gamma)=e_{s_\gamma},\qquad
+\mu(gug^{-1})=\rho(g)\mu(u).
+\end{equation}
+We explain the canonical indexing and signs, which matter in this
+application. Two separating curves with the same splitting are in the
+same Torelli orbit. Indeed choose a mapping class taking the first
+curve to the second; its homology action preserves the unordered
+splitting. The stabilizer of the second curve realizes
+$(\SL(2,\Z)\times\SL(2,\Z))\rtimes C_2$ on its two planes, by
+maps of the one-holed tori and exchange of the sides. Correcting by
+that stabilizer gives a Torelli map taking the first curve to the second.
+Their positive twists consequently have the same abelianization.
+Choose positive twists for the basis generators in Mess's theorem.
+Naturality of positive twists under oriented conjugation then proves
+the last identity of \eqref{eq:mu}. In particular there are no
+uncontrolled signs in the permutation action on this lattice.
+
+Set $O_c=Rs_c$ and $O_d=Rs_d$. For any nonempty set $O$, write
+\[
+I(O)=\ker\left(\Z[O]\xrightarrow{\ \sum\ }\Z\right)
+\]
+for the augmentation-zero subgroup. Lemma~\ref{lem:kernel} immediately
+gives
+\begin{equation}\label{eq:baseimage}
+\mu(H\cap\I)=\Z[O_c].
+\end{equation}
+
+\begin{lemma}\label{lem:intersection}
+For every $n\in\Z$, $K_n\cap\I$ is generated by $H\cap\I$ and
+the $H$-conjugates of
+$a_h(n)=d^nhd^{-n}h^{-1}$, for $h\in H$.
+\end{lemma}
+\begin{proof}
+Let $N$ be the subgroup described in the statement. It is contained
+in $\I$ and normalized by $H$. Since it contains every $a_h(n)$,
+it is also normalized by $d^nhd^{-n}=a_h(n)h$ for each $h\in H$;
+hence $N\triangleleft K_n$. Replacing each such generator by
+$a_h(n)h$ shows that every element of $K_n$ is $\ell h$ with
+$\ell\in N$, $h\in H$. If this element is Torelli, so is $h$,
+and $h\in N$. This proves equality with $K_n\cap\I$.
+\end{proof}
+
+For all positive, negative and zero integers $n$,
+\begin{equation}\label{eq:commutator}
+\mu(a_h(n))=n\bigl(e_{s_d}-e_{\rho(h)s_d}\bigr).
+\end{equation}
+Both factors $d^n$ and $h d^{-n}h^{-1}$ lie in $\I$, so this follows
+directly by additivity and \eqref{eq:mu}. The differences with fixed
+basepoint $s_d$ span $I(O_d)$. Lemma~\ref{lem:intersection} therefore
+proves equality of subgroups, not merely containment:
+\begin{equation}\label{eq:image-before-separation}
+\mu(K_n\cap\I)=\Z[O_c]+nI(O_d).
+\end{equation}
+The next section makes this sum direct and separates the two parts
+under every possible global conjugator.
+
+\section{Orbit separation and coefficient content}
+\label{sec:profiles}
+
+The common rational fixed space of $R$ is $L^\perp_\Q$, since
+$T^2$ and $U^2$ have no common fixed vector on $L_\Q$.
+Consequently any $S\in N_{\Sp(\HH)}(R)$ preserves $L^\perp_\Q$,
+its symplectic orthogonal $L_\Q$, and the saturated integral lattice
+$L=L_\Q\cap\HH$. It therefore preserves $\bar L$ modulo two.
+This argument does not require computing the full symplectic normalizer.
+
+For an unordered splitting $s=\{P,P^\perp\}$ define
+\begin{equation}\label{eq:theta}
+\theta(s)=\{\dim_{\Ftwo}(\bar P\cap\bar L),
+                 \dim_{\Ftwo}(\overline{P^\perp}\cap\bar L)\}.
+\end{equation}
+Bars denote images in $\HH/2\HH$. Since the splitting is integral
+and unimodular, these are complementary nondegenerate mod-two planes.
+Every normalizer above preserves the unordered pair \eqref{eq:theta}.
+
+\begin{lemma}\label{lem:profiles}
+One has $\theta(s_c)=\{0,0\}$ and $\theta(s_d)=\{1,1\}$.
+Moreover $s_d\ne\rho(B_2)s_d$.
+\end{lemma}
+\begin{proof}
+The plane for the two-chain defining $c$ is
+$P_c=\langle a_1,b_1\rangle$; its orthogonal is
+$\langle a_2,b_2\rangle$. Neither mod-two plane meets
+$\bar L=\langle a_1+a_2,b_1+b_2\rangle_{\Ftwo}$ nontrivially.
+For $d$ take
+\[
+P_d=\langle -a_1+a_2,b_2\rangle,
+\qquad P_d^\perp=\langle a_1,b_1+b_2\rangle.
+\]
+Their mod-two intersections with $\bar L$ are the lines generated
+by $a_1+a_2$ and $b_1+b_2$, respectively. This proves the profiles
+and, in particular, $O_c\cap O_d=\varnothing$.
+
+The class of the nonseparating curve defining $B_2$ is $a_1+a_2$.
+Its transvection fixes $-a_1+a_2$ and sends $b_2$ to $a_1+a_2+b_2$.
+The latter is not in $P_d$ even over $\Q$, so the selected plane moves.
+The moved plane cannot equal $P_d^\perp$, either: it still contains
+the nonzero vector $-a_1+a_2\in P_d$, and $P_d\cap P_d^\perp=0$.
+Thus the \emph{unordered} splitting moves.
+\end{proof}
+
+Combining \eqref{eq:image-before-separation} and
+Lemma~\ref{lem:profiles} proves \eqref{eq:centerpiece}.
+In particular $I(O_d)$ contains the primitive nonzero vector
+$e_{s_d}-e_{\rho(B_2)s_d}$.
+
+\begin{proposition}\label{prop:necessity}
+If $K_m$ and $K_n$ are conjugate in $\G$, then $|m|=|n|$.
+\end{proposition}
+\begin{proof}
+Suppose $gK_ng^{-1}=K_m$. Since $d\in\I$, both symplectic images
+are $R$, so $S=\rho(g)$ normalizes $R$. Equivariance gives
+\[
+S\bigl(\Z[O_c]\oplus nI(O_d)\bigr)
+=\Z[O_c]\oplus mI(O_d).
+\]
+The two mod-two profiles distinguish the summands. If $m,n\ne0$,
+the support of the profile-$\{1,1\}$ component on the right is exactly
+$O_d$: an orbit with at least two elements is the support of its
+augmentation lattice. The same is true on the left with $S O_d$.
+Thus $SO_d=O_d$; it is not being assumed in advance that every
+normalizer preserves this particular orbit. We obtain
+\[
+nI(O_d)=mI(O_d).
+\]
+The positive gcd of all coordinates of $nI(O_d)$ is $|n|$, because
+all coordinates are divisible by $n$ and the above primitive
+difference occurs multiplied by $n$. This yields $|m|=|n|$.
+
+If $n=0$, the entire profile-$\{1,1\}$ component is absent; if
+$m\ne0$ it is present. A profile-preserving permutation cannot
+turn the first into the second. This treats zero separately and
+completes the proof for all integers.
+\end{proof}
+
+Every move in \eqref{eq:hurwitz} preserves the subgroup generated by
+the entries: both input entries are words in the output entries and
+conversely. A simultaneous conjugation conjugates that subgroup.
+Thus $W_m\heq W_n$ implies conjugacy of $K_m,K_n$, and
+Proposition~\ref{prop:necessity} proves the necessary direction of
+Theorem~\ref{thm:main}. Notice that the individual homology images of
+the sixteen factors are independent of $n$; homological monodromy alone
+does not supply this detector.
+
+\section{Sign symmetry and completion of the proof}
+\label{sec:sign}
+
+We recall the elementary block operation in the convention
+\eqref{eq:hurwitz}. If $U=(u_1,\ldots,u_k)$ and $V$ are factor blocks,
+moving each entry of $V$ leftward past $U$ by forward moves gives
+\[
+UV\sim_H V^{\prodF(U)}U.
+\]
+It uses $k\,\lvert V\rvert$ elementary moves. If $\prodF(U)$ is
+central, the result is $VU$. In particular two identity-product
+blocks can be exchanged without a global conjugation. This is
+standard Hurwitz theory; compare \cite[Lemma 6(c)]{Auroux}.
+
+Now simultaneously conjugate $W_n$ by $d^{-n}$:
+\[
+F F^{d^n}\heq F^{d^{-n}}F\sim_H F F^{d^{-n}}=W_{-n}.
+\]
+Both block products are identity in $\G$, so the displayed exchange
+has no hidden conjugation. The same exchange works for the braid
+lifts since their product is the central element $\Delta^2$.
+Together with reflexivity and Proposition~\ref{prop:necessity}, this
+proves Theorem~\ref{thm:main}.
+
+\section{Scope and reproducibility}
+\label{sec:scope}
+
+The conclusion is a complete classification \emph{within the family}
+\eqref{eq:family}; it is not a classification of all type-$(12,4)$
+factorizations or of all genus-two Lefschetz fibrations. The use of
+Mess's abelianization distinguishes information invisible in
+$\Sp(4,\Z)$, but the proof does not specify new embeddings of the
+fiber or diffeomorphisms of total spaces.
+
+The smooth classification of the associated total spaces is unresolved
+here. An earlier proposed ambient barbell-extension argument is withdrawn:
+the required fixed proper transverse disks conflict with cocore
+variation. The verification artifact retains the correction, but that
+argument is not used anywhere in this proof. In particular a
+publication identifier or successful program execution does not
+validate an ambient extension.
+
+The proof is an ordinary mathematical argument with the stated
+covering, presentation and Torelli inputs. The supplementary software
+checks exact source words, normalizer identities, symplectic matrices,
+splitting profiles and finite Hurwitz replay logs. These checks support
+the concrete algebra; they do not prove the imported theorems or the
+all-integer argument by sampling. No Lean formalization of the full
+classification or four-dimensional geometry is claimed.
+
+\appendix
+\section{Elementary group facts used in the subgroup calculation}
+\label{app:groups}
+
+Here are the special free-product facts used above. The free product
+$P=C_2*C_2*C_2$ acts on its standard tree with one trivial central
+vertex group joined to three order-two vertex groups; every edge
+stabilizer is trivial. Its weighted Euler characteristic is
+$1+3/2-3=-1/2$. For a finite-index subgroup $K$, choose a spanning tree
+in the finite quotient graph. Lifting that spanning tree shows that
+$K$ is the free product of its nontrivial vertex stabilizers and a
+free group on the remaining edges: the free-product normal form
+excludes extra relations. Each nontrivial stabilizer is $C_2$.
+Counting vertices and edges with weight the reciprocal of the
+stabilizer order multiplies the characteristic by $[P:K]$.
+This gives precisely $K=F_r*(C_2)^{*q}$ and
+$1-r-q/2=[P:K](-1/2)$, the special Kurosh calculation needed here.
+
+For completeness, finitely generated free groups are residually finite:
+the path spelled by a nonempty reduced word has distinct vertices;
+its labeled edges define partial permutations of this finite vertex
+set, which extend to permutations. The resulting finite permutation
+quotient does not kill the word. A finitely generated residually finite
+group $G$ is Hopfian. Indeed if a surjection $\phi:G\to G$ killed
+$g\ne1$, choose a finite quotient $q:G\to Q$ not killing $g$.
+Precomposition with $\phi$ is injective, hence bijective, on the finite
+set $\operatorname{Hom}(G,Q)$. Thus $q=q'\phi$ for some $q'$, a
+contradiction. Applying this to a surjection from a rank-three free
+group onto $K\cong F_3$ justifies that the indicated generating triple
+is a free basis.
+
+\section{Concrete checks and their boundaries}
+\label{app:checks}
+
+The chain twists satisfy commuting and braid relations. Capping gives
+$(t_1t_2t_3t_4t_5)^6=1$, and
+$D=t_1t_2t_3t_4t_5^2t_4t_3t_2t_1$ is the central hyperelliptic
+involution of order two. The quotient homomorphism and its order-two
+kernel are recalled in \cite[Theorem 3.1]{Korkmaz}. The identities
+\eqref{eq:kernel-words} and short moves \eqref{eq:short-paths} are
+finite identities in this group, not numerical identifications of
+drawn curves.
+
+An exact implementation may test closed genus-two equality by pairing
+the exact mapping class on the six-marked quotient sphere with the
+integral symplectic action. Birman--Hilden leaves only the possible
+central hyperelliptic involution after the sphere test, and its
+homology action is $-I$, so the pair detects it. A faithful Artin action
+on a free group independently checks identities already valid in $B_6$.
+These representation facts must not be confused with using homology
+alone; $c,d$ are nontrivial despite having identity homology matrices.
+
+\begin{center}
+\begin{tabular}{p{.33\textwidth}p{.53\textwidth}}
+\toprule
+Proof ingredient & Reproducible finite check \\
+\midrule
+Source words and capping & $J=\Delta$ in $B_6$; $J^2=1$ and
+$D\ne1$ in the closed model.\\[3pt]
+Normalizer input & The identities \eqref{eq:kernel-words}, and
+the three complete state-by-state logs in \eqref{eq:short-paths}.\\[3pt]
+Orbit distinction & Exact integral planes, their two-sided mod-two
+profiles, and the moved $d$ splitting.\\[3pt]
+Sign symmetry & One global conjugation followed by the retained
+120-move Hurwitz log at $n=1$. A direct 64-move exchange also checks
+$n=-1,0,1$ independently.\\[3pt]
+Rejected inputs & Invalid indices, altered states, unknown operations
+and incorrect endpoints cause replay failure.\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The length of a retained log is not asserted minimal. Global
+conjugation conjugates the ordered product; only for the identity
+factorizations here is literal product preservation automatic.
+The algorithm checking a log is independent of the algorithm that
+constructed it. A second Artin/matrix implementation gives further
+cross-checks, while closed quotient checks still share the external
+mapping-class library; this independence boundary is explicit in the
+artifact's verification guide.
+
+\begin{thebibliography}{9}
+\bibitem{Auroux}
+D. Auroux, \emph{A stable classification of Lefschetz fibrations},
+Geom. Topol. \textbf{9} (2005), 203--217.
+\url{https://msp.org/gt/2005/9-1/gt-v9-n1-p06-p.pdf}.
+\bibitem{BG}
+P. Bellingeri and E. Godelle, \emph{Questions on surface braid groups},
+arXiv:math/0503658. \url{https://arxiv.org/abs/math/0503658}.
+\bibitem{BBM}
+M. Bestvina, K.-U. Bux and D. Margalit,
+\emph{The dimension of the Torelli group},
+J. Amer. Math. Soc. \textbf{23} (2010), 61--105.
+\url{https://arxiv.org/abs/0709.0287}.
+\bibitem{Ghaswala}
+T. Ghaswala, \emph{The Liftable Mapping Class Group},
+Ph.D. thesis, University of Waterloo, 2017.
+\url{https://uwspace.uwaterloo.ca/items/074c2187-8a60-4680-b5ea-079d861b1396}.
+\bibitem{Kapari}
+P. Kapari, \emph{Liftable mapping class groups of certain branched covers
+of torus}, arXiv:2509.11788v2, 2025.
+\url{https://arxiv.org/abs/2509.11788v2}.
+\bibitem{Korkmaz}
+M. Korkmaz, \emph{Noncomplex smooth 4-manifolds with Lefschetz fibrations},
+Internat. Math. Res. Notices \textbf{2001}, no.~3, 115--128.
+\url{https://arxiv.org/abs/math/0103135}.
+\bibitem{LeeServan}
+S. E. B. Lee and C. A. Serv\'an,
+\emph{Infinitely many Lefschetz pencils on ruled surfaces},
+arXiv:2602.10051v1, 2026. \url{https://arxiv.org/abs/2602.10051v1}.
+\end{thebibliography}
+\end{document}

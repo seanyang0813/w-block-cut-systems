@@ -1,0 +1,13 @@
+{
+  "affine_or_lifting_solver_used": false,
+  "negative_controls_passed": 4,
+  "result": {
+    "canonical_class_comparison_modulus": 9,
+    "cellular_unit_mod9": 1,
+    "full_paired_native_boundary_replay": true,
+    "paired_modulus": 81,
+    "primal_filling_and_canonical_dual_checked": true
+  },
+  "schema": "matsumoto-paired81-cellular-replay/v1",
+  "scope": "finite paired and class identities; adic/global and homotopy claims are ordinary proofs"
+}

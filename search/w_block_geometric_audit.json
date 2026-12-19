@@ -1,0 +1,252 @@
+{
+  "claim_separation": {
+    "W1_W2_W4_indecomposability": {
+      "basis": "Baykur--Korkmaz Proposition 9",
+      "level": "assumption"
+    },
+    "W3_indecomposability": {
+      "basis": "complete integer split audit from published necessary conditions",
+      "level": "exact_external"
+    },
+    "arithmetic_and_type_distinction": {
+      "basis": "exact integer formulas and deterministic tests",
+      "level": "exact_external"
+    },
+    "novelty_of_profile_family": {
+      "basis": "dated negative literature search only",
+      "level": "conjecture"
+    },
+    "section_preserving_interpretation": {
+      "basis": "standard mapping-class factorization correspondence",
+      "level": "assumption"
+    }
+  },
+  "finite_sanity_check_only": {
+    "max_m": 12,
+    "samples": [
+      {
+        "common_boundary_power": 2,
+        "common_section_square": -2,
+        "common_type": [
+          22,
+          4
+        ],
+        "m": 1,
+        "pairwise_distinct_type_multisets": true,
+        "profile_count": 2,
+        "summand_count": 2
+      },
+      {
+        "common_boundary_power": 4,
+        "common_section_square": -4,
+        "common_type": [
+          44,
+          8
+        ],
+        "m": 2,
+        "pairwise_distinct_type_multisets": true,
+        "profile_count": 3,
+        "summand_count": 4
+      },
+      {
+        "common_boundary_power": 6,
+        "common_section_square": -6,
+        "common_type": [
+          66,
+          12
+        ],
+        "m": 3,
+        "pairwise_distinct_type_multisets": true,
+        "profile_count": 4,
+        "summand_count": 6
+      },
+      {
+        "common_boundary_power": 8,
+        "common_section_square": -8,
+        "common_type": [
+          88,
+          16
+        ],
+        "m": 4,
+        "pairwise_distinct_type_multisets": true,
+        "profile_count": 5,
+        "summand_count": 8
+      },
+      {
+        "common_boundary_power": 10,
+        "common_section_square": -10,
+        "common_type": [
+          110,
+          20
+        ],
+        "m": 5,
+        "pairwise_distinct_type_multisets": true,
+        "profile_count": 6,
+        "summand_count": 10
+      },
+      {
+        "common_boundary_power": 12,
+        "common_section_square": -12,
+        "common_type": [
+          132,
+          24
+        ],
+        "m": 6,
+        "pairwise_distinct_type_multisets": true,
+        "profile_count": 7,
+        "summand_count": 12
+      },
+      {
+        "common_boundary_power": 14,
+        "common_section_square": -14,
+        "common_type": [
+          154,
+          28
+        ],
+        "m": 7,
+        "pairwise_distinct_type_multisets": true,
+        "profile_count": 8,
+        "summand_count": 14
+      },
+      {
+        "common_boundary_power": 16,
+        "common_section_square": -16,
+        "common_type": [
+          176,
+          32
+        ],
+        "m": 8,
+        "pairwise_distinct_type_multisets": true,
+        "profile_count": 9,
+        "summand_count": 16
+      },
+      {
+        "common_boundary_power": 18,
+        "common_section_square": -18,
+        "common_type": [
+          198,
+          36
+        ],
+        "m": 9,
+        "pairwise_distinct_type_multisets": true,
+        "profile_count": 10,
+        "summand_count": 18
+      },
+      {
+        "common_boundary_power": 20,
+        "common_section_square": -20,
+        "common_type": [
+          220,
+          40
+        ],
+        "m": 10,
+        "pairwise_distinct_type_multisets": true,
+        "profile_count": 11,
+        "summand_count": 20
+      },
+      {
+        "common_boundary_power": 22,
+        "common_section_square": -22,
+        "common_type": [
+          242,
+          44
+        ],
+        "m": 11,
+        "pairwise_distinct_type_multisets": true,
+        "profile_count": 12,
+        "summand_count": 22
+      },
+      {
+        "common_boundary_power": 24,
+        "common_section_square": -24,
+        "common_type": [
+          264,
+          48
+        ],
+        "m": 12,
+        "pairwise_distinct_type_multisets": true,
+        "profile_count": 13,
+        "summand_count": 24
+      }
+    ]
+  },
+  "indecomposability": {
+    "all_four_indecomposable": true,
+    "necessary_conditions": [
+      "n+2s is divisible by 10",
+      "2n-s >= 3",
+      "n+7s >= 20"
+    ],
+    "reason_two_summands_suffice": "any decomposition into three or more summands first groups into a nontrivial two-summand decomposition",
+    "rows": [
+      {
+        "admissible_proper_splits": [],
+        "block": "W1",
+        "indecomposable_by_type_constraints": true,
+        "literature_status": "stated in Baykur--Korkmaz Proposition 9",
+        "type": [
+          4,
+          3
+        ]
+      },
+      {
+        "admissible_proper_splits": [],
+        "block": "W2",
+        "indecomposable_by_type_constraints": true,
+        "literature_status": "stated in Baykur--Korkmaz Proposition 9",
+        "type": [
+          6,
+          2
+        ]
+      },
+      {
+        "admissible_proper_splits": [],
+        "block": "W3",
+        "indecomposable_by_type_constraints": true,
+        "literature_status": "derived here from Baykur--Korkmaz Lemma 5; no novelty claimed",
+        "type": [
+          16,
+          2
+        ]
+      },
+      {
+        "admissible_proper_splits": [],
+        "block": "W4",
+        "indecomposable_by_type_constraints": true,
+        "literature_status": "stated in Baykur--Korkmaz Proposition 9",
+        "type": [
+          18,
+          1
+        ]
+      }
+    ],
+    "source": {
+      "arxiv": "1510.00089v2",
+      "paper": "R. Inanc Baykur and Mustafa Korkmaz, Small Lefschetz fibrations and exotic 4-manifolds",
+      "pdf_sha256": "63297b4a2d54a3ae8605e4486d2d6719b7faca48b020541f7367f5641a3beb3b",
+      "source_archive_sha256": "676d5906286dc7e453a3c2e792d9236b9b2553da4d103ec5a616aeee3b73cd39",
+      "textual_locations": {
+        "W1": "Section 3.2, theorem labeled `thesmallest`",
+        "W2_W3_W4": "Section 3.3, `Other small genus-2 Lefschetz fibrations`",
+        "published_hat_W6": "Section 5.2 display defining widehat(W)_6=W4 W1",
+        "published_indecomposability": "proposition labeled `difftypes` (published Proposition 9)",
+        "type_constraints": "lemma labeled `constraints` (published Lemma 5)"
+      },
+      "url": "https://arxiv.org/abs/1510.00089v2"
+    }
+  },
+  "profile_equivalence_definition": "two decompositions have the same type profile when their multisets of (nonseparating,separating) summand types agree",
+  "scope_warning": "the type arithmetic alone does not classify gluing maps or every individual neck; the follow-up cut-and-cap Euler argument in reports/GEOMETRIC_DECOMPOSITION_THEOREM.md proves that the full D_(m,r) neck systems are ambiently inequivalent",
+  "symbolic_formulas": {
+    "D_m_r": "W1^(m-r) W2^r W3^r W4^(m-r)",
+    "boundary_product": "t_delta^(2m)",
+    "distinction_witness": "r is the multiplicity of the unique summand type (6,2), equivalently of (16,2)",
+    "distinguished_section_square": "-2m",
+    "indecomposable_summands": "2m",
+    "pairwise_distinct_profiles": "m+1",
+    "type": [
+      "22m",
+      "4m"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+\section*{Huang Section 5 replay}
+\begin{enumerate}
+  \item \texttt{alpha D sigma E gamma F G} $\longrightarrow$ \texttt{alpha D (12)\textasciicircum{}6 E (34)\textasciicircum{}6 F G}; \textit{two\_chain\_sigma@[2:3], two\_chain\_gamma@[15:16]}.
+  \item \texttt{alpha D (12)\textasciicircum{}6 E (34)\textasciicircum{}6 F G} $\longrightarrow$ \texttt{alpha D (12)\textasciicircum{}3 211 211 E 44 3443 (34)\textasciicircum{}3 F G}; \textit{braid\_and\_commutation@[8:14], braid\_and\_commutation@[15:21]}.
+  \item \texttt{alpha D (12)\textasciicircum{}3 211 211 E 44 3443 (34)\textasciicircum{}3 F G} $\longrightarrow$ \texttt{alpha D (12)\textasciicircum{}3 (211)(44)3(211)(3443)(34)\textasciicircum{}3 F G}; \textit{E\_naturality@[11:17]}.
+  \item \texttt{alpha D (12)\textasciicircum{}3 (211)(44)3(211)(3443)(34)\textasciicircum{}3 F G} $\longrightarrow$ \texttt{alpha D 2112 11(211)(44)3(211)(3443)2(34)\textasciicircum{}3 G}; \textit{braid\_and\_commutation@[2:8], F\_naturality@[21:28]}.
+  \item \texttt{alpha D 2112 11(211)(44)3(211)(3443)2(34)\textasciicircum{}3 G} $\longrightarrow$ \texttt{alpha(2112)3(11)21144321134432(344344)G}; \textit{D\_naturality@[1:6], braid\_and\_commutation@[22:28]}.
+  \item \texttt{alpha(2112)3(11)21144321134432(344344)G} $\longrightarrow$ \texttt{alpha211231121144321134432(3443)G\textquotesingle{}44}; \textit{Gprime\_naturality@[26:29]}.
+  \item \texttt{alpha211231121144321134432(3443)G\textquotesingle{}44} $\longrightarrow$ \texttt{alpha\textquotesingle{}42112311211443211344323443G\textquotesingle{}4}; \textit{cyclic\_rotation\_of\_central\_identity\_word@[0:29], alphaprime\_naturality@[0:2]}.
+  \item \texttt{alpha\textquotesingle{}42112311211443211344323443G\textquotesingle{}4} $\longrightarrow$ \texttt{alpha\textquotesingle{}(11211243)211443211344323443G\textquotesingle{}4}; \textit{braid\_and\_commutation@[1:9]}.
+  \item \texttt{alpha\textquotesingle{}(11211243)211443211344323443G\textquotesingle{}4} $\longrightarrow$ \texttt{alpha\textquotesingle{}\textquotesingle{}(11243)211443211344323443G\textquotesingle{}4(112)}; \textit{alphadoubleprime\_naturality@[0:4], cyclic\_rotation\_of\_central\_identity\_word@[0:29]}.
+  \item \texttt{alpha\textquotesingle{}\textquotesingle{}(11243)211443211344323443G\textquotesingle{}4(112)} $\longrightarrow$ \texttt{alpha\textquotesingle{}\textquotesingle{}(11243)211443211344323443(112)34}; \textit{Gprime\_definition@[24:29]}.
+  \item \texttt{alpha\textquotesingle{}\textquotesingle{}(11243)211443211344323443(112)34} $\longrightarrow$ \texttt{1124321144321134432(11)3443234alpha\textquotesingle{}\textquotesingle{}}; \textit{cyclic\_rotation\_of\_central\_identity\_word@[0:29], braid\_and\_commutation@[19:25]}.
+  \item \texttt{1124321144321134432(11)3443234alpha\textquotesingle{}\textquotesingle{}} $\longrightarrow$ \texttt{1124321144321134432113442324alpha\textquotesingle{}\textquotesingle{}}; \textit{braid\_and\_commutation@[24:27]}.
+  \item \texttt{1124321144321134432113442324alpha\textquotesingle{}\textquotesingle{}} $\longrightarrow$ \texttt{2112432114432113443211344234alpha\textquotesingle{}}; \textit{braid\_and\_commutation@[26:28], alpha\_double\_to\_prime@[27:29], cyclic\_rotation\_of\_central\_identity\_word@[0:29]}.
+  \item \texttt{2112432114432113443211344234alpha\textquotesingle{}} $\longrightarrow$ \texttt{211243211443211344321134(2343)alpha\textquotesingle{}}; \textit{braid\_and\_commutation@[24:28]}.
+  \item \texttt{211243211443211344321134(2343)alpha\textquotesingle{}} $\longrightarrow$ \texttt{3211243211443211344321134234(12)\textasciicircum{}6}; \textit{alpha\_prime\_to\_sigma@[27:29], cyclic\_rotation\_of\_central\_identity\_word@[0:29], two\_chain\_sigma@[28:29]}.
+  \item \texttt{3211243211443211344321134234(12)\textasciicircum{}6} $\longrightarrow$ \texttt{32112432114432113443211(23423)(12)\textasciicircum{}6}; \textit{braid\_and\_commutation@[23:28]}.
+  \item \texttt{32112432114432113443211(23423)(12)\textasciicircum{}6} $\longrightarrow$ \texttt{321124321144321134W23(12)\textasciicircum{}6}; \textit{abbreviate\_W@[18:26]}.
+  \item \texttt{321124321144321134W23(12)\textasciicircum{}6} $\longrightarrow$ \texttt{3211243211(44321134)(23)W(12)\textasciicircum{}6}; \textit{W\_commutes\_2@[18:20], W\_commutes\_3@[19:21]}.
+  \item \texttt{3211243211(44321134)(23)W(12)\textasciicircum{}6} $\longrightarrow$ \texttt{3211243211(23433211)23W(12)\textasciicircum{}6}; \textit{braid\_and\_commutation@[10:18]}.
+  \item \texttt{3211243211(23433211)23W(12)\textasciicircum{}6} $\longrightarrow$ \texttt{32112W3321123W(12)\textasciicircum{}6}; \textit{abbreviate\_W@[5:13]}.
+  \item \texttt{32112W3321123W(12)\textasciicircum{}6} $\longrightarrow$ \texttt{321123321123WW(12)\textasciicircum{}6}; \textit{W\_commutes\_3@[5:7], W\_commutes\_3@[6:8], W\_commutes\_2@[7:9], W\_commutes\_1@[8:10], W\_commutes\_1@[9:11], W\_commutes\_2@[10:12], W\_commutes\_3@[11:13]}.
+  \item \texttt{321123321123WW(12)\textasciicircum{}6} $\longrightarrow$ \texttt{W\textquotesingle{}W\textquotesingle{}WW(12)\textasciicircum{}6}; \textit{abbreviate\_Wprime@[0:6], abbreviate\_Wprime@[1:7]}.
+  \item \texttt{W\textquotesingle{}W\textquotesingle{}WW(12)\textasciicircum{}6} $\longrightarrow$ \texttt{(1234)\textasciicircum{}10}; \textit{baykur\_korkmaz\_terminal@[0:16]}.
+  \item \texttt{(1234)\textasciicircum{}10} $\longrightarrow$ \texttt{I}; \textit{capped\_4\_chain\_(1234)\textasciicircum{}10=I@[0:40]}.
+\end{enumerate}

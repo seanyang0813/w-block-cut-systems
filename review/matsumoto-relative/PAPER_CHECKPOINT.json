@@ -1,0 +1,25 @@
+{
+  "arithmetic_comparison_derivation_included": true,
+  "bibliography_entries_checked": 11,
+  "geometric_theorem_formally_verified": false,
+  "mathematical_assumptions_retained": true,
+  "pages": 9,
+  "pages_visually_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "paper_finished_before_app_revision": true,
+  "pdf_sha256": "00742b197cc12009a4f2b6704a7e0a14330c4b832169daece496acac1f6fb0df",
+  "schema": "matsumoto-review-paper-checkpoint/v1",
+  "scope": "Completed review manuscript under explicit source and encoded-data hypotheses; not specialist endorsement or a claim that open section geometry is solved",
+  "source_sha256": "efec22abcba07e0403b3f0bea0258169bea9fe6e0f644a9b257f2d855384d4f6",
+  "tex_overfull_or_unresolved_warnings": false,
+  "verification_appendix_included": true
+}

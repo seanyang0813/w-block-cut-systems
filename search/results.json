@@ -1,0 +1,1082 @@
+{
+  "experiments": {
+    "bk_global_conjugator_sweep": {
+      "alternative_to_huang_found": false,
+      "candidate_count": 6,
+      "candidate_words": "explicit finite list in this file",
+      "post_conjugation_bounds": {
+        "max_depth": 4,
+        "moves": "all forward/inverse Hurwitz moves and every nonzero cyclic amount"
+      },
+      "records": [
+        {
+          "duplicate_global_action_of": null,
+          "name": "identity",
+          "post_conjugation_search": {
+            "algorithm": "deterministic bidirectional breadth-first search",
+            "all_shortest_move_sequences_enumerated": true,
+            "all_shortest_paths_enumerated": true,
+            "bounds": {
+              "max_depth": 4,
+              "move_set": [
+                "forward_hurwitz at every adjacent position",
+                "inverse_hurwitz at every adjacent position",
+                "cyclic left by every nonzero amount"
+              ],
+              "state_cap_per_direction": 100000
+            },
+            "canonicalization": {
+              "digest": "SHA-256 is report-only; equality uses the full exact tuple",
+              "goal_digest": "d139d7232bf05c074b04fbd9ecb3cb8bdfd292e83f38105d4de0ac35dd3c2249",
+              "model_kind": "faithful_hyperelliptic_genus2",
+              "start_digest": "12076b6ce42a2dab7fd623a91c9ddb696e2e65853b6ec9ee814c6e2a915c7991",
+              "state": "ordered tuple of per-factor (flipper identify, integral H_1 matrix) keys"
+            },
+            "depth": null,
+            "exhausted_within_bound": true,
+            "found": false,
+            "minimality_certified": false,
+            "operations": [],
+            "pruning_invariants": [
+              "fixed factor count",
+              "identity total monodromy in the exact faithful_hyperelliptic_genus2 model",
+              "canonical visited-state deduplication",
+              "every declared move generated from every expanded state",
+              "no heuristic or beam pruning"
+            ],
+            "shortest_move_sequence_count": 0,
+            "shortest_move_sequences": [],
+            "shortest_path_count": 0,
+            "shortest_path_count_exact": true,
+            "shortest_path_counting": "distinct canonical state sequences",
+            "shortest_paths": [],
+            "statistics": {
+              "generated_edges": 684,
+              "truncated": false,
+              "visited_backward": 195,
+              "visited_forward": 195,
+              "visited_total_before_intersection_dedup": 390
+            }
+          },
+          "useful_distinct": false,
+          "word": []
+        },
+        {
+          "duplicate_global_action_of": null,
+          "name": "huang_phi",
+          "post_conjugation_search": {
+            "algorithm": "deterministic bidirectional breadth-first search",
+            "all_shortest_move_sequences_enumerated": false,
+            "all_shortest_paths_enumerated": false,
+            "bounds": {
+              "max_depth": 4,
+              "move_set": [
+                "forward_hurwitz at every adjacent position",
+                "inverse_hurwitz at every adjacent position",
+                "cyclic left by every nonzero amount"
+              ],
+              "state_cap_per_direction": 100000
+            },
+            "canonicalization": {
+              "digest": "SHA-256 is report-only; equality uses the full exact tuple",
+              "goal_digest": "d139d7232bf05c074b04fbd9ecb3cb8bdfd292e83f38105d4de0ac35dd3c2249",
+              "model_kind": "faithful_hyperelliptic_genus2",
+              "start_digest": "34865c1bb1fb8bfd43b32eb84aed6bec48ee47478472630f5f11f5da1eef9f90",
+              "state": "ordered tuple of per-factor (flipper identify, integral H_1 matrix) keys"
+            },
+            "depth": 4,
+            "exhausted_within_bound": false,
+            "found": true,
+            "minimality_certified": true,
+            "operations": [
+              {
+                "index": 3,
+                "kind": "inverse_hurwitz"
+              },
+              {
+                "index": 4,
+                "kind": "inverse_hurwitz"
+              },
+              {
+                "amount": 3,
+                "kind": "cyclic_permutation"
+              },
+              {
+                "index": 2,
+                "kind": "inverse_hurwitz"
+              }
+            ],
+            "pruning_invariants": [
+              "fixed factor count",
+              "identity total monodromy in the exact faithful_hyperelliptic_genus2 model",
+              "canonical visited-state deduplication",
+              "every declared move generated from every expanded state",
+              "no heuristic or beam pruning"
+            ],
+            "shortest_move_sequence_count": 8,
+            "shortest_move_sequences": [],
+            "shortest_path_count": 8,
+            "shortest_path_count_exact": true,
+            "shortest_path_counting": "distinct canonical state sequences",
+            "shortest_paths": [],
+            "statistics": {
+              "generated_edges": 684,
+              "truncated": false,
+              "visited_backward": 195,
+              "visited_forward": 195,
+              "visited_total_before_intersection_dedup": 390
+            }
+          },
+          "useful_distinct": true,
+          "word": [
+            -1,
+            -1,
+            5
+          ]
+        },
+        {
+          "duplicate_global_action_of": "huang_phi",
+          "name": "huang_phi_times_iota",
+          "useful_distinct": false,
+          "word": [
+            -1,
+            -1,
+            5,
+            1,
+            2,
+            3,
+            4,
+            1,
+            2,
+            3,
+            4,
+            1,
+            2,
+            3,
+            4,
+            1,
+            2,
+            3,
+            4,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "duplicate_global_action_of": null,
+          "name": "phi_inverse",
+          "post_conjugation_search": {
+            "algorithm": "deterministic bidirectional breadth-first search",
+            "all_shortest_move_sequences_enumerated": true,
+            "all_shortest_paths_enumerated": true,
+            "bounds": {
+              "max_depth": 4,
+              "move_set": [
+                "forward_hurwitz at every adjacent position",
+                "inverse_hurwitz at every adjacent position",
+                "cyclic left by every nonzero amount"
+              ],
+              "state_cap_per_direction": 100000
+            },
+            "canonicalization": {
+              "digest": "SHA-256 is report-only; equality uses the full exact tuple",
+              "goal_digest": "d139d7232bf05c074b04fbd9ecb3cb8bdfd292e83f38105d4de0ac35dd3c2249",
+              "model_kind": "faithful_hyperelliptic_genus2",
+              "start_digest": "ae67c9d01285c1bbb9ab13bc94ce7f929d6e8b8564e79b91e85c43d9268f3a78",
+              "state": "ordered tuple of per-factor (flipper identify, integral H_1 matrix) keys"
+            },
+            "depth": null,
+            "exhausted_within_bound": true,
+            "found": false,
+            "minimality_certified": false,
+            "operations": [],
+            "pruning_invariants": [
+              "fixed factor count",
+              "identity total monodromy in the exact faithful_hyperelliptic_genus2 model",
+              "canonical visited-state deduplication",
+              "every declared move generated from every expanded state",
+              "no heuristic or beam pruning"
+            ],
+            "shortest_move_sequence_count": 0,
+            "shortest_move_sequences": [],
+            "shortest_path_count": 0,
+            "shortest_path_count_exact": true,
+            "shortest_path_counting": "distinct canonical state sequences",
+            "shortest_paths": [],
+            "statistics": {
+              "generated_edges": 684,
+              "truncated": false,
+              "visited_backward": 195,
+              "visited_forward": 195,
+              "visited_total_before_intersection_dedup": 390
+            }
+          },
+          "useful_distinct": false,
+          "word": [
+            -5,
+            1,
+            1
+          ]
+        },
+        {
+          "duplicate_global_action_of": null,
+          "name": "t1^-2_t5^-1",
+          "post_conjugation_search": {
+            "algorithm": "deterministic bidirectional breadth-first search",
+            "all_shortest_move_sequences_enumerated": true,
+            "all_shortest_paths_enumerated": true,
+            "bounds": {
+              "max_depth": 4,
+              "move_set": [
+                "forward_hurwitz at every adjacent position",
+                "inverse_hurwitz at every adjacent position",
+                "cyclic left by every nonzero amount"
+              ],
+              "state_cap_per_direction": 100000
+            },
+            "canonicalization": {
+              "digest": "SHA-256 is report-only; equality uses the full exact tuple",
+              "goal_digest": "d139d7232bf05c074b04fbd9ecb3cb8bdfd292e83f38105d4de0ac35dd3c2249",
+              "model_kind": "faithful_hyperelliptic_genus2",
+              "start_digest": "58685e8a11a65498de77054ac431f33716e499a199570ab41f8e473546b960fd",
+              "state": "ordered tuple of per-factor (flipper identify, integral H_1 matrix) keys"
+            },
+            "depth": null,
+            "exhausted_within_bound": true,
+            "found": false,
+            "minimality_certified": false,
+            "operations": [],
+            "pruning_invariants": [
+              "fixed factor count",
+              "identity total monodromy in the exact faithful_hyperelliptic_genus2 model",
+              "canonical visited-state deduplication",
+              "every declared move generated from every expanded state",
+              "no heuristic or beam pruning"
+            ],
+            "shortest_move_sequence_count": 0,
+            "shortest_move_sequences": [],
+            "shortest_path_count": 0,
+            "shortest_path_count_exact": true,
+            "shortest_path_counting": "distinct canonical state sequences",
+            "shortest_paths": [],
+            "statistics": {
+              "generated_edges": 684,
+              "truncated": false,
+              "visited_backward": 195,
+              "visited_forward": 195,
+              "visited_total_before_intersection_dedup": 390
+            }
+          },
+          "useful_distinct": false,
+          "word": [
+            -1,
+            -1,
+            -5
+          ]
+        },
+        {
+          "duplicate_global_action_of": null,
+          "name": "t1^2_t5",
+          "post_conjugation_search": {
+            "algorithm": "deterministic bidirectional breadth-first search",
+            "all_shortest_move_sequences_enumerated": true,
+            "all_shortest_paths_enumerated": true,
+            "bounds": {
+              "max_depth": 4,
+              "move_set": [
+                "forward_hurwitz at every adjacent position",
+                "inverse_hurwitz at every adjacent position",
+                "cyclic left by every nonzero amount"
+              ],
+              "state_cap_per_direction": 100000
+            },
+            "canonicalization": {
+              "digest": "SHA-256 is report-only; equality uses the full exact tuple",
+              "goal_digest": "d139d7232bf05c074b04fbd9ecb3cb8bdfd292e83f38105d4de0ac35dd3c2249",
+              "model_kind": "faithful_hyperelliptic_genus2",
+              "start_digest": "8a9e996dd6125410d4167b6391ae72a1eb20e09063c23bd355b41be2b0db38d4",
+              "state": "ordered tuple of per-factor (flipper identify, integral H_1 matrix) keys"
+            },
+            "depth": null,
+            "exhausted_within_bound": true,
+            "found": false,
+            "minimality_certified": false,
+            "operations": [],
+            "pruning_invariants": [
+              "fixed factor count",
+              "identity total monodromy in the exact faithful_hyperelliptic_genus2 model",
+              "canonical visited-state deduplication",
+              "every declared move generated from every expanded state",
+              "no heuristic or beam pruning"
+            ],
+            "shortest_move_sequence_count": 0,
+            "shortest_move_sequences": [],
+            "shortest_path_count": 0,
+            "shortest_path_count_exact": true,
+            "shortest_path_counting": "distinct canonical state sequences",
+            "shortest_paths": [],
+            "statistics": {
+              "generated_edges": 684,
+              "truncated": false,
+              "visited_backward": 195,
+              "visited_forward": 195,
+              "visited_total_before_intersection_dedup": 390
+            }
+          },
+          "useful_distinct": false,
+          "word": [
+            1,
+            1,
+            5
+          ]
+        }
+      ],
+      "useful_distinct_candidates": [
+        "huang_phi"
+      ]
+    },
+    "xiao_nontrivial_hurwitz_segment": {
+      "algorithm": "deterministic bidirectional breadth-first search",
+      "all_shortest_move_sequences_enumerated": true,
+      "all_shortest_paths_enumerated": true,
+      "bounds": {
+        "max_depth": 3,
+        "move_set": [
+          "forward_hurwitz at every adjacent position",
+          "inverse_hurwitz at every adjacent position"
+        ],
+        "state_cap_per_direction": 100000
+      },
+      "canonicalization": {
+        "digest": "SHA-256 is report-only; equality uses the full exact tuple",
+        "goal_digest": "b9fd630886543063f4978f27f0290b5c1214c17cad0b9bb5aed596bd17722d0a",
+        "model_kind": "faithful_hyperelliptic_genus2",
+        "start_digest": "9ec92cbd4c9a0527ba6a1ebff1eccf45f41123fd460a359d11ba91d25444e230",
+        "state": "ordered tuple of per-factor (flipper identify, integral H_1 matrix) keys"
+      },
+      "depth": 3,
+      "exhausted_within_bound": false,
+      "found": true,
+      "minimality_certified": true,
+      "operations": [
+        {
+          "index": 3,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      "pruning_invariants": [
+        "fixed factor count",
+        "identity total monodromy in the exact faithful_hyperelliptic_genus2 model",
+        "canonical visited-state deduplication",
+        "every declared move generated from every expanded state",
+        "no heuristic or beam pruning"
+      ],
+      "shortest_move_sequence_count": 3,
+      "shortest_move_sequences": [
+        [
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          }
+        ]
+      ],
+      "shortest_path_count": 3,
+      "shortest_path_count_exact": true,
+      "shortest_path_counting": "distinct canonical state sequences",
+      "shortest_paths": [
+        [
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          }
+        ]
+      ],
+      "statistics": {
+        "generated_edges": 168,
+        "truncated": false,
+        "visited_backward": 13,
+        "visited_forward": 105,
+        "visited_total_before_intersection_dedup": 118
+      }
+    },
+    "xiao_to_hamada_full_baseline": {
+      "algorithm": "deterministic bidirectional breadth-first search",
+      "all_shortest_move_sequences_enumerated": true,
+      "all_shortest_paths_enumerated": true,
+      "bounds": {
+        "max_depth": 4,
+        "move_set": [
+          "forward_hurwitz at every adjacent position",
+          "inverse_hurwitz at every adjacent position",
+          "cyclic left by every nonzero amount"
+        ],
+        "state_cap_per_direction": 100000
+      },
+      "canonicalization": {
+        "digest": "SHA-256 is report-only; equality uses the full exact tuple",
+        "goal_digest": "d139d7232bf05c074b04fbd9ecb3cb8bdfd292e83f38105d4de0ac35dd3c2249",
+        "model_kind": "faithful_hyperelliptic_genus2",
+        "start_digest": "9ec92cbd4c9a0527ba6a1ebff1eccf45f41123fd460a359d11ba91d25444e230",
+        "state": "ordered tuple of per-factor (flipper identify, integral H_1 matrix) keys"
+      },
+      "depth": 4,
+      "exhausted_within_bound": false,
+      "found": true,
+      "minimality_certified": true,
+      "operations": [
+        {
+          "amount": 6,
+          "kind": "cyclic_permutation"
+        },
+        {
+          "index": 4,
+          "kind": "forward_hurwitz"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      "pruning_invariants": [
+        "fixed factor count",
+        "identity total monodromy in the exact faithful_hyperelliptic_genus2 model",
+        "canonical visited-state deduplication",
+        "every declared move generated from every expanded state",
+        "no heuristic or beam pruning"
+      ],
+      "shortest_move_sequence_count": 12,
+      "shortest_move_sequences": [
+        [
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 4,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 4,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 4,
+            "kind": "forward_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 4,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 4,
+            "kind": "forward_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 4,
+            "kind": "forward_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          }
+        ]
+      ],
+      "shortest_path_count": 12,
+      "shortest_path_count_exact": true,
+      "shortest_path_counting": "distinct canonical state sequences",
+      "shortest_paths": [
+        [
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 4,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 4,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 4,
+            "kind": "forward_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 4,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 4,
+            "kind": "forward_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          },
+          {
+            "index": 4,
+            "kind": "forward_hurwitz"
+          }
+        ],
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 3,
+            "kind": "forward_hurwitz"
+          },
+          {
+            "amount": 6,
+            "kind": "cyclic_permutation"
+          }
+        ]
+      ],
+      "statistics": {
+        "generated_edges": 684,
+        "truncated": false,
+        "visited_backward": 195,
+        "visited_forward": 195,
+        "visited_total_before_intersection_dedup": 390
+      }
+    },
+    "xiao_to_hamada_shorter_than_paper": {
+      "algorithm": "deterministic bidirectional breadth-first search",
+      "all_shortest_move_sequences_enumerated": true,
+      "all_shortest_paths_enumerated": true,
+      "bounds": {
+        "max_depth": 3,
+        "move_set": [
+          "forward_hurwitz at every adjacent position",
+          "inverse_hurwitz at every adjacent position",
+          "cyclic left by every nonzero amount"
+        ],
+        "state_cap_per_direction": 100000
+      },
+      "canonicalization": {
+        "digest": "SHA-256 is report-only; equality uses the full exact tuple",
+        "goal_digest": "d139d7232bf05c074b04fbd9ecb3cb8bdfd292e83f38105d4de0ac35dd3c2249",
+        "model_kind": "faithful_hyperelliptic_genus2",
+        "start_digest": "9ec92cbd4c9a0527ba6a1ebff1eccf45f41123fd460a359d11ba91d25444e230",
+        "state": "ordered tuple of per-factor (flipper identify, integral H_1 matrix) keys"
+      },
+      "depth": null,
+      "exhausted_within_bound": true,
+      "found": false,
+      "minimality_certified": false,
+      "operations": [],
+      "pruning_invariants": [
+        "fixed factor count",
+        "identity total monodromy in the exact faithful_hyperelliptic_genus2 model",
+        "canonical visited-state deduplication",
+        "every declared move generated from every expanded state",
+        "no heuristic or beam pruning"
+      ],
+      "shortest_move_sequence_count": 0,
+      "shortest_move_sequences": [],
+      "shortest_path_count": 0,
+      "shortest_path_count_exact": true,
+      "shortest_path_counting": "distinct canonical state sequences",
+      "shortest_paths": [],
+      "statistics": {
+        "generated_edges": 360,
+        "truncated": false,
+        "visited_backward": 19,
+        "visited_forward": 195,
+        "visited_total_before_intersection_dedup": 214
+      }
+    }
+  },
+  "model": {
+    "chain_classes": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        -1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        0
+      ]
+    ],
+    "generators": "right Dehn twists t_1,...,t_5",
+    "homology_action": "x->x+(c.x)c",
+    "homology_basis": [
+      "a1",
+      "b1",
+      "a2",
+      "b2"
+    ],
+    "kernel_detection": "hyperelliptic involution acts as -I",
+    "kind": "faithful_hyperelliptic_genus2",
+    "sphere_component": {
+      "equality": "flipper Encoding equality by key-curve images",
+      "flipper_version": "0.15.6",
+      "kind": "flipper_sphere_braid",
+      "multiplication": "(left*right)(curve)=left(right(curve))",
+      "positive_letter": "inverse of flipper encode_halftwist(+1)",
+      "punctures": 6,
+      "surface": "SB_6"
+    }
+  },
+  "schema": "huang-hurwitz/search-results/v1"
+}

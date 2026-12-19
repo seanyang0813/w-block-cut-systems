@@ -77,11 +77,18 @@ multiset \(\{3,4,14,15\}\).)*
 
 ## 2. Supporting results in the same package
 
-1. **All-\(m\) individual-neck orbit classification (`Theorem D`).** Closes
-   the \(m \le 6\) bounded audit by proving for *all* \(m \ge 1\) that the
-   \((m+1)(2m-1)\) individual native necks in \(D_{m,r}\) fall into exactly
-   \((m+1)^2 - 2\) orbits under \(\operatorname{Diff}(X_m)\), using exact
-   linear functionals \(w(n,s) = n + 2s\) and \(f(n,s) = 8s - n\).
+1. **All-\(m\) individual-neck orbit classification (`Theorem D`) and all-tree
+   single-neck `(e, σ)` / `π₁` refinement (`Theorem E`).** Closes the \(m \le 6\)
+   bounded audit by proving for *all* \(m \ge 1\) that the \((m+1)(2m-1)\)
+   individual native necks in \(D_{m,r}\) fall into exactly \((m+1)^2 - 2\)
+   orbits under \(\operatorname{Diff}(X_m)\), using exact linear functionals
+   \(w(n,s) = n + 2s\) and \(f(n,s) = 8s - n\). Allowing arbitrary single cuts
+   across all dual trees (`docs/07_single_neck_lattice_and_pi1_separation.md`)
+   upgrades the exact `(e, σ)` single-neck count to \(\lfloor(5m^2-2)/2\rfloor\)
+   (\(m\ge2\)) and proves `(e, σ)` is incomplete for single splitting
+   hypersurfaces starting at \(m=4\) (double split by \(b_1\)) and reaching
+   three pairwise \(\operatorname{Diff}(X_m)\)-inequivalent single necks at a
+   fixed `(e, σ)` pair for all \(m\ge8\) (separated by complement \(\pi_1\)).
 2. **Formal Lean 4 proofs (zero `sorry`, zero extra axioms, zero warnings):**
    - `Huang/BlockShuttle.lean`: universal Hurwitz equivalence/congruence,
      block exchanges, central-block swap & insertion slide, full-twist
@@ -95,6 +102,9 @@ multiset \(\{3,4,14,15\}\).)*
      \((22,4)\), genus-two \(\kappa=1\) type-profile rigidity for
      \(n+7s=40\), the all-\(m\) neck-collision iff theorem and orbit count
      \((m+1)^2-2\), Vandermonde's identity, and the orbit-stabilizer bound.
+   - `Huang/SingleNeckClassification.lean`: exact all-tree single-neck
+     `(u, v)` lattice characterization, exact cardinality \(\lfloor(5m^2-2)/2\rfloor\),
+     and the all-\(m\ge4\) / \(m\ge8\) complement-\(\pi_1\) separation theorems.
 3. **Exact computational artifacts:** Replayable Hurwitz certificates
    (universal 77-move, capped genus-2 77-move, 266-move, 930-move, plus
    on-demand central-block insertion certificates) with pinned SHA-256 hashes

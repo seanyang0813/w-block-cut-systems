@@ -1,0 +1,309 @@
+{
+  "final": [
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      -4,
+      -3,
+      -2,
+      1,
+      2,
+      3,
+      4
+    ]
+  ],
+  "group": {
+    "action": "x_i->x_i*x_(i+1)*x_i^-1,x_(i+1)->x_i",
+    "equality": "faithful Artin action on reduced free-group words",
+    "kind": "artin_braid",
+    "multiplication": "(left*right)(x)=left(right(x))",
+    "strands": 5
+  },
+  "identity_claim": false,
+  "initial": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ]
+  ],
+  "metadata": {
+    "endpoint_definition": "global conjugation of the base factors by total_word^k",
+    "geometry_dependency": "none beyond the textual standard-chain convention",
+    "rotation_exponent": 1,
+    "search": {
+      "algorithm": "deterministic bidirectional breadth-first search",
+      "all_shortest_move_sequences_enumerated": true,
+      "all_shortest_paths_enumerated": true,
+      "bounds": {
+        "max_depth": 6,
+        "move_set": [
+          "forward_hurwitz at every adjacent position",
+          "inverse_hurwitz at every adjacent position"
+        ],
+        "state_cap_per_direction": 100000
+      },
+      "canonicalization": {
+        "digest": "SHA-256 is report-only; equality uses the full exact tuple",
+        "goal_digest": "8842aedc94f86897a9a108978648ea1d7b324a4e4fe9bc2cb13f8d6c73882ea1",
+        "model_kind": "artin_braid",
+        "start_digest": "d7b7149521aa6ed9fb3203873c0fcf24d28eea8265ce9ab7941a199b941f4f18",
+        "state": "ordered tuple of per-factor faithful Artin free-group automorphism keys"
+      },
+      "depth": 3,
+      "exhausted_within_bound": false,
+      "found": true,
+      "minimality_certified": true,
+      "operations": [
+        {
+          "index": 0,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 1,
+          "kind": "inverse_hurwitz"
+        },
+        {
+          "index": 2,
+          "kind": "inverse_hurwitz"
+        }
+      ],
+      "pruning_invariants": [
+        "fixed factor count",
+        "fixed arbitrary total monodromy in the exact artin_braid model",
+        "canonical visited-state deduplication",
+        "every declared move generated from every expanded state",
+        "no heuristic or beam pruning"
+      ],
+      "shortest_move_sequence_count": 1,
+      "shortest_move_sequences": [
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ]
+      ],
+      "shortest_path_count": 1,
+      "shortest_path_count_exact": true,
+      "shortest_path_counting": "distinct canonical state sequences",
+      "shortest_paths": [
+        [
+          {
+            "index": 0,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 1,
+            "kind": "inverse_hurwitz"
+          },
+          {
+            "index": 2,
+            "kind": "inverse_hurwitz"
+          }
+        ]
+      ],
+      "statistics": {
+        "generated_edges": 276,
+        "truncated": false,
+        "visited_backward": 50,
+        "visited_forward": 50,
+        "visited_total_before_intersection_dedup": 100
+      }
+    },
+    "source": {
+      "arxiv": "2303.01554",
+      "paper": "Sumeyra Sakalli and Jeremy Van Horn-Morris, Singular fibers in algebraic fibrations of genus 2 and their monodromy factorizations",
+      "source_archive_sha256": "270ba28498c8bb5752dadb597bf6884b145d54b6ee74a014e67b4dc404d0e9a8",
+      "textual_inputs": [
+        "Theorem 1.2: phi_1=t_1 t_2 t_3 t_4",
+        "Theorem 1.2: phi_2=t_1 t_1 t_2 t_3 t_4",
+        "Lemma 6.2: phi_1^k(phi_1) is Hurwitz equivalent to phi_1",
+        "Lemma 8.3: phi_2^k(phi_2) is Hurwitz equivalent to phi_2"
+      ],
+      "url": "https://arxiv.org/abs/2303.01554"
+    }
+  },
+  "schema": "huang-hurwitz/factorization-certificate/v1",
+  "steps": [
+    {
+      "after": [
+        [
+          2
+        ],
+        [
+          -2,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "before": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "index": 0,
+      "invariant": "equal_product",
+      "kind": "inverse_hurwitz",
+      "product_after": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "product_before": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "verified": true
+    },
+    {
+      "after": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          -3,
+          -2,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "before": [
+        [
+          2
+        ],
+        [
+          -2,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "index": 1,
+      "invariant": "equal_product",
+      "kind": "inverse_hurwitz",
+      "product_after": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "product_before": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "verified": true
+    },
+    {
+      "after": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          -4,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "before": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          -3,
+          -2,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "index": 2,
+      "invariant": "equal_product",
+      "kind": "inverse_hurwitz",
+      "product_after": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "product_before": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "verified": true
+    }
+  ],
+  "title": "phi1 rotation 1 shortest Hurwitz path"
+}

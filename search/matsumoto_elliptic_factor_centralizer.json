@@ -1,0 +1,1402 @@
+{
+  "external_source": {
+    "path": "papers/birman_hilden_1973_isotopies.pdf",
+    "sha256": "f5a89ba6c39799fa5820fd611f12e17175eaffd57442708c823e2d3af6f7b19a"
+  },
+  "input_sha256": {
+    "certificates/matsumoto_stabilizer_t1_t5.json": "396e987f5e1318c85e8cd1baa0a21b01492579e7cafc3a612b4e867d4ff93bd5",
+    "certificates/matsumoto_stabilizer_t2_t4.json": "f78b04d0fee4e2c944df647dd1607481fa23c6bf4a2c039f0963f8fa3faeb9af",
+    "certificates/matsumoto_stabilizer_t3.json": "580cad5acb1b794da6c773c865f7d582d344a868945906e1af981fc5f3f4972e"
+  },
+  "relation_registry": "elliptic-factor-centralizer-controls/v1",
+  "schema": "huang-hurwitz/elliptic-factor-centralizer-audit/v1",
+  "scope": {
+    "all_word_geometry_formalized": false,
+    "complete_two_block_classification": false,
+    "elliptic_fixed_point_permutations_formalized": false,
+    "fixed_source_controls": true,
+    "new_elementary_Hurwitz_log": false,
+    "same_code_as_discovery": false,
+    "whole_marked_factor_presentation": false
+  },
+  "source_alphabet": [
+    "a",
+    "b",
+    "c",
+    "j",
+    "p",
+    "q",
+    "s"
+  ],
+  "steps": [
+    {
+      "checker": true,
+      "input": {
+        "c": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "j": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          -4,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          -3,
+          -2,
+          -1,
+          -1,
+          2,
+          1,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      "operation": "raw-central-square-and-mirrored-chains",
+      "output": {
+        "commutes": true,
+        "j_squared": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          1,
+          2,
+          3,
+          4,
+          5,
+          1,
+          2,
+          3,
+          4,
+          5,
+          1,
+          2,
+          3,
+          4,
+          5,
+          1,
+          2,
+          3,
+          4,
+          5,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "mirrored_chain": [
+          4,
+          5,
+          4,
+          5,
+          4,
+          5,
+          4,
+          5,
+          4,
+          5,
+          4,
+          5
+        ],
+        "raw_c_squared_commutes_with_j": false,
+        "raw_c_squared_equals_symmetric_lift": false
+      },
+      "position": 0
+    },
+    {
+      "checker": true,
+      "input": {
+        "certificate": "certificates/matsumoto_stabilizer_t1_t5.json"
+      },
+      "operation": "registered-full-Hurwitz-replay",
+      "output": {
+        "all_products_preserved": true,
+        "inverse_zero_based_positions": [
+          4,
+          0
+        ],
+        "moves": 2
+      },
+      "position": 1
+    },
+    {
+      "checker": true,
+      "input": {
+        "certificate": "certificates/matsumoto_stabilizer_t2_t4.json"
+      },
+      "operation": "registered-full-Hurwitz-replay",
+      "output": {
+        "all_products_preserved": true,
+        "inverse_zero_based_positions": [
+          1,
+          5
+        ],
+        "moves": 2
+      },
+      "position": 2
+    },
+    {
+      "checker": true,
+      "input": {
+        "certificate": "certificates/matsumoto_stabilizer_t3.json"
+      },
+      "operation": "registered-full-Hurwitz-replay",
+      "output": {
+        "all_products_preserved": true,
+        "inverse_zero_based_positions": [
+          6,
+          2,
+          2,
+          6
+        ],
+        "moves": 4
+      },
+      "position": 3
+    },
+    {
+      "checker": true,
+      "input": {
+        "source_relation": [
+          -3,
+          -2,
+          3,
+          2,
+          3,
+          4,
+          -3,
+          -2,
+          3,
+          2,
+          3,
+          -4,
+          -3,
+          -2,
+          -3,
+          2,
+          3,
+          4,
+          -3,
+          -2,
+          -3,
+          2,
+          3,
+          -4
+        ],
+        "w": [
+          -3,
+          -2,
+          3,
+          2,
+          3
+        ]
+      },
+      "operation": "rejected-presentation-counterexample",
+      "output": {
+        "candidate_parity": 0,
+        "candidate_syllables": [
+          [
+            "c",
+            [
+              -1,
+              0
+            ]
+          ],
+          [
+            "f",
+            [
+              -3
+            ]
+          ],
+          [
+            "c",
+            [
+              1,
+              0
+            ]
+          ],
+          [
+            "f",
+            [
+              3
+            ]
+          ],
+          [
+            "c",
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            "f",
+            [
+              -4
+            ]
+          ],
+          [
+            "c",
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            "f",
+            [
+              4
+            ]
+          ],
+          [
+            "c",
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            "f",
+            [
+              -3
+            ]
+          ],
+          [
+            "c",
+            [
+              -1,
+              0
+            ]
+          ],
+          [
+            "f",
+            [
+              3
+            ]
+          ],
+          [
+            "c",
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            "f",
+            [
+              -4
+            ]
+          ],
+          [
+            "c",
+            [
+              0,
+              -1
+            ]
+          ],
+          [
+            "f",
+            [
+              4
+            ]
+          ],
+          [
+            "c",
+            [
+              0,
+              1
+            ]
+          ]
+        ],
+        "raw_identity": true
+      },
+      "position": 4
+    },
+    {
+      "checker": true,
+      "input": {
+        "raw_palindrome": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "source_word": [
+          -3,
+          5,
+          6,
+          5,
+          6,
+          5,
+          6
+        ]
+      },
+      "operation": "closed-deck-identity-only",
+      "output": {
+        "closed_equality": true,
+        "even_inner_loop": [
+          -3,
+          -2,
+          -1,
+          -1
+        ],
+        "not_a_marked_deck_identification": true,
+        "ordinary_character_prediction_not_geometrically_checked": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "position": 5
+    },
+    {
+      "checker": true,
+      "input": {
+        "basis_index": 1,
+        "closed_factor_word": [
+          1,
+          -3
+        ],
+        "normalizer_word": [
+          -5,
+          -6,
+          5,
+          5,
+          -7,
+          6,
+          5,
+          4,
+          -3,
+          -4,
+          -3
+        ]
+      },
+      "operation": "actual-symmetric-Schreier-lift",
+      "output": {
+        "even_inner_loop": [
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          -1
+        ],
+        "quotient_free_word": [
+          -1,
+          -4
+        ],
+        "raw_commutes_with_j": true
+      },
+      "position": 6
+    },
+    {
+      "checker": true,
+      "input": {
+        "basis_index": 2,
+        "closed_factor_word": [
+          2,
+          -3
+        ],
+        "normalizer_word": [
+          5,
+          5,
+          -7,
+          4,
+          -3,
+          -4,
+          -3
+        ]
+      },
+      "operation": "actual-symmetric-Schreier-lift",
+      "output": {
+        "even_inner_loop": [
+          1,
+          2,
+          4,
+          1,
+          2,
+          -3,
+          -2,
+          -1
+        ],
+        "quotient_free_word": [
+          2
+        ],
+        "raw_commutes_with_j": true
+      },
+      "position": 7
+    },
+    {
+      "checker": true,
+      "input": {
+        "basis_index": 3,
+        "closed_factor_word": [
+          3,
+          1
+        ],
+        "normalizer_word": [
+          5,
+          6,
+          5,
+          6,
+          5,
+          6,
+          -5,
+          -6,
+          5,
+          5,
+          -7,
+          6,
+          5,
+          -6,
+          -5,
+          -6,
+          -5,
+          -6,
+          -5
+        ]
+      },
+      "operation": "actual-symmetric-Schreier-lift",
+      "output": {
+        "even_inner_loop": [
+          1,
+          2,
+          3,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1
+        ],
+        "quotient_free_word": [
+          4
+        ],
+        "raw_commutes_with_j": true
+      },
+      "position": 8
+    },
+    {
+      "checker": true,
+      "input": {
+        "basis_index": 4,
+        "closed_factor_word": [
+          3,
+          2
+        ],
+        "normalizer_word": [
+          5,
+          6,
+          5,
+          6,
+          5,
+          6,
+          5,
+          5,
+          -7,
+          -6,
+          -5,
+          -6,
+          -5,
+          -6,
+          -5
+        ]
+      },
+      "operation": "actual-symmetric-Schreier-lift",
+      "output": {
+        "even_inner_loop": [
+          1,
+          2,
+          3,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1
+        ],
+        "quotient_free_word": [
+          4,
+          1,
+          3,
+          -4
+        ],
+        "raw_commutes_with_j": true
+      },
+      "position": 9
+    },
+    {
+      "checker": true,
+      "input": {
+        "images": [
+          [
+            -1,
+            -4
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            4,
+            1,
+            3,
+            -4
+          ]
+        ],
+        "inverse": [
+          [
+            -3,
+            -1
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            4,
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "operation": "two-sided-free-basis-inverse",
+      "output": {
+        "both_compositions": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ]
+        ],
+        "not_only_homology": true
+      },
+      "position": 10
+    },
+    {
+      "checker": true,
+      "input": {
+        "index_word": [],
+        "normalizer_source_word": [
+          3,
+          4,
+          3,
+          -4
+        ]
+      },
+      "operation": "indexed-centralizer-basis-control",
+      "output": {
+        "closed_factor_word": [
+          3,
+          3
+        ],
+        "even_inner_loop": [
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1
+        ],
+        "raw_commutes_with_j": true
+      },
+      "position": 11
+    },
+    {
+      "checker": true,
+      "input": {
+        "index_word": [
+          1
+        ],
+        "normalizer_source_word": [
+          -5,
+          -6,
+          5,
+          5,
+          -7,
+          6,
+          5,
+          3,
+          4,
+          3,
+          -4,
+          -5,
+          -6,
+          7,
+          -5,
+          -5,
+          6,
+          5
+        ]
+      },
+      "operation": "indexed-centralizer-basis-control",
+      "output": {
+        "closed_factor_word": [
+          1,
+          3,
+          3,
+          -1
+        ],
+        "even_inner_loop": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2
+        ],
+        "raw_commutes_with_j": true
+      },
+      "position": 12
+    },
+    {
+      "checker": true,
+      "input": {
+        "index_word": [
+          -2
+        ],
+        "normalizer_source_word": [
+          3,
+          4,
+          3,
+          -4,
+          7,
+          -5,
+          -5,
+          3,
+          4,
+          3,
+          -4,
+          5,
+          5,
+          -7,
+          4,
+          -3,
+          -4,
+          -3
+        ]
+      },
+      "operation": "indexed-centralizer-basis-control",
+      "output": {
+        "closed_factor_word": [
+          3,
+          -2,
+          3,
+          3,
+          2,
+          -3
+        ],
+        "even_inner_loop": [
+          -3,
+          -2,
+          -1,
+          4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -4,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1,
+          -3,
+          -2,
+          -1
+        ],
+        "raw_commutes_with_j": true
+      },
+      "position": 13
+    },
+    {
+      "checker": true,
+      "input": {
+        "index_word": [
+          1,
+          -3
+        ],
+        "normalizer_source_word": [
+          -5,
+          -6,
+          5,
+          5,
+          -7,
+          6,
+          5,
+          4,
+          -3,
+          -4,
+          -3,
+          5,
+          6,
+          5,
+          6,
+          5,
+          6,
+          -5,
+          -6,
+          7,
+          -5,
+          -5,
+          6,
+          5,
+          -6,
+          -5,
+          -6,
+          -5,
+          -6,
+          -5,
+          3,
+          4,
+          3,
+          -4,
+          5,
+          6,
+          5,
+          6,
+          5,
+          6,
+          -5,
+          -6,
+          5,
+          5,
+          -7,
+          6,
+          5,
+          -6,
+          -5,
+          -6,
+          -5,
+          -6,
+          -5,
+          3,
+          4,
+          3,
+          -4,
+          -5,
+          -6,
+          7,
+          -5,
+          -5,
+          6,
+          5
+        ]
+      },
+      "operation": "indexed-centralizer-basis-control",
+      "output": {
+        "closed_factor_word": [
+          1,
+          -3,
+          -1,
+          3,
+          3,
+          1,
+          3,
+          -1
+        ],
+        "even_inner_loop": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          -3,
+          -2,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          -1
+        ],
+        "raw_commutes_with_j": true
+      },
+      "position": 14
+    }
+  ]
+}

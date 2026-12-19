@@ -1,0 +1,73 @@
+{
+  "checked_utc": "2026-10-23 16:31 UTC",
+  "checks": {
+    "app": {
+      "claim_occurrences": 17,
+      "dom_contracts": true,
+      "inline_fragment_copy_identical": true,
+      "loopback_http_resources": 20,
+      "paper_link_occurrences": 46,
+      "real_browser_review": false,
+      "replay_command_occurrences": 12,
+      "standalone_regeneration_byte_identical": true,
+      "standalone_top_level": true,
+      "topics": 3,
+      "unique_claims": 15
+    },
+    "entire_source_geometry_independently_reproved": false,
+    "full_geometric_theorem_formally_verified": false,
+    "lean_jobs": 3017,
+    "paper": {
+      "arithmetic_comparison_proof_included": true,
+      "bibliography_entries": 11,
+      "consistency_negative_controls": 6,
+      "norm_line_integrality_is_at_three_not_global": true,
+      "pages": 9,
+      "pages_visually_inspected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "resource_paths": 15,
+      "source_and_data_hypotheses_retained": true,
+      "source_pdf_hash_lock": true
+    },
+    "selected_deterministic_artifacts_passed": true
+  },
+  "fresh_full_pytest": {
+    "passed": 2229,
+    "seconds": 1965.71,
+    "session_id": 15698,
+    "status": "passed"
+  },
+  "goal_complete": false,
+  "goal_status": "blocked",
+  "hashes": {
+    "output/pdf/MATSUMOTO_RELATIVE_COMPARISON.pdf": "00742b197cc12009a4f2b6704a7e0a14330c4b832169daece496acac1f6fb0df",
+    "review/matsumoto-relative/PAPER.tex": "efec22abcba07e0403b3f0bea0258169bea9fe6e0f644a9b257f2d855384d4f6",
+    "review/matsumoto-relative/PAPER_CHECKPOINT.json": "3c98ecb45e60a65ab30d830783266ae6cd07bf29c9f9a3149bf898aa3d8bca6f",
+    "review/matsumoto-relative/index.html": "a92a3e9a0664bdacb18646da0b6e77aa07367625ff42f511c1f82cb6e542af78",
+    "review/matsumoto-relative/review-map.html": "71eff6b71a51ac2fc2634143c2c19d6a6f712dde9d16e89df530b708b1b1e4fc"
+  },
+  "last_completed_full_pytest": {
+    "completed_utc": "2026-10-23 07:21 UTC",
+    "passed": 2229,
+    "seconds": 1965.71
+  },
+  "remaining_goal_gates": [
+    "Real-browser layout and interaction review"
+  ],
+  "schema": "matsumoto-review-package-checkpoint/v2",
+  "scope": "Finished review manuscript under explicit source/data hypotheses; actual app and loopback resource checks, not browser layout QA; earlier independent results remain separate.",
+  "stronger_mathematics_not_established": [
+    "Original integral or 3-adic section-marked comparison",
+    "Geometric matching of canonical disks",
+    "Unstabilized all-parameter smooth total-space constancy"
+  ]
+}

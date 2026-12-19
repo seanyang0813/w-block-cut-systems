@@ -1,0 +1,125 @@
+{
+  "negative_controls_passed": 9,
+  "new_anchor_producer_or_coordinate_inverse_solver_imported": false,
+  "result": {
+    "F4_to_F2_trace_onto": true,
+    "cases": [
+      {
+        "components": [
+          {
+            "actual_unit_branch_symmetry_checked": true,
+            "character": [
+              1,
+              0
+            ],
+            "saturated_scaled_norm": -2,
+            "scaled_residue_rank_mod_lambda": 8,
+            "section_generator_lambda_content": 1
+          },
+          {
+            "actual_unit_branch_symmetry_checked": true,
+            "character": [
+              0,
+              1
+            ],
+            "saturated_scaled_norm": -2,
+            "scaled_residue_rank_mod_lambda": 8,
+            "section_generator_lambda_content": 1
+          },
+          {
+            "actual_unit_branch_symmetry_checked": true,
+            "character": [
+              1,
+              1
+            ],
+            "saturated_scaled_norm": -2,
+            "scaled_residue_rank_mod_lambda": 8,
+            "section_generator_lambda_content": 1
+          },
+          {
+            "actual_unit_branch_symmetry_checked": true,
+            "character": [
+              1,
+              2
+            ],
+            "saturated_scaled_norm": -2,
+            "scaled_residue_rank_mod_lambda": 8,
+            "section_generator_lambda_content": 1
+          }
+        ],
+        "fixed_C3_residue": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "parameter": 0,
+        "saturated_radical_trivial_mu_image": "3Z"
+      },
+      {
+        "components": [
+          {
+            "actual_unit_branch_symmetry_checked": true,
+            "character": [
+              1,
+              0
+            ],
+            "saturated_scaled_norm": -2,
+            "scaled_residue_rank_mod_lambda": 8,
+            "section_generator_lambda_content": 1
+          },
+          {
+            "actual_unit_branch_symmetry_checked": true,
+            "character": [
+              0,
+              1
+            ],
+            "saturated_scaled_norm": -2,
+            "scaled_residue_rank_mod_lambda": 8,
+            "section_generator_lambda_content": 1
+          },
+          {
+            "actual_unit_branch_symmetry_checked": true,
+            "character": [
+              1,
+              1
+            ],
+            "saturated_scaled_norm": -2,
+            "scaled_residue_rank_mod_lambda": 8,
+            "section_generator_lambda_content": 1
+          },
+          {
+            "actual_unit_branch_symmetry_checked": true,
+            "character": [
+              1,
+              2
+            ],
+            "saturated_scaled_norm": -2,
+            "scaled_residue_rank_mod_lambda": 8,
+            "section_generator_lambda_content": 1
+          }
+        ],
+        "fixed_C3_residue": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "parameter": -3,
+        "saturated_radical_trivial_mu_image": "3Z"
+      }
+    ],
+    "local_or_global_existence_mechanically_proved": false,
+    "original_order_conductor_descent_proved": false
+  },
+  "schema": "matsumoto-normalized-section-replay/v1",
+  "shared_earlier_exact_source_constructor": true
+}

@@ -1,0 +1,735 @@
+{
+    "candidates": [
+        {
+            "F": "F_M",
+            "Y": "Y_M",
+            "all_powers_extend": "yes, every integer power",
+            "extension": "Monodromy transport of a parametrized regular disk, followed by neighborhood isotopy extension; report Section 4.",
+            "gates": [
+                "pass",
+                "pass",
+                "fail",
+                "fail",
+                "pass"
+            ],
+            "geometry_risk": "LOW",
+            "hidden_hypotheses": "actual regular fiber and normal framing from its base disk; no specified sections claimed fixed",
+            "id": "C1",
+            "name": "Matsumoto separating monodromy twist",
+            "phi": "c=(21)^6",
+            "product_germ": "proved by the regular-disk construction, not asserted solely from bare pair extension",
+            "question_answers": [
+                "Yes, regular-disk transport.",
+                "Yes: separating twist.",
+                "Inside H and therefore inside A_F: reject.",
+                "mu([c^n,B2])=n(e_sc-e_B2sc) is nonzero, but absorbed by the baseline.",
+                "Raw signal is linear; intrinsic lattice is constant.",
+                "Raw difference is primitive; already in Z[Oc].",
+                "There is no surviving support/content invariant to protect.",
+                "All exponents, not just opposite signs, collapse.",
+                "Yes; report Section 7.",
+                "The collapse is standard Auroux Lemma 6(b), not a new family."
+            ],
+            "question_scores": [
+                2,
+                2,
+                0,
+                2,
+                2,
+                2,
+                0,
+                2,
+                2,
+                0
+            ],
+            "rho": "identity",
+            "scores": [
+                10,
+                0,
+                10,
+                10,
+                0
+            ],
+            "source_ids": [
+                "korkmaz",
+                "baykur_sunukjian",
+                "auroux"
+            ],
+            "surface": "actual regular Matsumoto fiber",
+            "torelli": true,
+            "verdict": "RED",
+            "weighted_score_hundredths": 600
+        },
+        {
+            "F": "F_M",
+            "Y": "Y_M",
+            "all_powers_extend": "yes, every integer power",
+            "extension": "Composition of the monodromy extensions in C1.",
+            "gates": [
+                "pass",
+                "pass",
+                "fail",
+                "fail",
+                "pass"
+            ],
+            "geometry_risk": "LOW",
+            "hidden_hypotheses": "same exact fiber pair and framing as C1",
+            "id": "C2",
+            "name": "Product of extendable twists remaining Torelli",
+            "phi": "[c,B2]=c B2 c^-1 B2^-1",
+            "product_germ": "composition of product germs",
+            "question_answers": [
+                "Yes, by composition.",
+                "Yes; exact closed model also confirms nonidentity.",
+                "Inside H, hence inside A_F: reject.",
+                "With v=e_sc-e_B2sc, mu([phi^n,B2])=n(v-B2v); nonzero but absorbed.",
+                "Raw signal linear; K_n=H for all n.",
+                "Coefficients (1,-2,1) on three distinct splittings are primitive.",
+                "All support already belongs to the baseline Z[Oc].",
+                "All exponents collapse.",
+                "Yes; report Section 7.",
+                "Standard monodromy/stabilizer collapse."
+            ],
+            "question_scores": [
+                2,
+                2,
+                0,
+                2,
+                2,
+                2,
+                0,
+                2,
+                2,
+                0
+            ],
+            "rho": "identity",
+            "scores": [
+                10,
+                0,
+                10,
+                10,
+                0
+            ],
+            "source_ids": [
+                "korkmaz",
+                "baykur_sunukjian",
+                "auroux"
+            ],
+            "surface": "actual regular Matsumoto fiber",
+            "torelli": true,
+            "verdict": "RED",
+            "weighted_score_hundredths": 600
+        },
+        {
+            "F": "F_M",
+            "Y": "Y_M",
+            "all_powers_extend": "yes, every integer power",
+            "extension": "Relative Hurwitz realization of the inverse positions (4,0), composed with the fiber relabeling; report Section 4.",
+            "gates": [
+                "pass",
+                "pass",
+                "fail",
+                "fail",
+                "pass"
+            ],
+            "geometry_risk": "LOW",
+            "hidden_hypotheses": "based pure-Hurwitz realization relative to the regular disk; no marked-section extension inferred",
+            "id": "C3",
+            "name": "Elliptic-cover centralizer symmetry outside monodromy",
+            "phi": "A=t1 t5",
+            "product_germ": "A times identity on a complementary regular disk",
+            "question_answers": [
+                "Yes, relative Hurwitz construction with tracked fiber marking.",
+                "No; rho(A)=diag(T,T).",
+                "A is outside H but inside A_F by the two-move certificate: reject.",
+                "Screened out: K_n=H; no varying intrinsic signal.",
+                "No varying detector.",
+                "No varying primitive component.",
+                "No varying support to protect.",
+                "All exponents collapse.",
+                "Yes with the tracked product germ.",
+                "Existing centralizer/stabilizer audit; no new infinite family."
+            ],
+            "question_scores": [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                2,
+                0
+            ],
+            "rho": "A",
+            "scores": [
+                10,
+                0,
+                10,
+                10,
+                0
+            ],
+            "source_ids": [
+                "korkmaz",
+                "kapari",
+                "normalizer_input",
+                "A_certificate"
+            ],
+            "surface": "actual regular Matsumoto fiber",
+            "torelli": false,
+            "verdict": "RED",
+            "weighted_score_hundredths": 600
+        },
+        {
+            "F": "F_B",
+            "Y": "Y_B",
+            "all_powers_extend": "yes, every integer power",
+            "extension": "Literal vanishing twist; regular-disk monodromy construction.",
+            "gates": [
+                "pass",
+                "pass",
+                "fail",
+                "fail",
+                "pass"
+            ],
+            "geometry_risk": "LOW",
+            "hidden_hypotheses": "c_B is the explicitly defined factor, not a visually identified curve; closed fibration after capping",
+            "id": "C4",
+            "name": "Small Baykur-Korkmaz factorization",
+            "phi": "c_B=(12)^6",
+            "product_germ": "regular-disk product germ",
+            "question_answers": [
+                "Yes, vanishing monodromy.",
+                "Yes, separating two-chain twist.",
+                "Literal factor lies in H_F, hence A_F: reject.",
+                "Not pursued after exact collapse; any commutator image is in the unchanged baseline.",
+                "No varying intrinsic detector.",
+                "No varying primitive component.",
+                "No surviving support to protect.",
+                "All exponents collapse.",
+                "Yes by product-framed gluing.",
+                "Auroux Lemma 6(b) contains the collapse."
+            ],
+            "question_scores": [
+                2,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                2,
+                0
+            ],
+            "rho": "identity",
+            "scores": [
+                10,
+                0,
+                10,
+                10,
+                0
+            ],
+            "source_ids": [
+                "baykur_korkmaz",
+                "baykur_sunukjian",
+                "auroux"
+            ],
+            "surface": "regular fiber of the source W1 fibration",
+            "torelli": true,
+            "verdict": "RED",
+            "weighted_score_hundredths": 600
+        },
+        {
+            "F": "F_R",
+            "Y": "Y_R",
+            "all_powers_extend": "yes, for any mapping class",
+            "extension": "All chain generators occur as vanishing monodromies, so every mapping class extends by composition.",
+            "gates": [
+                "pass",
+                "pass",
+                "fail",
+                "fail",
+                "pass"
+            ],
+            "geometry_risk": "LOW",
+            "hidden_hypotheses": "full CLOSED monodromy; no automatic boundary-fixed full-monodromy assertion",
+            "id": "C5",
+            "name": "Full-monodromy rational genus-two factor",
+            "phi": "c=(21)^6; rejection holds for any phi in Gamma2",
+            "product_germ": "composition of regular-disk product germs",
+            "question_answers": [
+                "Yes, full monodromy.",
+                "The selected c is Torelli; not all possible conjugators are.",
+                "H_F=Gamma2=A_F: every conjugator is rejected.",
+                "Any raw signal is contained in the unchanged full Torelli lattice.",
+                "No varying intrinsic detector.",
+                "No varying primitive component.",
+                "No varying support to protect.",
+                "All exponents collapse.",
+                "Yes, but even the fibrations remain equivalent.",
+                "Standard full-monodromy stabilization mechanism."
+            ],
+            "question_scores": [
+                2,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                2,
+                0
+            ],
+            "rho": "identity",
+            "scores": [
+                10,
+                0,
+                10,
+                10,
+                0
+            ],
+            "source_ids": [
+                "baykur_korkmaz",
+                "baykur_sunukjian",
+                "auroux"
+            ],
+            "surface": "regular fiber of source W5 fibration",
+            "torelli": true,
+            "verdict": "RED",
+            "weighted_score_hundredths": 600
+        },
+        {
+            "F": "F_M",
+            "Y": "Y_M",
+            "all_powers_extend": "yes, trivially",
+            "extension": "Identity extends. The source supplies no nontrivial genus-two version.",
+            "gates": [
+                "pass",
+                "pass",
+                "fail",
+                "fail",
+                "pass"
+            ],
+            "geometry_risk": "LOW",
+            "hidden_hypotheses": "Source requires g>=2 for fiber genus 2g and uses a half-MCK block; closed genus-two bounding-pair maps cancel",
+            "id": "C6",
+            "name": "Failed genus-two Lee-Servan/Hamada specialization",
+            "phi": "T_x T_y^-1 T_(Jx) T_(Jy)^-1 = 1 for a closed genus-two nonseparating bounding pair",
+            "product_germ": "identity",
+            "question_answers": [
+                "Only the identity specialization is justified.",
+                "Yes, identity.",
+                "Identity is in A_F: reject.",
+                "Zero.",
+                "No signal.",
+                "No nonzero component.",
+                "No support.",
+                "All exponents are identical.",
+                "Yes, trivially.",
+                "The higher-genus theorem is known; it explicitly leaves genus two open."
+            ],
+            "question_scores": [
+                2,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                2,
+                0
+            ],
+            "rho": "identity",
+            "scores": [
+                10,
+                0,
+                10,
+                10,
+                0
+            ],
+            "source_ids": [
+                "lee_servan_mck",
+                "hamada",
+                "korkmaz"
+            ],
+            "surface": "closed genus-two Matsumoto fiber, not the source's genus-at-least-four fiber",
+            "torelli": true,
+            "verdict": "RED",
+            "weighted_score_hundredths": 600
+        },
+        {
+            "F": null,
+            "Y": "CP2",
+            "all_powers_extend": "yes as bare pair maps on the source pair; no framed LF assertion",
+            "extension": "Hirose Theorem 3.1 proves a bare pair extension on this standard surface, not on an LF fiber pair.",
+            "gates": [
+                "unverified",
+                "fail",
+                "unverified",
+                "unverified",
+                "fail"
+            ],
+            "geometry_risk": "HIGH",
+            "hidden_hypotheses": "Surface is nullhomologous and standardly embedded; no matched genus-two Lefschetz factorization or normal-framed fiber identification supplied",
+            "id": "C7",
+            "name": "Failed transfer from a flexible CP2 surface",
+            "phi": "c=(21)^6 under an abstract chain marking",
+            "product_germ": "not checked; cannot replace a missing fiber-pair identification",
+            "question_answers": [
+                "Bare source-pair extension only; required G1 not established.",
+                "Yes, abstract separating twist.",
+                "No valid F, so no stabilizer comparison.",
+                "No source-matched H or K_n.",
+                "Unavailable.",
+                "Unavailable.",
+                "Unavailable.",
+                "No family defined.",
+                "No: missing LF fiber pair and product germ.",
+                "Known flexibility theorem, not a new LF example."
+            ],
+            "question_scores": [
+                1,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "rho": "identity",
+            "scores": [
+                5,
+                0,
+                0,
+                0,
+                0
+            ],
+            "source_ids": [
+                "hirose"
+            ],
+            "surface": "Hirose standard boundary of an embedded three-dimensional handlebody H2",
+            "torelli": true,
+            "verdict": "RED",
+            "weighted_score_hundredths": 150
+        },
+        {
+            "F": "F_M",
+            "Y": "Y_M",
+            "all_powers_extend": "only n=0; every nonzero integer is obstructed",
+            "extension": "Rejected: rho(t1^(2n)) does not preserve ker(H1(Sigma)->H1(Y_M)) for n!=0.",
+            "gates": [
+                "fail",
+                "pass",
+                "pass",
+                "pass",
+                "fail"
+            ],
+            "geometry_risk": "HIGH",
+            "hidden_hypotheses": "Tube trick requires its specified embedded planar annulus, with relative ambient control; abstract curve type is insufficient",
+            "id": "C8",
+            "name": "Failed planar-tube implantation on Matsumoto fiber",
+            "phi": "t1^2",
+            "product_germ": "impossible: even bare pair extension is obstructed",
+            "question_answers": [
+                "No: necessary homology kernel preservation fails for all nonzero powers.",
+                "No.",
+                "Outside A_F since it moves the vanishing homology lattice.",
+                "Mess commutators not needed; ordinary total-space H1 already varies.",
+                "Added quotient relation is 2n a1=0.",
+                "a1 is primitive in Z4/L; coefficient is 2n.",
+                "The order 2|n| of H1 torsion cannot be erased by global conjugation.",
+                "H1 detects absolute exponent; exact sign classification not pursued.",
+                "No: H1(X_n)=Z plus Z/(2n) for n!=0 versus Z2 at zero.",
+                "Standard variable-topology twisted-sum mechanism, not the requested fixed-space family."
+            ],
+            "question_scores": [
+                0,
+                0,
+                2,
+                0,
+                2,
+                2,
+                2,
+                2,
+                0,
+                0
+            ],
+            "rho": "t1_squared",
+            "scores": [
+                0,
+                8,
+                8,
+                0,
+                0
+            ],
+            "source_ids": [
+                "lawande_saha",
+                "korkmaz",
+                "baykur_korkmaz"
+            ],
+            "surface": "actual Matsumoto regular fiber; NOT the local annulus in the tube-trick theorem",
+            "torelli": false,
+            "verdict": "RED",
+            "weighted_score_hundredths": 360
+        }
+    ],
+    "date_pacific": "2026-09-07",
+    "homology_obstruction": {
+        "all_integer_argument": "T=I+N, N^2=0, so T^n=I+nN for all integers n; the quotient of the test-vector image is (2n,0), nonzero for n!=0.",
+        "image_constant": [
+            0,
+            1,
+            0,
+            1
+        ],
+        "image_linear_coefficient": [
+            2,
+            0,
+            0,
+            0
+        ],
+        "kernel_basis": [
+            [
+                1,
+                0,
+                1,
+                0
+            ],
+            [
+                0,
+                1,
+                0,
+                1
+            ]
+        ],
+        "quotient_image_coefficient": [
+            2,
+            0
+        ],
+        "quotient_map": [
+            [
+                1,
+                0,
+                -1,
+                0
+            ],
+            [
+                0,
+                1,
+                0,
+                -1
+            ]
+        ],
+        "self_sum_h1": "Z^2 at n=0; Z plus Z/(2n) at n!=0; varying topology, not fixed-manifold success",
+        "test_vector": [
+            0,
+            1,
+            0,
+            1
+        ]
+    },
+    "matrices": {
+        "A": [
+            [
+                1,
+                1,
+                0,
+                0
+            ],
+            [
+                0,
+                1,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                1,
+                1
+            ],
+            [
+                0,
+                0,
+                0,
+                1
+            ]
+        ],
+        "identity": [
+            [
+                1,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                1,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                1,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                1
+            ]
+        ],
+        "t1_squared": [
+            [
+                1,
+                2,
+                0,
+                0
+            ],
+            [
+                0,
+                1,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                1,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                1
+            ]
+        ]
+    },
+    "question_rubric": [
+        "Q1 product-framed extension on exact pair: 2 established, 1 bare/partial, 0 absent or obstructed",
+        "Q2 Torelli: 2 yes, 1 unverified, 0 no",
+        "Q3 outside Hurwitz stabilizer: 2 established outside, 1 plausible, 0 inside or no valid F",
+        "Q4 raw all-n commutator signal: 2 explicit nonzero, 1 partial, 0 absent or screened out before this test; raw signal need not be an invariant",
+        "Q5 linear/divisible detector: 2 explicit, 1 partial, 0 unavailable; may still be absorbed",
+        "Q6 primitive component: 2 explicit, 1 partial, 0 unavailable; may still be absorbed",
+        "Q7 support/content protected under allowed conjugation: 2 yes, 1 unverified viable signal, 0 no usable signal",
+        "Q8 sign issue: 2 settled or irrelevant by complete collapse, 1 unresolved but optional, 0 no family",
+        "Q9 fixed gluing: 2 follows with product germ, 1 conditional, 0 absent or contradicted",
+        "Q10 prior containment favorable to target: 2 compelling uncontained positive candidate, 1 uncertain positive candidate, 0 standard collapse, standard varying topology, or no candidate; not a novelty certification"
+    ],
+    "schema": "huang-hurwitz/fixed-manifold-screen/v1",
+    "scope": "Eight targeted source-derived candidates and failed transfers; not exhaustive; no new fixed-manifold theorem; not a Hurwitz certificate.",
+    "score_columns": [
+        "extension",
+        "infinite_invariant",
+        "normalizer",
+        "fixed_space",
+        "upside"
+    ],
+    "sources": {
+        "A_certificate": {
+            "location": "Two inverse Hurwitz moves at zero-based positions 4,0",
+            "path": "certificates/matsumoto_stabilizer_t1_t5.json",
+            "sha256": "396e987f5e1318c85e8cd1baa0a21b01492579e7cafc3a612b4e867d4ff93bd5"
+        },
+        "auroux": {
+            "location": "Lemma 6(a)--(c), especially (b)",
+            "path": "tmp/stabilization_sources/auroux_2005/2005-6.tex",
+            "sha256": "06b5d7b34fd4feca72993f8bd2574ca06eb0684574d3c5f5e6bd75acb74e5c91",
+            "url": "https://msp.org/gt/2005/9-1/gt-v9-n1-p06-p.pdf"
+        },
+        "baykur_hayano": {
+            "location": "Theorem 6.2 and Remark 6.3, not arXiv:1504.03051",
+            "path": "tmp/matsumoto_novelty_sources/baykur_hayano_2016.txt",
+            "sha256": "8c07287896d6d04cabdf38305b40983908e82d7cd859d3ce1ff075f70e4d5e9b",
+            "url": "https://arxiv.org/abs/1309.2667v3"
+        },
+        "baykur_korkmaz": {
+            "location": "Theorem 7, Sections 3.2--3.3, Proposition 9",
+            "path": "tmp/stabilization_sources/baykur_korkmaz_2017/SmallLFandExotic2.tex",
+            "sha256": "7d26d57adb707529ef965ac203ed1e5a6a8aa67df81b6886c0e075e02d1616e7",
+            "url": "https://arxiv.org/abs/1510.00089v2"
+        },
+        "baykur_sunukjian": {
+            "location": "Proposition 10; regular-fiber monodromy extension",
+            "path": "tmp/matsumoto_extension_sources/baykur_sunukjian_2026/extendable.tex",
+            "sha256": "19b03672c8c4cd33259c62aa7101ce16be7cc4fdb11e8e2160265c3f40eba478",
+            "url": "https://arxiv.org/html/2607.27751v1"
+        },
+        "hamada": {
+            "location": "Sections 3.4.1--3.4.2, type IIA/IIB lifts",
+            "path": "tmp/current_goal_sources/hamada_2016/Construction.tex",
+            "sha256": "2b32a843fbde5a2d8f32b7d06fcd73435e59c77268baad87bf859d70a731b8bf",
+            "url": "https://arxiv.org/abs/1610.08458v2"
+        },
+        "hirose": {
+            "location": "Theorem 3.1 (standard CP2 surface); compare Theorem 5.1",
+            "path": "tmp/matsumoto_total_space_sources/hirose_2005/agt-5-25.tex",
+            "sha256": "74d533cfa05204faaad4022f7f5f5b6a313d13f054c6811b0eadf43522d94b7b",
+            "url": "https://arxiv.org/abs/math/0507078"
+        },
+        "kapari": {
+            "inherited_pdf_sha256": "430b2476a0c17d0b574dc4be0e0cb623476a83a2e04a7c1353b0dc2da25f9bbd",
+            "location": "Proposition 4.2 and Corollary 4.2.1; inherited PDF lock in normalizer input",
+            "url": "https://arxiv.org/abs/2509.11788v2"
+        },
+        "korkmaz": {
+            "location": "Section 2, Lemma 3.3, Theorem 3.4",
+            "path": "tmp/matsumoto_novelty_sources/korkmaz_2001.pdf",
+            "sha256": "1dfce59277c196bb28b8131e6603b37cf0c079d172479bae8129390db22e522d",
+            "url": "https://arxiv.org/abs/math/0103135"
+        },
+        "lawande_saha": {
+            "location": "Propositions 4.1, 4.3; Theorem 4.4(c)",
+            "path": "tmp/matsumoto_total_space_sources/lawande_saha_2025/LS1arxiv1.tex",
+            "sha256": "867ebe993342ef03688d2784ba4ac0bcb49e458ab8886f1ee3a8319b3ffa85c3",
+            "url": "https://arxiv.org/abs/2502.17640v2"
+        },
+        "lee_servan_mck": {
+            "location": "Section 3, Lemma 3.4, Corollary 3.5; requires g>=2, fiber genus 2g",
+            "path": "tmp/matsumoto_infinite_sources/lee_servan_2026/mck-construction.tex",
+            "sha256": "e705f5bb67fb0cdf0399276aeed54faf59f4fab1ab80864cd63d601a79132d77",
+            "url": "https://arxiv.org/abs/2602.10051"
+        },
+        "lee_servan_ruled": {
+            "location": "Proposition 5.2; fallback scope audit",
+            "path": "tmp/matsumoto_infinite_sources/lee_servan_2026/diffeo-ruled.tex",
+            "sha256": "be4f6b44c1eb99f62bb27bf2a4ebc5088fbabc878e6e7137e6970bdc3187102a",
+            "url": "https://arxiv.org/abs/2602.10051"
+        },
+        "lehman": {
+            "location": "Theorem B; stabilized plane curves",
+            "lock_type": "versioned primary HTML inspected 2026-09-07; no local hash asserted",
+            "url": "https://arxiv.org/html/2602.14753v1"
+        },
+        "niu": {
+            "location": "Theorems A--B; genus >=3 in S4",
+            "lock_type": "versioned primary HTML inspected 2026-09-07; no local hash asserted",
+            "url": "https://arxiv.org/html/2605.31383v3"
+        },
+        "normalizer_input": {
+            "location": "Sections 2--3, especially the A stabilizer path and ker lambda",
+            "path": "matsumoto-proof/docs/NORMALIZER_INPUT.md",
+            "sha256": "4025d6b7562659de8897efb93194a4e768d24fe4461fb437d0fe2f011422b94f"
+        }
+    },
+    "verdict": "E. NO_GREEN_CANDIDATE",
+    "weights_percent": [
+        30,
+        30,
+        15,
+        15,
+        10
+    ],
+    "winner": null
+}

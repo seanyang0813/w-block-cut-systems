@@ -214,14 +214,31 @@ def _artin_generator(
     return FreeGroupAutomorphism(tuple(images))
 
 
-@lru_cache(maxsize=None)
+@lru_cache(maxsize=64)
 def _evaluate_artin(
     strands: int, letters: tuple[int, ...]
 ) -> FreeGroupAutomorphism:
-    result = FreeGroupAutomorphism.identity(strands)
+    # Right multiplication by an Artin generator changes only two images.
+    # Generic automorphism composition needlessly copies/reduces all images
+    # at every letter. Work on already reduced tuples and cancel only at a
+    # concatenation boundary; final FreeWord construction validates the result.
+    # A bounded cache matters for conjugated twists: even a 93-letter braid
+    # here can have a million letters across its six free-group images.
+    images = [(i,) for i in range(1, strands + 1)]
+
+    def multiply(left, right):
+        cut = 0
+        while cut < min(len(left), len(right)) and left[-cut-1] == -right[cut]:
+            cut += 1
+        return left[:len(left)-cut] + right[cut:]
+
     for letter in letters:
-        generator = _artin_generator(
-            strands, abs(letter), 1 if letter > 0 else -1
-        )
-        result = result.compose(generator)
-    return result
+        i = abs(letter)-1
+        a,b = images[i:i+2]
+        if letter > 0:
+            ai = tuple(-x for x in reversed(a))
+            images[i:i+2] = [multiply(multiply(a,b),ai),a]
+        else:
+            bi = tuple(-x for x in reversed(b))
+            images[i:i+2] = [b,multiply(multiply(bi,a),b)]
+    return FreeGroupAutomorphism(tuple(FreeWord(image) for image in images))

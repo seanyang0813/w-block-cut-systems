@@ -1,0 +1,604 @@
+{
+  "baykur_hamada_appendix": {
+    "appendix_a1": {
+      "algebraic_arrow_count": 3,
+      "certificate": "certificates/published_baykur_hamada_appendix_a1.json",
+      "certificate_sha256": "9b4832b16d88f6f98076dbf7caaee9083bea3ed417bc90d17a6f3149decd643b",
+      "endpoint_verified_in_universal_free_group": true,
+      "inverse_positions": [
+        4,
+        5,
+        6,
+        4,
+        5,
+        4
+      ],
+      "operation_count": 6,
+      "remaining_input": "the final disjointness/cyclic step and identification after sliding boundary components are not certified here"
+    },
+    "appendix_a2": {
+      "algebraic_arrow_count": 3,
+      "certificate": "certificates/published_baykur_hamada_appendix_a2.json",
+      "certificate_sha256": "88df34fb84208d049449bb5457c6021c1ddc19ef2c8bf39bb6be9ec8c9f13474",
+      "endpoint_verified_in_universal_free_group": true,
+      "inverse_positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        1,
+        2,
+        7,
+        8
+      ],
+      "operation_count": 22,
+      "remaining_input": "the relabeling of curves and the boundary slide into the earlier pencil are figure-dependent and not certified here"
+    },
+    "interpretation": "the displayed Hurwitz algebra is positional block transport; the topology still resides in the curve identifications",
+    "source": {
+      "doi": "10.4171/JEMS/1326",
+      "downloaded_pdf_sha256": "a9298a9c7dd4f76bb4c1771fc00e82b0e73f7af47ceccee2ec4959c18434ad6a",
+      "journal": "Journal of the European Mathematical Society 26 (2024), 2837-2895",
+      "paper": "R. Inanc Baykur and Noriyuki Hamada, Lefschetz fibrations with arbitrary signature",
+      "textual_inputs": [
+        "Appendix A.1, equation (27) and its three displayed Hurwitz arrows",
+        "Appendix A.2, equation (28) and its three displayed Hurwitz arrows"
+      ],
+      "url": "https://ems.press/content/serial-article-files/47810"
+    }
+  },
+  "baykur_korkmaz_matsumoto": {
+    "certificate": "certificates/baykur_korkmaz_matsumoto_marked_equivalence.json",
+    "certificate_sha256": "05451b0655907df672d3b78ce21974b3affb8bf7a07b1cc0b61061e99fc6300c",
+    "distance_bounds": {
+      "exact_distance_claimed": false,
+      "lower": 7,
+      "lower_basis": "existing exhaustive pure-Hurwitz depth-6 closure",
+      "upper": 12,
+      "upper_basis": "explicit twelve-move pure-Hurwitz replay"
+    },
+    "endpoint_verified_in_faithful_b6": true,
+    "global_conjugation_used": false,
+    "identity": "M=A*A and R=A*(H*A*H^-1), H=product(A)",
+    "matsumoto_to_reconstructed_positions": [
+      4,
+      5,
+      6,
+      4,
+      5,
+      6,
+      4,
+      5,
+      6,
+      4,
+      5,
+      6
+    ],
+    "operation_count": 12,
+    "pure_hurwitz_equivalent": true
+  },
+  "baykur_korkmaz_substitution_transport": {
+    "figure_encoding_used": false,
+    "identity": "W_4*W_1=R*E*P*x*Q and W_2*W_3=R*x*P*E*Q, with product(E)=x",
+    "literature_novelty": "conjecture",
+    "metric_claim": "none; neither path is claimed shortest",
+    "published_pair_certificate": {
+      "endpoint_verified": true,
+      "operation_count": 77,
+      "path": "certificates/baykur_korkmaz_w4w1_to_w2w3.json",
+      "phase_operation_counts": [
+        5,
+        12,
+        0,
+        60
+      ],
+      "sha256": "9cde13d6b078ee10369a454e58364b88dc29730def688ccd9f4d8e141c65c60d"
+    },
+    "published_pair_operation_count": 77,
+    "pure_hurwitz_equivalent": true,
+    "source": {
+      "arxiv": "1510.00089v2",
+      "downloaded_pdf_sha256": "63297b4a2d54a3ae8605e4486d2d6719b7faca48b020541f7367f5641a3beb3b",
+      "paper": "R. Inanc Baykur and Mustafa Korkmaz, Small Lefschetz fibrations and exotic 4-manifolds",
+      "source_archive_sha256": "676d5906286dc7e453a3c2e792d9236b9b2553da4d103ec5a616aeee3b73cd39",
+      "textual_inputs": [
+        "W_1=e x_1 x_2 x_3 d c x_4=t_delta",
+        "W_2=(B_0 B_1 B_2 c)^2=t_delta",
+        "W_3=e x_1 x_2 x_3 d (c_1 c_2)^6 x_4=t_delta",
+        "W_4=B_0 B_1 B_2 c B_0 B_1 B_2 (c_1 c_2)^6=t_delta",
+        "hat(W)_6=W_4 W_1"
+      ],
+      "url": "https://arxiv.org/abs/1510.00089v2"
+    },
+    "survey_order_certificate": {
+      "endpoint_verified": true,
+      "faithful_universal_model": {
+        "central_generator": "z",
+        "equality": "literal equality of unique F_n times Z normal forms",
+        "free_generators": [
+          "p_1",
+          "p_2",
+          "p_3",
+          "p_4",
+          "p_5",
+          "x",
+          "r_1",
+          "r_2",
+          "r_3",
+          "r_4",
+          "r_5",
+          "r_6",
+          "e_1",
+          "e_2",
+          "e_3",
+          "e_4",
+          "e_5",
+          "e_6",
+          "e_7",
+          "e_8",
+          "e_9",
+          "e_10",
+          "e_11"
+        ],
+        "free_rank": 23,
+        "kind": "exact_free_group_times_central_Z",
+        "normal_form": "freely reduced word followed by z^k",
+        "presentation": "universal presentation with product(W_1)=product(W_2)=z, product(E)=x, and central z; eliminate q, r_7, and e_12 to obtain F_23 x Z"
+      },
+      "operation_count": 210,
+      "path": "certificates/baykur_korkmaz_w1w4_to_w2w3.json",
+      "phase_operation_counts": [
+        133,
+        5,
+        12,
+        0,
+        60
+      ],
+      "sha256": "ec327aa671fbf84850ee5a17303744d126a46a5a61c5c19e93822c63941056a3"
+    },
+    "survey_order_operation_count": 210
+  },
+  "claim_status": {
+    "baykur_hamada_appendix_position_replays": "exact_external",
+    "baykur_hamada_geometric_identifications": "assumption",
+    "baykur_korkmaz_matsumoto_application": "exact_external",
+    "baykur_korkmaz_substitution_transport": "exact_external",
+    "equal_product_block_shuttle": "exact_external",
+    "four_rotation_families": "exact_external",
+    "hamada_application": "assumption",
+    "literature_novelty_absence": "conjecture",
+    "universal_identity": "exact_external"
+  },
+  "conventions": {
+    "forward_hurwitz": "(a,b)->(a*b*a^-1,a)",
+    "indices": "zero-based",
+    "product": "ordered left-to-right; mapping classes act rightmost first"
+  },
+  "cross_family_nonapplications": [
+    {
+      "braid_group": "B_5",
+      "comparison": "phi_1^10 versus phi_2^8",
+      "conclusion": "equal total products are insufficient; the universal full-twist identity does not give this cross-family Hurwitz equivalence",
+      "factor_count": 40,
+      "factorwise_equal": false,
+      "full_twist_block_pattern_detected": false,
+      "products_equal_in_faithful_braid_group": true
+    },
+    {
+      "braid_group": "B_6",
+      "comparison": "phi_3^6 versus phi_4^5",
+      "conclusion": "equal total products are insufficient; the universal full-twist identity does not give this cross-family Hurwitz equivalence",
+      "factor_count": 30,
+      "factorwise_equal": false,
+      "full_twist_block_pattern_detected": false,
+      "products_equal_in_faithful_braid_group": true
+    }
+  ],
+  "equal_product_block_shuttle": {
+    "move_count": "n*m+k*m+m*(m-1)+k*n for lengths k,n,m",
+    "novelty": "the abstract identity is treated as standard Hurwitz-braid bookkeeping; no novelty is claimed for it",
+    "standard_context": {
+      "doi": "10.2140/gt.2005.9.203",
+      "journal": "Geometry & Topology 9 (2005), 203-217",
+      "paper": "Denis Auroux, A stable classification of Lefschetz fibrations",
+      "textual_input": "Lemma 6 gives pure-Hurwitz block exchange for a central total",
+      "url": "https://msp.org/gt/2005/9-1/gt-v9-n1-p06-p.pdf"
+    },
+    "statement": "If product(U)=product(V), then U*P*V is pure-Hurwitz equivalent to V*P*U for every intervening factor block P"
+  },
+  "hamada": {
+    "equations_7_to_10": {
+      "not_discharged": "the core identification of Delta as the half twist and its actions on the named curves still depends on Figures 9 and 10; the displayed word is not a literal unchanged-block full-twist instance",
+      "observation": "once Hamada's figure-dependent Delta-actions on a_i,b_i are accepted, the final conversion to a repeated square uses the same conjugation-through-a-block motif",
+      "status": "conditional_block_transport_analogy"
+    },
+    "source": {
+      "arxiv": "1610.08458",
+      "downloaded_pdf_sha256": "b0a5a0d42035948cdd4dde982bb132660cc0e2719e14d9f530ca8551d5d404b8",
+      "paper": "Noriyuki Hamada, Sections of the Matsumoto-Cadavid-Korkmaz Lefschetz fibration",
+      "url": "https://arxiv.org/abs/1610.08458"
+    },
+    "theorem_7_section_lifts": {
+      "reason": "the displayed procedures mix lantern-bred section blocks and end with a reference-fiber readjustment, not merely H-conjugation of one unchanged factor block",
+      "status": "not_collapsed_by_this_lemma"
+    }
+  },
+  "sakalli_van_horn_morris": {
+    "families": {
+      "phi1": {
+        "all_nontrivial_rotations": [
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 1,
+            "operation_count": 12,
+            "signed_full_twist_power": 1
+          },
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 2,
+            "operation_count": 24,
+            "signed_full_twist_power": 2
+          },
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 3,
+            "operation_count": 24,
+            "signed_full_twist_power": -2
+          },
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 4,
+            "operation_count": 12,
+            "signed_full_twist_power": -1
+          }
+        ],
+        "certificate": "certificates/published_full_twist_phi1.json",
+        "certificate_sha256": "20d816c9a5a4d86fb2b7d732cb3570f7f781489f76c54f28e737b461d7cd0a8a",
+        "conjugation_order": 5,
+        "factor_count": 4,
+        "model": {
+          "action": "x_i->x_i*x_(i+1)*x_i^-1,x_(i+1)->x_i",
+          "equality": "faithful Artin action on reduced free-group words",
+          "kind": "artin_braid",
+          "multiplication": "(left*right)(x)=left(right(x))",
+          "strands": 5
+        },
+        "one_rotation_endpoint_verified": true,
+        "one_rotation_full_twist_positions": [
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2
+        ],
+        "one_rotation_operation_count": 12,
+        "source_lemma": "Lemma 6.2",
+        "standard_generator_word": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_to_order_is_artin_full_twist": true,
+        "total_word": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "phi2": {
+        "all_nontrivial_rotations": [
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 1,
+            "operation_count": 20,
+            "signed_full_twist_power": 1
+          },
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 2,
+            "operation_count": 40,
+            "signed_full_twist_power": 2
+          },
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 3,
+            "operation_count": 20,
+            "signed_full_twist_power": -1
+          }
+        ],
+        "certificate": "certificates/published_full_twist_phi2.json",
+        "certificate_sha256": "52814583c6c0658a07a5d27c633382064091d3f6c91c5890c87ab97f4790b39a",
+        "conjugation_order": 4,
+        "factor_count": 5,
+        "model": {
+          "action": "x_i->x_i*x_(i+1)*x_i^-1,x_(i+1)->x_i",
+          "equality": "faithful Artin action on reduced free-group words",
+          "kind": "artin_braid",
+          "multiplication": "(left*right)(x)=left(right(x))",
+          "strands": 5
+        },
+        "one_rotation_endpoint_verified": true,
+        "one_rotation_full_twist_positions": [
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3
+        ],
+        "one_rotation_operation_count": 20,
+        "source_lemma": "Lemma 8.3",
+        "standard_generator_word": [
+          1,
+          1,
+          2,
+          3,
+          4
+        ],
+        "total_to_order_is_artin_full_twist": true,
+        "total_word": [
+          1,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "phi3": {
+        "all_nontrivial_rotations": [
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 1,
+            "operation_count": 20,
+            "signed_full_twist_power": 1
+          },
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 2,
+            "operation_count": 40,
+            "signed_full_twist_power": 2
+          },
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 3,
+            "operation_count": 60,
+            "signed_full_twist_power": 3
+          },
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 4,
+            "operation_count": 40,
+            "signed_full_twist_power": -2
+          },
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 5,
+            "operation_count": 20,
+            "signed_full_twist_power": -1
+          }
+        ],
+        "certificate": "certificates/published_full_twist_phi3.json",
+        "certificate_sha256": "9a10cd658114c322d3bef34c11b5fbe6ec5e8deb362d6ddeddcfba4d6ee383b1",
+        "conjugation_order": 6,
+        "factor_count": 5,
+        "model": {
+          "action": "x_i->x_i*x_(i+1)*x_i^-1,x_(i+1)->x_i",
+          "equality": "faithful Artin action on reduced free-group words",
+          "kind": "artin_braid",
+          "multiplication": "(left*right)(x)=left(right(x))",
+          "strands": 6
+        },
+        "one_rotation_endpoint_verified": true,
+        "one_rotation_full_twist_positions": [
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3
+        ],
+        "one_rotation_operation_count": 20,
+        "source_lemma": "Lemma 8.2",
+        "standard_generator_word": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "total_to_order_is_artin_full_twist": true,
+        "total_word": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "phi4": {
+        "all_nontrivial_rotations": [
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 1,
+            "operation_count": 30,
+            "signed_full_twist_power": 1
+          },
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 2,
+            "operation_count": 60,
+            "signed_full_twist_power": 2
+          },
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 3,
+            "operation_count": 60,
+            "signed_full_twist_power": -2
+          },
+          {
+            "distinct_from_base": true,
+            "endpoint_verified": true,
+            "exponent": 4,
+            "operation_count": 30,
+            "signed_full_twist_power": -1
+          }
+        ],
+        "certificate": "certificates/published_full_twist_phi4.json",
+        "certificate_sha256": "11363768bc4178c668c62df688980413dec256e77bfdf02683e3d7f162152975",
+        "conjugation_order": 5,
+        "factor_count": 6,
+        "model": {
+          "action": "x_i->x_i*x_(i+1)*x_i^-1,x_(i+1)->x_i",
+          "equality": "faithful Artin action on reduced free-group words",
+          "kind": "artin_braid",
+          "multiplication": "(left*right)(x)=left(right(x))",
+          "strands": 6
+        },
+        "one_rotation_endpoint_verified": true,
+        "one_rotation_full_twist_positions": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          0,
+          1,
+          2,
+          3,
+          4,
+          0,
+          1,
+          2,
+          3,
+          4,
+          0,
+          1,
+          2,
+          3,
+          4,
+          0,
+          1,
+          2,
+          3,
+          4,
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "one_rotation_operation_count": 30,
+        "source_lemma": "Lemma 8.4",
+        "standard_generator_word": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "total_to_order_is_artin_full_twist": true,
+        "total_word": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "interpretation": "all four published rotation lemmas and every occurrence of a rotated phi_i block inside a compound factorization follow from one universal pure-Hurwitz identity",
+    "nontrivial_rotation_targets_verified": 16,
+    "source": {
+      "arxiv": "2303.01554v1",
+      "paper": "Sumeyra Sakalli and Jeremy Van Horn-Morris, Singular fibers in algebraic fibrations of genus 2 and their monodromy factorizations",
+      "source_archive_sha256": "270ba28498c8bb5752dadb597bf6884b145d54b6ee74a014e67b4dc404d0e9a8",
+      "textual_inputs": [
+        "Theorem 1.2: phi_1=1234, phi_2=11234, phi_3=12345, phi_4=112345",
+        "Lemma 6.2: phi_1^k(phi_1) is pure-Hurwitz equivalent to phi_1",
+        "Lemma 8.2: phi_3^k(phi_3) is pure-Hurwitz equivalent to phi_3",
+        "Lemma 8.3: phi_2^k(phi_2) is pure-Hurwitz equivalent to phi_2",
+        "Lemma 8.4: phi_4^k(phi_4) is pure-Hurwitz equivalent to phi_4"
+      ],
+      "url": "https://arxiv.org/abs/2303.01554v1"
+    }
+  },
+  "schema": "huang-hurwitz/published-block-transport-survey/v2",
+  "scope": {
+    "what_collapses": "product-conjugated copies of unchanged blocks, transport between equal-product blocks, and published arrows that only rotate factors through contiguous blocks",
+    "what_does_not": "finding the block decomposition, checking figure-defined curves, proving lantern/chain relations, or identifying different curves after boundary slides"
+  },
+  "universal_identity": {
+    "context_stability": "adding fixed prefix/suffix blocks only offsets the move positions",
+    "forward_positions": "(0,1,...,m-2) repeated m times",
+    "move_count": "m*(m-1)",
+    "statement": "For F=(g_1,...,g_m) with H=product(F), the factor-position full twist (sigma_1...sigma_(m-1))^m sends F to H*F*H^-1"
+  }
+}

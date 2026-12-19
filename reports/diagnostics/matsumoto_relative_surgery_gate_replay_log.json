@@ -1,0 +1,25 @@
+{
+  "negative_controls_passed": 7,
+  "producer_or_inverse_or_Smith_solver_imported": false,
+  "result": {
+    "H1_group_mod2_zero": true,
+    "H2_group_mod2_zero": true,
+    "SK1_rank_from_Bouc_Romero_Theorem3_7": 0,
+    "Whitehead_free_rank_from_Bouc_Romero_Lemma3_3": 0,
+    "cubic_evaluation_two_sided_integer_inverse_checked": true,
+    "exact_contraction_degrees_checked": [
+      1,
+      2
+    ],
+    "external_surgery_theorems_mechanically_verified": false,
+    "group_order": 9,
+    "normalized_bar_dimensions_degrees_1_2_3": [
+      8,
+      64,
+      512
+    ]
+  },
+  "schema": "matsumoto-relative-surgery-algebra-replay/v1",
+  "scope": "algebraic gates only, not geometric normal bordisms or homeomorphisms",
+  "valid_alternative_contraction_accepted": true
+}

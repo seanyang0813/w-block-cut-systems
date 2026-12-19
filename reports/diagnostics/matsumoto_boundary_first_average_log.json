@@ -1,0 +1,12 @@
+{
+  "all_nine_deck_equations": true,
+  "exact_integer_first_average": true,
+  "first_average_sha256": "3826b17aa73329a3227518a841faab7094d344ce94185b191b688f22db489747",
+  "invertible_at_three": true,
+  "maximum_entry": 5374,
+  "native_boundary_exact": true,
+  "pairing_defect_divisible_by": 9,
+  "retained_modulus": 9,
+  "scope": "actual first average, not a paired global integer isomorphism or relative class comparison",
+  "status": "PASS"
+}

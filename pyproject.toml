@@ -3,22 +3,20 @@ requires = ["setuptools==75.6.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "w-block-cut-systems"
-version = "1.0.0"
-description = "Proof and verification package for Baykur-Korkmaz W-block products and embedded cut systems"
+name = "huang-hurwitz"
+version = "0.1.0"
+description = "Machine-checkable Hurwitz certificates for Huang's genus-2 factorizations"
 readme = "README.md"
 requires-python = "==3.11.*"
-license = { file = "LICENSE" }
-authors = [{ name = "Sean Yang" }]
+license = { text = "MIT" }
+authors = [{ name = "Huang Hurwitz prototype contributors" }]
 dependencies = [
   "flipper==0.15.6",
 ]
 
-[project.scripts]
-wblock-verify = "huang_hurwitz.package_verify:main"
-
 [dependency-groups]
 dev = [
+  "hypothesis==6.130.0",
   "pytest==8.3.4",
 ]
 

@@ -1,0 +1,2965 @@
+{
+  "audit_verdict": "D. FATAL_ERROR",
+  "barbell_variation": {
+    "determinant": 1,
+    "matrix": [
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "powers": [
+      {
+        "n": -8,
+        "variation": [
+          [
+            0,
+            8
+          ],
+          [
+            -8,
+            0
+          ]
+        ]
+      },
+      {
+        "n": -7,
+        "variation": [
+          [
+            0,
+            7
+          ],
+          [
+            -7,
+            0
+          ]
+        ]
+      },
+      {
+        "n": -6,
+        "variation": [
+          [
+            0,
+            6
+          ],
+          [
+            -6,
+            0
+          ]
+        ]
+      },
+      {
+        "n": -5,
+        "variation": [
+          [
+            0,
+            5
+          ],
+          [
+            -5,
+            0
+          ]
+        ]
+      },
+      {
+        "n": -4,
+        "variation": [
+          [
+            0,
+            4
+          ],
+          [
+            -4,
+            0
+          ]
+        ]
+      },
+      {
+        "n": -3,
+        "variation": [
+          [
+            0,
+            3
+          ],
+          [
+            -3,
+            0
+          ]
+        ]
+      },
+      {
+        "n": -2,
+        "variation": [
+          [
+            0,
+            2
+          ],
+          [
+            -2,
+            0
+          ]
+        ]
+      },
+      {
+        "n": -1,
+        "variation": [
+          [
+            0,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 0,
+        "variation": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 1,
+        "variation": [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "variation": [
+          [
+            0,
+            -2
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 3,
+        "variation": [
+          [
+            0,
+            -3
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "variation": [
+          [
+            0,
+            -4
+          ],
+          [
+            4,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 5,
+        "variation": [
+          [
+            0,
+            -5
+          ],
+          [
+            5,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 6,
+        "variation": [
+          [
+            0,
+            -6
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 7,
+        "variation": [
+          [
+            0,
+            -7
+          ],
+          [
+            7,
+            0
+          ]
+        ]
+      },
+      {
+        "n": 8,
+        "variation": [
+          [
+            0,
+            -8
+          ],
+          [
+            8,
+            0
+          ]
+        ]
+      }
+    ],
+    "proper_transverse_disk_fixed": false,
+    "source": "Budney--Gabai, Knotted 3-balls in S4, Lemma 5.5"
+  },
+  "blocks": {
+    "A": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "B": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        1
+      ]
+    ],
+    "B0": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        -2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "B1": [
+      [
+        -1,
+        2,
+        0,
+        0
+      ],
+      [
+        -2,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "B2": [
+      [
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "C": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "D": [
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -1
+      ]
+    ],
+    "F": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "J": [
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "c": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "d": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "closed_identities": {
+    "(AB)^6=c^2": true,
+    "(BAC)^3=J": true,
+    "CA^-2=c^-1B2^-1": true,
+    "D(AB)^-3=c^-1": true,
+    "dB0=B0d": true
+  },
+  "conditional_framing_arithmetic": {
+    "closed_square": 0,
+    "hemispheres": [
+      0,
+      0
+    ]
+  },
+  "conditional_surface_cancellation": [
+    1,
+    0,
+    0
+  ],
+  "current_claim_status": {
+    "all_integer_unstabilized_diffeomorphism": "not established by the submitted proof",
+    "closed_monodromy_classification": "survives ordinary proof audit with stated external inputs",
+    "existence_of_another_extension": "open in this audit",
+    "legacy_PROVED_E_EQUALS_Z_labels": "superseded historical assertions, not geometric verification",
+    "site_gate": "closed",
+    "submitted_barbell_extension": "withdrawn: false fixed-proper-disk requirement"
+  },
+  "gluing_arithmetic": [
+    {
+      "g0_after_Phi_n": [
+        -8,
+        -1
+      ],
+      "n": -8,
+      "source": [
+        -8,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        -7,
+        -1
+      ],
+      "n": -7,
+      "source": [
+        -7,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        -6,
+        -1
+      ],
+      "n": -6,
+      "source": [
+        -6,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        -5,
+        -1
+      ],
+      "n": -5,
+      "source": [
+        -5,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        -4,
+        -1
+      ],
+      "n": -4,
+      "source": [
+        -4,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        -3,
+        -1
+      ],
+      "n": -3,
+      "source": [
+        -3,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        -2,
+        -1
+      ],
+      "n": -2,
+      "source": [
+        -2,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        -1,
+        -1
+      ],
+      "n": -1,
+      "source": [
+        -1,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        0,
+        -1
+      ],
+      "n": 0,
+      "source": [
+        0,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        1,
+        -1
+      ],
+      "n": 1,
+      "source": [
+        1,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        2,
+        -1
+      ],
+      "n": 2,
+      "source": [
+        2,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        3,
+        -1
+      ],
+      "n": 3,
+      "source": [
+        3,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        4,
+        -1
+      ],
+      "n": 4,
+      "source": [
+        4,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        5,
+        -1
+      ],
+      "n": 5,
+      "source": [
+        5,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        6,
+        -1
+      ],
+      "n": 6,
+      "source": [
+        6,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        7,
+        -1
+      ],
+      "n": 7,
+      "source": [
+        7,
+        -1
+      ]
+    },
+    {
+      "g0_after_Phi_n": [
+        8,
+        -1
+      ],
+      "n": 8,
+      "source": [
+        8,
+        -1
+      ]
+    }
+  ],
+  "matrices": {
+    "A": [
+      [
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "B": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        1
+      ]
+    ],
+    "B0": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        -1,
+        1,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        -1,
+        0,
+        -1,
+        1
+      ]
+    ],
+    "B1": [
+      [
+        0,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        2,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        2
+      ]
+    ],
+    "B2": [
+      [
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "C": [
+      [
+        1,
+        1,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "D": [
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -1
+      ]
+    ],
+    "F": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "J": [
+      [
+        0,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0
+      ]
+    ],
+    "c": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "d": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "mess_coefficients_from_symbolic_formula": [
+    {
+      "content": 8,
+      "n": -8,
+      "two_coordinates": [
+        -8,
+        8
+      ]
+    },
+    {
+      "content": 7,
+      "n": -7,
+      "two_coordinates": [
+        -7,
+        7
+      ]
+    },
+    {
+      "content": 6,
+      "n": -6,
+      "two_coordinates": [
+        -6,
+        6
+      ]
+    },
+    {
+      "content": 5,
+      "n": -5,
+      "two_coordinates": [
+        -5,
+        5
+      ]
+    },
+    {
+      "content": 4,
+      "n": -4,
+      "two_coordinates": [
+        -4,
+        4
+      ]
+    },
+    {
+      "content": 3,
+      "n": -3,
+      "two_coordinates": [
+        -3,
+        3
+      ]
+    },
+    {
+      "content": 2,
+      "n": -2,
+      "two_coordinates": [
+        -2,
+        2
+      ]
+    },
+    {
+      "content": 1,
+      "n": -1,
+      "two_coordinates": [
+        -1,
+        1
+      ]
+    },
+    {
+      "content": 0,
+      "n": 0,
+      "two_coordinates": [
+        0,
+        0
+      ]
+    },
+    {
+      "content": 1,
+      "n": 1,
+      "two_coordinates": [
+        1,
+        -1
+      ]
+    },
+    {
+      "content": 2,
+      "n": 2,
+      "two_coordinates": [
+        2,
+        -2
+      ]
+    },
+    {
+      "content": 3,
+      "n": 3,
+      "two_coordinates": [
+        3,
+        -3
+      ]
+    },
+    {
+      "content": 4,
+      "n": 4,
+      "two_coordinates": [
+        4,
+        -4
+      ]
+    },
+    {
+      "content": 5,
+      "n": 5,
+      "two_coordinates": [
+        5,
+        -5
+      ]
+    },
+    {
+      "content": 6,
+      "n": 6,
+      "two_coordinates": [
+        6,
+        -6
+      ]
+    },
+    {
+      "content": 7,
+      "n": 7,
+      "two_coordinates": [
+        7,
+        -7
+      ]
+    },
+    {
+      "content": 8,
+      "n": 8,
+      "two_coordinates": [
+        8,
+        -8
+      ]
+    }
+  ],
+  "moved_splitting_differs_from_both_sides": true,
+  "partial_cap_unequal_full_cap_equal": true,
+  "schema": "matsumoto-gpt6-independent/v1",
+  "scope": {
+    "fresh_implementations": [
+      "Artin action and Hurwitz replay",
+      "SymPy homology",
+      "bitset splitting profiles"
+    ],
+    "geometric_arithmetic_is_conditional": true,
+    "not_verified_by_code": [
+      "covering source identification",
+      "Mess theorem",
+      "embedded geometry",
+      "existence of Phi"
+    ],
+    "shared_external_library": "flipper 0.15.6, called directly; not an independent implementation of flipper"
+  },
+  "sign_replays": [
+    {
+      "endpoint_checked": true,
+      "moves": [
+        {
+          "after_sha256": "605dfce173fb95ca5604ce0bff2009bdfa17bf29f17737c4ed901ea738edc8f0",
+          "before_sha256": "d7e724fb078909b29771081228e654e4a35f46649f5325dac8b67cea39c5ee0e",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "75d286d978f13e6727b53ba4ae98513a965e31343099332be6f831310fdaecae",
+          "before_sha256": "605dfce173fb95ca5604ce0bff2009bdfa17bf29f17737c4ed901ea738edc8f0",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "44ce514f0f327a70e9a37b5e814e60300aa9d3af10cb97bf80b4997849c0b6e5",
+          "before_sha256": "75d286d978f13e6727b53ba4ae98513a965e31343099332be6f831310fdaecae",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "b9620ac2192aef5331786ea18a361b6a49f7d6e9aab508bef0a2ad27562df6ba",
+          "before_sha256": "44ce514f0f327a70e9a37b5e814e60300aa9d3af10cb97bf80b4997849c0b6e5",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "0ca811b0310c532805bffc04927f686b810770f18fd585ea612688f754ffa3a0",
+          "before_sha256": "b9620ac2192aef5331786ea18a361b6a49f7d6e9aab508bef0a2ad27562df6ba",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 3,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "b64ddbcfd76faec8938f337ceddb043b680ac3bd6248e148d84e5da8fe4a2e26",
+          "before_sha256": "0ca811b0310c532805bffc04927f686b810770f18fd585ea612688f754ffa3a0",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 2,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "210ea8b9fb7c6564db5c7df2a498297effb7f02672ccfe8a6e1b91822ee23b71",
+          "before_sha256": "b64ddbcfd76faec8938f337ceddb043b680ac3bd6248e148d84e5da8fe4a2e26",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 1,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "ea67b552d1b6340cca8690bb7303f4dedaa45aa05b50dc6b491baf5867b6f044",
+          "before_sha256": "210ea8b9fb7c6564db5c7df2a498297effb7f02672ccfe8a6e1b91822ee23b71",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 0,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "4a22a51d243a603d7743f72a4027fa63b37b8a22f56f5cb963252f8a38e4ed49",
+          "before_sha256": "ea67b552d1b6340cca8690bb7303f4dedaa45aa05b50dc6b491baf5867b6f044",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "c321f1c63bde81c8a56a2f302432d3ad8e1e0cb018773b9aed055694641adc19",
+          "before_sha256": "4a22a51d243a603d7743f72a4027fa63b37b8a22f56f5cb963252f8a38e4ed49",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "462de8572ba39d4a57d2d3a8eb907a3d238928ba8b8b5fe0d7c238d2a1ef1570",
+          "before_sha256": "c321f1c63bde81c8a56a2f302432d3ad8e1e0cb018773b9aed055694641adc19",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "9d9e633b11fadd0883e18f98f96e8f9d370e460521248ccaca3cb1a515fcbceb",
+          "before_sha256": "462de8572ba39d4a57d2d3a8eb907a3d238928ba8b8b5fe0d7c238d2a1ef1570",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "454ed199b33a47a051d7ee59acbd102731dd7d1b0219e560ba06e5efd0e6f63e",
+          "before_sha256": "9d9e633b11fadd0883e18f98f96e8f9d370e460521248ccaca3cb1a515fcbceb",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "035ec02bc64bf4b21bb3a1b9a542e57ba848434d995507adf291d46a6eca70a2",
+          "before_sha256": "454ed199b33a47a051d7ee59acbd102731dd7d1b0219e560ba06e5efd0e6f63e",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 3,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "1384732174abea85d499f90e2952945ce9d8d0c664b196c8a955e0749c05a7bf",
+          "before_sha256": "035ec02bc64bf4b21bb3a1b9a542e57ba848434d995507adf291d46a6eca70a2",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 2,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "9140cd4c1974a9952d35388152b913cc8aeea6bbad591cfdd16decf055d2e818",
+          "before_sha256": "1384732174abea85d499f90e2952945ce9d8d0c664b196c8a955e0749c05a7bf",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 1,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "0180450685a48b0622ce9bccb74a84aa9f5d94759621c41265ef2c30eb9f8375",
+          "before_sha256": "9140cd4c1974a9952d35388152b913cc8aeea6bbad591cfdd16decf055d2e818",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "4e80a173cd6741a51bcb223dfdc069f1b8b6a07a8d74eb1a6469aac80543aa24",
+          "before_sha256": "0180450685a48b0622ce9bccb74a84aa9f5d94759621c41265ef2c30eb9f8375",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "ded82b25d723d0e6d68b96571e3e1a9a5e58714d8c689dcd2de7d966577ae6a3",
+          "before_sha256": "4e80a173cd6741a51bcb223dfdc069f1b8b6a07a8d74eb1a6469aac80543aa24",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "15e215b2d501a98e11fd341cc62b5dbd423bc645d5b840ed0fa92853d74bd981",
+          "before_sha256": "ded82b25d723d0e6d68b96571e3e1a9a5e58714d8c689dcd2de7d966577ae6a3",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "d7adfe883c63dccecd9af75564df827155f08485dad74c21c711e886e6984b8e",
+          "before_sha256": "15e215b2d501a98e11fd341cc62b5dbd423bc645d5b840ed0fa92853d74bd981",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "b1e6f704e465a4005187e67bcfb7467551fc6f21f25037891acf45d97ef5a033",
+          "before_sha256": "d7adfe883c63dccecd9af75564df827155f08485dad74c21c711e886e6984b8e",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "f017ee2c30f443077db4e172ee96228aa19479c09edeeec17a9ff1d3c67257c8",
+          "before_sha256": "b1e6f704e465a4005187e67bcfb7467551fc6f21f25037891acf45d97ef5a033",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 3,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "cdc2147ee7e4d2b52307cb7e91bd5829f7906df7246d2e0cbd2bd455355f94b0",
+          "before_sha256": "f017ee2c30f443077db4e172ee96228aa19479c09edeeec17a9ff1d3c67257c8",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 2,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "e1e94b2a7ee3b71f0f8c370752a856f3135035cea7f3a193637ae51770b1ca00",
+          "before_sha256": "cdc2147ee7e4d2b52307cb7e91bd5829f7906df7246d2e0cbd2bd455355f94b0",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "a88963fb053ff6794950926b86a1bba901e40243105dc9be038697b5f0c5a45b",
+          "before_sha256": "e1e94b2a7ee3b71f0f8c370752a856f3135035cea7f3a193637ae51770b1ca00",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "106efa0819295f62b38d45de0043e799cbed0826a9dad47e23d6fdf586f458c5",
+          "before_sha256": "a88963fb053ff6794950926b86a1bba901e40243105dc9be038697b5f0c5a45b",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "e263ae69ba5863f6eeab116e836f248f7a3839f90e91893d7c695c90870ca6b0",
+          "before_sha256": "106efa0819295f62b38d45de0043e799cbed0826a9dad47e23d6fdf586f458c5",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "d0ef65f65a00a081b16a9dd116a9189ba4a369dbddc167b393bb77dc2fe30918",
+          "before_sha256": "e263ae69ba5863f6eeab116e836f248f7a3839f90e91893d7c695c90870ca6b0",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "2ac1c5e281d7acf5feb2ff986b4e57c8f84411d4f5db96714a615ce108114fd9",
+          "before_sha256": "d0ef65f65a00a081b16a9dd116a9189ba4a369dbddc167b393bb77dc2fe30918",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "1cb55992d750e31cf5d9d5d04d4445690577cf40a4e69288f82422d5cbc6d222",
+          "before_sha256": "2ac1c5e281d7acf5feb2ff986b4e57c8f84411d4f5db96714a615ce108114fd9",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "e601935b05db9e0e18a9333e274a25cdedde42e23cd7b69ac4e03c3ca5f3b89e",
+          "before_sha256": "1cb55992d750e31cf5d9d5d04d4445690577cf40a4e69288f82422d5cbc6d222",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 3,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "92cd90ee17564b58364d62ed443bbf0fa904d4817819b0c4a33cb13771ed377f",
+          "before_sha256": "e601935b05db9e0e18a9333e274a25cdedde42e23cd7b69ac4e03c3ca5f3b89e",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 11,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "ae71c417c83d3a480d5000e8d477cc1b55412898690eb5f4f780d5c1a5ae40a0",
+          "before_sha256": "92cd90ee17564b58364d62ed443bbf0fa904d4817819b0c4a33cb13771ed377f",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "221472f5c3726d0ac44a1dcdde4908fc2aaa9ac5554479a52e6836832c85a67b",
+          "before_sha256": "ae71c417c83d3a480d5000e8d477cc1b55412898690eb5f4f780d5c1a5ae40a0",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "f29577acb739b07a3504321061a282573f00af77ff8eb2261fdb81b0d23aab7f",
+          "before_sha256": "221472f5c3726d0ac44a1dcdde4908fc2aaa9ac5554479a52e6836832c85a67b",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "32f047257049a686ffd902432683243c3179dbc2b97cfb931084734b0a85b21d",
+          "before_sha256": "f29577acb739b07a3504321061a282573f00af77ff8eb2261fdb81b0d23aab7f",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "e778f1f3307a844d6436ff5149e0c152f4bdfef4675177059813cd1c66b8d19d",
+          "before_sha256": "32f047257049a686ffd902432683243c3179dbc2b97cfb931084734b0a85b21d",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "62574dd7e00cd7f56131ac09b714e068a2919044a5be94920c10bce57df1377a",
+          "before_sha256": "e778f1f3307a844d6436ff5149e0c152f4bdfef4675177059813cd1c66b8d19d",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "683acef173f0d9af661a0d9502382d1fc77a155e981f021a8a65be5dc2e6934d",
+          "before_sha256": "62574dd7e00cd7f56131ac09b714e068a2919044a5be94920c10bce57df1377a",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "018f15b317ad95f37303c1f080d9722e249e65ac05697a8f72ea662a0d07f7d5",
+          "before_sha256": "683acef173f0d9af661a0d9502382d1fc77a155e981f021a8a65be5dc2e6934d",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 12,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "cbea128b8db425da5013f42390fd9f51fc15e49896cea7ba6e7b589136bddef5",
+          "before_sha256": "018f15b317ad95f37303c1f080d9722e249e65ac05697a8f72ea662a0d07f7d5",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 11,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "9220b547ffa617f179906cf13089992aa660c01efb43dbde5f6e8b5135c0b9db",
+          "before_sha256": "cbea128b8db425da5013f42390fd9f51fc15e49896cea7ba6e7b589136bddef5",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "02e7196d00d243ca54594c0d93070b740d359b924af11e336bb9395288b02c41",
+          "before_sha256": "9220b547ffa617f179906cf13089992aa660c01efb43dbde5f6e8b5135c0b9db",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "75071274f0d7883829c64aced14d40ab244407667d0522789e5f4defb7c4834c",
+          "before_sha256": "02e7196d00d243ca54594c0d93070b740d359b924af11e336bb9395288b02c41",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "663740d926abc33bb0af95358dc9b6793607b6f99197ec53c26fb24fafac57e6",
+          "before_sha256": "75071274f0d7883829c64aced14d40ab244407667d0522789e5f4defb7c4834c",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "5de39c51959e52911322484407a0816fa1eddcdfd407c89d3b2d30b7396354d4",
+          "before_sha256": "663740d926abc33bb0af95358dc9b6793607b6f99197ec53c26fb24fafac57e6",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "381bf1280bd2c8278c437c2aff18d568f2173ec7f1d0ecbbd1a4befbc005fce9",
+          "before_sha256": "5de39c51959e52911322484407a0816fa1eddcdfd407c89d3b2d30b7396354d4",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "06d1035058bcf0b613b189ade6a2a6d9a6e3bcfecf98da771ca83fdd9a028bf1",
+          "before_sha256": "381bf1280bd2c8278c437c2aff18d568f2173ec7f1d0ecbbd1a4befbc005fce9",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 13,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "91c10b3a6169f5914f2a0eeec50a4d6fb0a8f7d54a11a792c89a7e7105ee1632",
+          "before_sha256": "06d1035058bcf0b613b189ade6a2a6d9a6e3bcfecf98da771ca83fdd9a028bf1",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 12,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "b2199ed550ae35c88f741634d905838cf017c81c2175cbbc0abeff7894079b57",
+          "before_sha256": "91c10b3a6169f5914f2a0eeec50a4d6fb0a8f7d54a11a792c89a7e7105ee1632",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 11,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "f2f1b5466d4f6cce569273911b3ed4175dadb00bed19eaf9fa72d470f42b8cb2",
+          "before_sha256": "b2199ed550ae35c88f741634d905838cf017c81c2175cbbc0abeff7894079b57",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "bfaf0e1ecaff7fe8d2284f98e4a3c3e088ca513c47a88ef2f851c2d79950c24c",
+          "before_sha256": "f2f1b5466d4f6cce569273911b3ed4175dadb00bed19eaf9fa72d470f42b8cb2",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "2babe5116892c3bdf323b35551319a31c93e0d23170a7bdec03f438721ec35ee",
+          "before_sha256": "bfaf0e1ecaff7fe8d2284f98e4a3c3e088ca513c47a88ef2f851c2d79950c24c",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "dffe27586d35dc1357be80e4b4b6ad339648367397f09587722c9bf3a4b4fd34",
+          "before_sha256": "2babe5116892c3bdf323b35551319a31c93e0d23170a7bdec03f438721ec35ee",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "bc49856737f46d74edc05b1997e36c3ff3352e225b7edb819264414908d12921",
+          "before_sha256": "dffe27586d35dc1357be80e4b4b6ad339648367397f09587722c9bf3a4b4fd34",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "03a139036b948f520fc4920f93c54e5c4a0d953069f33664c149ff4bfe36ce69",
+          "before_sha256": "bc49856737f46d74edc05b1997e36c3ff3352e225b7edb819264414908d12921",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 14,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "1678bda53b55aee53a797f2f60e965e97dabbdccc935d59e80ae903e92693f45",
+          "before_sha256": "03a139036b948f520fc4920f93c54e5c4a0d953069f33664c149ff4bfe36ce69",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 13,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "c6a370e83b44d0d68fa1258e03d1df04a7175a162e708c9db878299d92f7320d",
+          "before_sha256": "1678bda53b55aee53a797f2f60e965e97dabbdccc935d59e80ae903e92693f45",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 12,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "dab4bc3803d4f9586a800e4d868f0c4f7c54aad9107973147d48555b5557d0db",
+          "before_sha256": "c6a370e83b44d0d68fa1258e03d1df04a7175a162e708c9db878299d92f7320d",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 11,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "de2168315ea8f52caa76ef8dbceca7bdbc1fd872f25d0e8a4ef9d2d50ad269d0",
+          "before_sha256": "dab4bc3803d4f9586a800e4d868f0c4f7c54aad9107973147d48555b5557d0db",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "9722fd4c1179e4b0b04ca67740a0fdef2ce1f750a51049b1943029f92dcbf02a",
+          "before_sha256": "de2168315ea8f52caa76ef8dbceca7bdbc1fd872f25d0e8a4ef9d2d50ad269d0",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "d8a0e0440adeea754dde68ecb5db102e6ad14bd6fc5baf95c75d4f0222fc1d54",
+          "before_sha256": "9722fd4c1179e4b0b04ca67740a0fdef2ce1f750a51049b1943029f92dcbf02a",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "9005c733d42aee35a0ac0c99f44ad1b6cc280816bfe395f0ab89c1cdefd73074",
+          "before_sha256": "d8a0e0440adeea754dde68ecb5db102e6ad14bd6fc5baf95c75d4f0222fc1d54",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        }
+      ],
+      "n": -1,
+      "scope": "independent replay audit; hashes are not a standalone state certificate"
+    },
+    {
+      "endpoint_checked": true,
+      "moves": [
+        {
+          "after_sha256": "d6928cc6af324c675bae5e40e8bcc3907e55d2fb9282703ceb30c5bd75f85e2f",
+          "before_sha256": "340e59bb77cf079226c5198b27d5d0b4a8cf6e32577492ca6f963b89556d6c25",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "b2434b6f4884bfac0ad970871102e18edbe27ad8869f4b16d32b6fbd09a04949",
+          "before_sha256": "d6928cc6af324c675bae5e40e8bcc3907e55d2fb9282703ceb30c5bd75f85e2f",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "9692a124d15c693f3f1c358c795efb4cf5efa3c72633272cf5a8a605483c2706",
+          "before_sha256": "b2434b6f4884bfac0ad970871102e18edbe27ad8869f4b16d32b6fbd09a04949",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "798a074a324ce3a8d55ce7ac070c76a1515f9cb1df083113ddd158db223285ea",
+          "before_sha256": "9692a124d15c693f3f1c358c795efb4cf5efa3c72633272cf5a8a605483c2706",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "f197a9da6eeeb77d74cbf46eabd289f360155443da61c0d6507bdf604dfc4fee",
+          "before_sha256": "798a074a324ce3a8d55ce7ac070c76a1515f9cb1df083113ddd158db223285ea",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 3,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "7d7ae5de6fa744210751de19f872db90f2733631d420db0a2807edd29f52ffec",
+          "before_sha256": "f197a9da6eeeb77d74cbf46eabd289f360155443da61c0d6507bdf604dfc4fee",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 2,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "2b25cae639dd56756dc466c291998efe6d803bc1b43efe5a527a12c14810f142",
+          "before_sha256": "7d7ae5de6fa744210751de19f872db90f2733631d420db0a2807edd29f52ffec",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 1,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "565818bc3edf22059098245c7f3531ea511a174bb28c2124b00d03b85a558cf1",
+          "before_sha256": "2b25cae639dd56756dc466c291998efe6d803bc1b43efe5a527a12c14810f142",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 0,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "ef48c48ee7d9102a67fdc1caf61bcbec604a7cc2d618ca19cf3f2450f4fa2a68",
+          "before_sha256": "565818bc3edf22059098245c7f3531ea511a174bb28c2124b00d03b85a558cf1",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "e6c4b22a91a713047b3f07b0f8911b566fdca6921bb9bf919e533514e079dc7c",
+          "before_sha256": "ef48c48ee7d9102a67fdc1caf61bcbec604a7cc2d618ca19cf3f2450f4fa2a68",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "83f13eef97b822e76e3946794cc07bf140714746192d94b528c309644e3bfcfb",
+          "before_sha256": "e6c4b22a91a713047b3f07b0f8911b566fdca6921bb9bf919e533514e079dc7c",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "e7df0cf47abb14a40f7f7f3164b8491b333482a14989818543893eb50d545eff",
+          "before_sha256": "83f13eef97b822e76e3946794cc07bf140714746192d94b528c309644e3bfcfb",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "69386bdd67abc978c9b1196a026534f75f7c97907d0a483d4b1cf8a2677a827e",
+          "before_sha256": "e7df0cf47abb14a40f7f7f3164b8491b333482a14989818543893eb50d545eff",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "1a9dfec5e8a9de375648def57e5cd17554fbba2a8e05483fab5dcebb849cc84f",
+          "before_sha256": "69386bdd67abc978c9b1196a026534f75f7c97907d0a483d4b1cf8a2677a827e",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 3,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "d05039c67dc65a66e39a06a96573e2ed7cfae9d75d445586735ebbdcdf6829e9",
+          "before_sha256": "1a9dfec5e8a9de375648def57e5cd17554fbba2a8e05483fab5dcebb849cc84f",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 2,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "b8d310fffe36753e4c5698ccd1d762a248823cdd54fc104a60e585a704a4ece3",
+          "before_sha256": "d05039c67dc65a66e39a06a96573e2ed7cfae9d75d445586735ebbdcdf6829e9",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 1,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "d9880e383d3314d1c29255d2a68c203fdc0bca78a15664775dcd7800cd86b82b",
+          "before_sha256": "b8d310fffe36753e4c5698ccd1d762a248823cdd54fc104a60e585a704a4ece3",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "408ed9399724bef5cba0301df08038ef30b667f85be6f67b6a76089783449d55",
+          "before_sha256": "d9880e383d3314d1c29255d2a68c203fdc0bca78a15664775dcd7800cd86b82b",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "880571f7339d0379d834c1d1c088546d1f21bbed216d583baa2dcf007b6c7455",
+          "before_sha256": "408ed9399724bef5cba0301df08038ef30b667f85be6f67b6a76089783449d55",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "795370fad5875e65b6d30469c2844333320b300da426eda95facd29ec81cc2c2",
+          "before_sha256": "880571f7339d0379d834c1d1c088546d1f21bbed216d583baa2dcf007b6c7455",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "91db9512ffcc424d617772b69117418d5fcc949d7d68cf94f1b53dd884fe69da",
+          "before_sha256": "795370fad5875e65b6d30469c2844333320b300da426eda95facd29ec81cc2c2",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "44ac063582d0ab88a7bc506ce101a29ce8fdeb07307ffa87cda9dac942ae335b",
+          "before_sha256": "91db9512ffcc424d617772b69117418d5fcc949d7d68cf94f1b53dd884fe69da",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "d2c81a4edbcdeef6f0e5ee83d09b84a8354453143b06fe451ddaa2833d5ce911",
+          "before_sha256": "44ac063582d0ab88a7bc506ce101a29ce8fdeb07307ffa87cda9dac942ae335b",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 3,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "2aa35032b26caf49ea6f3152fd7fc63e6e96108929d0db4314d8cd6d6fb08a71",
+          "before_sha256": "d2c81a4edbcdeef6f0e5ee83d09b84a8354453143b06fe451ddaa2833d5ce911",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 2,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "2aa35032b26caf49ea6f3152fd7fc63e6e96108929d0db4314d8cd6d6fb08a71",
+          "before_sha256": "2aa35032b26caf49ea6f3152fd7fc63e6e96108929d0db4314d8cd6d6fb08a71",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "8fce5f6a85b5eefac324a4e70afbd9762c68d816d62e97e5e0d695d60831098c",
+          "before_sha256": "2aa35032b26caf49ea6f3152fd7fc63e6e96108929d0db4314d8cd6d6fb08a71",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "cdca35c165e0329edae7d4221a7a71795d0cc14168193f9a9dfc9f3c4c4934ee",
+          "before_sha256": "8fce5f6a85b5eefac324a4e70afbd9762c68d816d62e97e5e0d695d60831098c",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "9c17d1ebc90810c6d501a4983ae36d9b7bd906d7c662ee6a80cc9bb18c300f2f",
+          "before_sha256": "cdca35c165e0329edae7d4221a7a71795d0cc14168193f9a9dfc9f3c4c4934ee",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "55b1c0c22b9bf00ede3f363f4cb46073f48d14a152289bd0b8044be6b4c3cb20",
+          "before_sha256": "9c17d1ebc90810c6d501a4983ae36d9b7bd906d7c662ee6a80cc9bb18c300f2f",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "1bd109239740f1476ec8778329eb14acc86f625dbf78727a1baf1c6553a5ecb4",
+          "before_sha256": "55b1c0c22b9bf00ede3f363f4cb46073f48d14a152289bd0b8044be6b4c3cb20",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "ca9a2aea00a4236afec493952cc2b68189d5541b8805e17d78c8bb291191423f",
+          "before_sha256": "1bd109239740f1476ec8778329eb14acc86f625dbf78727a1baf1c6553a5ecb4",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "cdb9f732aefdb28088ebb7c1108d4be39d41dba4e851d7589551bcf0e0819c0c",
+          "before_sha256": "ca9a2aea00a4236afec493952cc2b68189d5541b8805e17d78c8bb291191423f",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 3,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "9bb0e82ad92d38a346681936a5abf489f09760f0a472f2f2ae5ec266bab3b25e",
+          "before_sha256": "cdb9f732aefdb28088ebb7c1108d4be39d41dba4e851d7589551bcf0e0819c0c",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 11,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "42f5fbfa2a1b55a4f5cbd6ae3349287d07e72d8a49241b324009b9efe5ff8b8f",
+          "before_sha256": "9bb0e82ad92d38a346681936a5abf489f09760f0a472f2f2ae5ec266bab3b25e",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "954f6735390c0b7aeb13812bc417eab23508f058443b089596a8f9441a632bbf",
+          "before_sha256": "42f5fbfa2a1b55a4f5cbd6ae3349287d07e72d8a49241b324009b9efe5ff8b8f",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "17ba090b0e9cd7ff3a76d909102ebcefcdbd71859d2023752d7ec14e0e27087d",
+          "before_sha256": "954f6735390c0b7aeb13812bc417eab23508f058443b089596a8f9441a632bbf",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "c9c239d9a1bc21fe5037bd041e01e58ebae1f34164c558757f2597bf52e058a0",
+          "before_sha256": "17ba090b0e9cd7ff3a76d909102ebcefcdbd71859d2023752d7ec14e0e27087d",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "81774102c5a9093ed4c35201c5e1b271c8657833ff3f89e75ab394d2fd5b28ad",
+          "before_sha256": "c9c239d9a1bc21fe5037bd041e01e58ebae1f34164c558757f2597bf52e058a0",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "cb9a0a3dfe215b779964005a73fb11dab7f89a0fdbbbff9de4f11e0d3425927d",
+          "before_sha256": "81774102c5a9093ed4c35201c5e1b271c8657833ff3f89e75ab394d2fd5b28ad",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "b16cd57f2e07e024e3cdf2f732138c06907ed19ba463af3a49d0b158d4614e3b",
+          "before_sha256": "cb9a0a3dfe215b779964005a73fb11dab7f89a0fdbbbff9de4f11e0d3425927d",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "c5503f5d3b42961c81004d9a417569c200471ce3d28315e3626eb048a64d0b0a",
+          "before_sha256": "b16cd57f2e07e024e3cdf2f732138c06907ed19ba463af3a49d0b158d4614e3b",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 12,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "a5bcfb8f7a1754e7b2d9fffb6a6fc9232134a8bc8cb23eb663aeb283a9bbfee2",
+          "before_sha256": "c5503f5d3b42961c81004d9a417569c200471ce3d28315e3626eb048a64d0b0a",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 11,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "7025b969531c70acd22781664569dbc88e4b3e81b92d19fc2a1482441764fdb0",
+          "before_sha256": "a5bcfb8f7a1754e7b2d9fffb6a6fc9232134a8bc8cb23eb663aeb283a9bbfee2",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "b33198803d27c450a680c9b5a2e376661821d08565862233f21ed198bfa92e0d",
+          "before_sha256": "7025b969531c70acd22781664569dbc88e4b3e81b92d19fc2a1482441764fdb0",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "f4e09e1f00823488a5153a7a73997616e8ad5b8a33d4816e5020eaadf37fa97d",
+          "before_sha256": "b33198803d27c450a680c9b5a2e376661821d08565862233f21ed198bfa92e0d",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "ddc4f632a0b524ebcd043d9c1f257dbd3ab9757eb13417eb4ab65621783e7a9d",
+          "before_sha256": "f4e09e1f00823488a5153a7a73997616e8ad5b8a33d4816e5020eaadf37fa97d",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "3189a1aa859698bf2ef6640c94f81ac789b0ea23f5cc8f0dbdee2d6bfb27cd46",
+          "before_sha256": "ddc4f632a0b524ebcd043d9c1f257dbd3ab9757eb13417eb4ab65621783e7a9d",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "5bf765b1083561e64e04d502d7bef41779ec5c104923c4164043f0cb3b78c5e8",
+          "before_sha256": "3189a1aa859698bf2ef6640c94f81ac789b0ea23f5cc8f0dbdee2d6bfb27cd46",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "9d664e5a055a98685246d3031df80119749a22184348f0fde8536ca734960c94",
+          "before_sha256": "5bf765b1083561e64e04d502d7bef41779ec5c104923c4164043f0cb3b78c5e8",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 13,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "ec06dcde1d669b67d8a803f1b61c185033743a1be7e2e4b07c14452d1f640d45",
+          "before_sha256": "9d664e5a055a98685246d3031df80119749a22184348f0fde8536ca734960c94",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 12,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "985eb6035b06325d982a0344bf8a4d0ab53909a8b649f8543706c7658020b402",
+          "before_sha256": "ec06dcde1d669b67d8a803f1b61c185033743a1be7e2e4b07c14452d1f640d45",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 11,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "7cb4713370959b33c1b275eeec7006f21d7edbed0ebab0b8d0bfad0b76512678",
+          "before_sha256": "985eb6035b06325d982a0344bf8a4d0ab53909a8b649f8543706c7658020b402",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "56a452af5a5acc89b652e970cd3bbdb9f0b3ea13cfbac6b1757a08ce373cc520",
+          "before_sha256": "7cb4713370959b33c1b275eeec7006f21d7edbed0ebab0b8d0bfad0b76512678",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "3a0175f7799bb65222b7b992ed5434c1f1ec24028153c628f577cec9cf34ff36",
+          "before_sha256": "56a452af5a5acc89b652e970cd3bbdb9f0b3ea13cfbac6b1757a08ce373cc520",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "bf754d20c77d39ea13aa86e6b040797a0281edb9a399603a6c7e4eff073c4c6f",
+          "before_sha256": "3a0175f7799bb65222b7b992ed5434c1f1ec24028153c628f577cec9cf34ff36",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "7db39b46b878543c36aab1d6a4b7adee68b871294a22145d5098aa5317ef16ca",
+          "before_sha256": "bf754d20c77d39ea13aa86e6b040797a0281edb9a399603a6c7e4eff073c4c6f",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "7db39b46b878543c36aab1d6a4b7adee68b871294a22145d5098aa5317ef16ca",
+          "before_sha256": "7db39b46b878543c36aab1d6a4b7adee68b871294a22145d5098aa5317ef16ca",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 14,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "a16dacee142ccffb10d7615322a1e9768c7570ee36ebc78150b412750c870d6b",
+          "before_sha256": "7db39b46b878543c36aab1d6a4b7adee68b871294a22145d5098aa5317ef16ca",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 13,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "d9a93cab0c96285262defbaf5ffc5d63b8a61d228b45d124da5050ec536a683a",
+          "before_sha256": "a16dacee142ccffb10d7615322a1e9768c7570ee36ebc78150b412750c870d6b",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 12,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "a89df9e239cb0ffc738d51beeefb770303dcbc43cb2aa6aa01d94a1c3c4c162b",
+          "before_sha256": "d9a93cab0c96285262defbaf5ffc5d63b8a61d228b45d124da5050ec536a683a",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 11,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "e02d4790df7883a2d830ce3714f8529169a73d8c734e55ef7bc67164f631c44f",
+          "before_sha256": "a89df9e239cb0ffc738d51beeefb770303dcbc43cb2aa6aa01d94a1c3c4c162b",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "6d69734ad48599c85affa8a34dfac748d02d6fe0beb4a943e6bc4bedfb3ce35f",
+          "before_sha256": "e02d4790df7883a2d830ce3714f8529169a73d8c734e55ef7bc67164f631c44f",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "85af82388bfbfac671e6c459f23a88e74c861ae079032714c80e2b2f7973fb81",
+          "before_sha256": "6d69734ad48599c85affa8a34dfac748d02d6fe0beb4a943e6bc4bedfb3ce35f",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "299f15d868e4251639bdf2a41dc07e155c2a9b1e4d7f7d88a1155ee80d5f0295",
+          "before_sha256": "85af82388bfbfac671e6c459f23a88e74c861ae079032714c80e2b2f7973fb81",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        }
+      ],
+      "n": 0,
+      "scope": "independent replay audit; hashes are not a standalone state certificate"
+    },
+    {
+      "endpoint_checked": true,
+      "moves": [
+        {
+          "after_sha256": "0cf0c93c8445309c5334284ecc676dc0ad2662bca9dc0920335bed6ccf2a5378",
+          "before_sha256": "c0f0d0bddf94d7cbd08141686f8e5c748a5158e856bd92c59c62e36d056f42cf",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "e0591e130d4e17eafa14c8f91ca753a4dcb4987e3ef93bc95427fabce26bd400",
+          "before_sha256": "0cf0c93c8445309c5334284ecc676dc0ad2662bca9dc0920335bed6ccf2a5378",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "a88c53c6513bb0d10729cf21ea5aab721225ac4153c32a1d76bf6c17ab092f46",
+          "before_sha256": "e0591e130d4e17eafa14c8f91ca753a4dcb4987e3ef93bc95427fabce26bd400",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "5532c55f345952f740555b912b2de707d003d59d1a88d9951524b67a73da9004",
+          "before_sha256": "a88c53c6513bb0d10729cf21ea5aab721225ac4153c32a1d76bf6c17ab092f46",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "af8f3ef3a77993b879eac1d661bf0f72bc04e05ceb001bdfee4172944b0a6c87",
+          "before_sha256": "5532c55f345952f740555b912b2de707d003d59d1a88d9951524b67a73da9004",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 3,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "3640a7a5d86966ae0ed2e6936e8476aa037162af93a249e6e3b6d943c4cb511c",
+          "before_sha256": "af8f3ef3a77993b879eac1d661bf0f72bc04e05ceb001bdfee4172944b0a6c87",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 2,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "4b888db2afbd016cc8c954474e1c04941129ede45eb9e655ac1fa59024ba1482",
+          "before_sha256": "3640a7a5d86966ae0ed2e6936e8476aa037162af93a249e6e3b6d943c4cb511c",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 1,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "77ef3acd65ad16f765067eedf8740f453e4e9635c23d1c176946ec3f5a14be3c",
+          "before_sha256": "4b888db2afbd016cc8c954474e1c04941129ede45eb9e655ac1fa59024ba1482",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 0,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "ebde39921e0b6174aa498191bc7363216cfc0b34711653dd9a84534c0492b6b3",
+          "before_sha256": "77ef3acd65ad16f765067eedf8740f453e4e9635c23d1c176946ec3f5a14be3c",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "1745aab865b10581b2dfb0e74e7a6b28027dcf0209c55d4a3645d7e954af8787",
+          "before_sha256": "ebde39921e0b6174aa498191bc7363216cfc0b34711653dd9a84534c0492b6b3",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "050baa700f6b4fdbed24490ec06dc17ba3c363ec2ee1fa29ebd41772f11c3f6f",
+          "before_sha256": "1745aab865b10581b2dfb0e74e7a6b28027dcf0209c55d4a3645d7e954af8787",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "22accdf337d5797bb43060b64907883042a1cbad2fdda4104596f0dd560af62a",
+          "before_sha256": "050baa700f6b4fdbed24490ec06dc17ba3c363ec2ee1fa29ebd41772f11c3f6f",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "5ca17af5d3c3f477822e90b168f9e1e978ac3ca5f7633e241d81761477e07ca2",
+          "before_sha256": "22accdf337d5797bb43060b64907883042a1cbad2fdda4104596f0dd560af62a",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "e52556e3a2b996d8edd729915719ecabc7a1a24f197a04a9ff75e69a5374af1e",
+          "before_sha256": "5ca17af5d3c3f477822e90b168f9e1e978ac3ca5f7633e241d81761477e07ca2",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 3,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "05379ad4e17ac631054b99cbd0914c7bc8026ca66463f6c4eb742d5f83fce116",
+          "before_sha256": "e52556e3a2b996d8edd729915719ecabc7a1a24f197a04a9ff75e69a5374af1e",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 2,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "d3d54c2d1b4d7e35d8ace5228f6a87504b3b6319fbec79033783140093518c1d",
+          "before_sha256": "05379ad4e17ac631054b99cbd0914c7bc8026ca66463f6c4eb742d5f83fce116",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 1,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "1cacef4c30458132ad6d302c4330b53406247fbf51bca28846dee484780db0a9",
+          "before_sha256": "d3d54c2d1b4d7e35d8ace5228f6a87504b3b6319fbec79033783140093518c1d",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "4f633e9c8da164c35334a7c774a2f1b84d2c4210ce45fc072dbefcc19f76b119",
+          "before_sha256": "1cacef4c30458132ad6d302c4330b53406247fbf51bca28846dee484780db0a9",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "62cb3062a5764bd79a238ff831048647a5db79699b97ad042d04dc0e88d6f8a9",
+          "before_sha256": "4f633e9c8da164c35334a7c774a2f1b84d2c4210ce45fc072dbefcc19f76b119",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "8e59d0038bb4851c4f18c24c065d3731ce50b4bd504a1ede36960571e3d6619b",
+          "before_sha256": "62cb3062a5764bd79a238ff831048647a5db79699b97ad042d04dc0e88d6f8a9",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "17250064d86adf71c97e6309d31ab44f3513113a118294ae8aa8dd32c9f674ec",
+          "before_sha256": "8e59d0038bb4851c4f18c24c065d3731ce50b4bd504a1ede36960571e3d6619b",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "6dc446d3a1143e25ae05e8e9a10318b7823f61f2c2c222ed93bcccd0456f4596",
+          "before_sha256": "17250064d86adf71c97e6309d31ab44f3513113a118294ae8aa8dd32c9f674ec",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "f770a0a57964a0606168b0620ecb9acacd0f692f40d8abc2fb6cde188ab07e8b",
+          "before_sha256": "6dc446d3a1143e25ae05e8e9a10318b7823f61f2c2c222ed93bcccd0456f4596",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 3,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "16158e49eecc52279257786872044ca64cefd5566d8685ad14da49b7d37d4562",
+          "before_sha256": "f770a0a57964a0606168b0620ecb9acacd0f692f40d8abc2fb6cde188ab07e8b",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 2,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "943d120b0a87818d927fb3c0f17d87d1557dc63f35d7eab1f1e2ad2c4560ec08",
+          "before_sha256": "16158e49eecc52279257786872044ca64cefd5566d8685ad14da49b7d37d4562",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "33206835cfe5eab14a6d4e19d703c8fd3839ba6d8054968b9fd6778c5135ab9c",
+          "before_sha256": "943d120b0a87818d927fb3c0f17d87d1557dc63f35d7eab1f1e2ad2c4560ec08",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "614d0661143516ddbac6cc0586005759a732552375c6f3d400caef3b4e3b3dbf",
+          "before_sha256": "33206835cfe5eab14a6d4e19d703c8fd3839ba6d8054968b9fd6778c5135ab9c",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "f3ae7f5f1faa452ea010433767c94d6f38454d9f1943a96290e1e25760526160",
+          "before_sha256": "614d0661143516ddbac6cc0586005759a732552375c6f3d400caef3b4e3b3dbf",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "0f4d0a87c32d3198820de3d51e47df302cb5da862dcdefd270a73ed5044714a7",
+          "before_sha256": "f3ae7f5f1faa452ea010433767c94d6f38454d9f1943a96290e1e25760526160",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "3efac6654ec0c533b1a4126cce1c6d31a7feaa8e29d45e1cb190fb62813f7710",
+          "before_sha256": "0f4d0a87c32d3198820de3d51e47df302cb5da862dcdefd270a73ed5044714a7",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "b16d65589730b6a2f481e3ffed041a9e770850e71e1d0bca0785635af6c89857",
+          "before_sha256": "3efac6654ec0c533b1a4126cce1c6d31a7feaa8e29d45e1cb190fb62813f7710",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "4d3b7af3c16479dea591eb3251ab6431807d93dadd323494399060b65f226b6b",
+          "before_sha256": "b16d65589730b6a2f481e3ffed041a9e770850e71e1d0bca0785635af6c89857",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 3,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "f188ba44dee3bb37b89d20df63fb2ea3bcc6cf2dcc8991aa042dc62c07fee5ba",
+          "before_sha256": "4d3b7af3c16479dea591eb3251ab6431807d93dadd323494399060b65f226b6b",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 11,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "7ce6009d27c6e9298c801cc5445be250a225c38f79354bc756a23e9021c6ff64",
+          "before_sha256": "f188ba44dee3bb37b89d20df63fb2ea3bcc6cf2dcc8991aa042dc62c07fee5ba",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "8e02a133a746483b3d8cfd50d47e62a1874a189c5bcf539523606ea40dce2b56",
+          "before_sha256": "7ce6009d27c6e9298c801cc5445be250a225c38f79354bc756a23e9021c6ff64",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "ed940b5d6bbfd8d5f96c04813ba0e7a81f31da73624b5cac74c035633c820f23",
+          "before_sha256": "8e02a133a746483b3d8cfd50d47e62a1874a189c5bcf539523606ea40dce2b56",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "8c51f8c443b1c0c6465078c63f704df92dcb6e0d6d7f3e001d4b73a04801d6b4",
+          "before_sha256": "ed940b5d6bbfd8d5f96c04813ba0e7a81f31da73624b5cac74c035633c820f23",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "19f9271596af6336cd6ae76f7c7518e3abd25d8c5b8d152ef442b276c39a04bb",
+          "before_sha256": "8c51f8c443b1c0c6465078c63f704df92dcb6e0d6d7f3e001d4b73a04801d6b4",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "5f7041560aaf62268331ed8696e74760afaa45f35c8b7eef0970a02ae548a87d",
+          "before_sha256": "19f9271596af6336cd6ae76f7c7518e3abd25d8c5b8d152ef442b276c39a04bb",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "1740abcfd77e80a354c0cb36688c501bac0c1faea2cd27269f978115829b14c5",
+          "before_sha256": "5f7041560aaf62268331ed8696e74760afaa45f35c8b7eef0970a02ae548a87d",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 4,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "0e8172eb50c3ff6f6b809f041ef6148cd9cc3b067d3a0d4ecdef78f878f76704",
+          "before_sha256": "1740abcfd77e80a354c0cb36688c501bac0c1faea2cd27269f978115829b14c5",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 12,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "0a395256558e720b676941adf9e1c1da28bc75480eba2a92c0703e3ecc07d970",
+          "before_sha256": "0e8172eb50c3ff6f6b809f041ef6148cd9cc3b067d3a0d4ecdef78f878f76704",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 11,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "930e9cad1c86c6ea3465b4267a9ed7ef34b99e71c7c983a93430b678bfd06757",
+          "before_sha256": "0a395256558e720b676941adf9e1c1da28bc75480eba2a92c0703e3ecc07d970",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "a66906681fb88727e5912df0374d8ab9b8f2be4bcba8131589a9956a531b07e1",
+          "before_sha256": "930e9cad1c86c6ea3465b4267a9ed7ef34b99e71c7c983a93430b678bfd06757",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "e3728d8d73233198179cc9e7a21609f850953b6d2ad7032b24a117f4fd4474d0",
+          "before_sha256": "a66906681fb88727e5912df0374d8ab9b8f2be4bcba8131589a9956a531b07e1",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "09056864b7abeb597aa00682fb132238e8d9d098acb5fca587938532ad988b2a",
+          "before_sha256": "e3728d8d73233198179cc9e7a21609f850953b6d2ad7032b24a117f4fd4474d0",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "eb930204929740b4c36b7825b74583ad3df762d803bb84e6ed9571a412216483",
+          "before_sha256": "09056864b7abeb597aa00682fb132238e8d9d098acb5fca587938532ad988b2a",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "ab2a8ae13e780af0cc1cb9e0eb856bf2b3769ec47da5f7dcfe77d96f1d280107",
+          "before_sha256": "eb930204929740b4c36b7825b74583ad3df762d803bb84e6ed9571a412216483",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 5,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "b4dd0e4c4bf8b291fa9186184da1eb3c07a99c27f6b00120331f74178a442bab",
+          "before_sha256": "ab2a8ae13e780af0cc1cb9e0eb856bf2b3769ec47da5f7dcfe77d96f1d280107",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 13,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "4c7bfa91f3b95e3ecdbc9e330adba0a1c51aca25ef8546961eab63fce408cfcb",
+          "before_sha256": "b4dd0e4c4bf8b291fa9186184da1eb3c07a99c27f6b00120331f74178a442bab",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 12,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "04e41cd419584cf76c682d729c16699c2ba64dcae2b18bb38651bc3f128d580e",
+          "before_sha256": "4c7bfa91f3b95e3ecdbc9e330adba0a1c51aca25ef8546961eab63fce408cfcb",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 11,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "dc9d670a7404189c44b553c936986a3462632b68a004d067bf396f742753517d",
+          "before_sha256": "04e41cd419584cf76c682d729c16699c2ba64dcae2b18bb38651bc3f128d580e",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "a59b6232f0bc10103a01dab0d28967c22b66194680f3e5d0d11e1535491db4a0",
+          "before_sha256": "dc9d670a7404189c44b553c936986a3462632b68a004d067bf396f742753517d",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "ea70eec07625a1f19dea17acfdfb2e06dff50a0fbc5795300de77f25c735d596",
+          "before_sha256": "a59b6232f0bc10103a01dab0d28967c22b66194680f3e5d0d11e1535491db4a0",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "990a5ac7b92d23dd0718f71a15d97b69d613237e0d2e40804b41836731a99daf",
+          "before_sha256": "ea70eec07625a1f19dea17acfdfb2e06dff50a0fbc5795300de77f25c735d596",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "153bb02437b7d60629ee66625bbc9a0198ab1c1a4820b4059023e842e102f143",
+          "before_sha256": "990a5ac7b92d23dd0718f71a15d97b69d613237e0d2e40804b41836731a99daf",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 6,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "5f024efbfb3be348ed41167aacc23022dc86fd64038173aa93efd2974240fd90",
+          "before_sha256": "153bb02437b7d60629ee66625bbc9a0198ab1c1a4820b4059023e842e102f143",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 14,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "8320860f385827484576d0246ecb191ead1862d4431f36fac894f445f44a3278",
+          "before_sha256": "5f024efbfb3be348ed41167aacc23022dc86fd64038173aa93efd2974240fd90",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 13,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "abb5980200d5c9f9f8d9359c136adfc4a005c04847a530b6e0e097e97bbf1cf3",
+          "before_sha256": "8320860f385827484576d0246ecb191ead1862d4431f36fac894f445f44a3278",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 12,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "4c3411705442e2ea14a0fb740aa62d68f4350e596d4f3beec9f1b30bc7a1b455",
+          "before_sha256": "abb5980200d5c9f9f8d9359c136adfc4a005c04847a530b6e0e097e97bbf1cf3",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 11,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "aa6f690bac70a354c6d52174bdb77a23762a071cc0e1c7c1ff3f593ca3f2f0e1",
+          "before_sha256": "4c3411705442e2ea14a0fb740aa62d68f4350e596d4f3beec9f1b30bc7a1b455",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 10,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "d7b12d2dd1e49193b69dd923e47f1547c12ca056f14acb5c4a905aa7d48735f6",
+          "before_sha256": "aa6f690bac70a354c6d52174bdb77a23762a071cc0e1c7c1ff3f593ca3f2f0e1",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 9,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "35aea091605ccc92be82bb95ca27ffcc363da5f9c7cf508d7a2933992dd03d82",
+          "before_sha256": "d7b12d2dd1e49193b69dd923e47f1547c12ca056f14acb5c4a905aa7d48735f6",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 8,
+          "total_product_checked": true
+        },
+        {
+          "after_sha256": "1540d2ab77b6759bd1ae558bc18c8503415f5d99975bd9332560c58ce4037921",
+          "before_sha256": "35aea091605ccc92be82bb95ca27ffcc363da5f9c7cf508d7a2933992dd03d82",
+          "kind": "forward_hurwitz",
+          "pair_product_checked": true,
+          "position": 7,
+          "total_product_checked": true
+        }
+      ],
+      "n": 1,
+      "scope": "independent replay audit; hashes are not a standalone state certificate"
+    }
+  ],
+  "source_words": {
+    "A": [
+      1,
+      5
+    ],
+    "B": [
+      2,
+      4
+    ],
+    "B0": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      -4,
+      -3,
+      -2,
+      -1
+    ],
+    "B1": [
+      1,
+      1,
+      2,
+      3,
+      4,
+      -3,
+      -2,
+      -1,
+      -1
+    ],
+    "B2": [
+      2,
+      1,
+      1,
+      2,
+      3,
+      -2,
+      -1,
+      -1,
+      -2
+    ],
+    "C": [
+      3
+    ],
+    "D": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "F": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      -4,
+      -3,
+      -2,
+      -1,
+      1,
+      1,
+      2,
+      3,
+      4,
+      -3,
+      -2,
+      -1,
+      -1,
+      2,
+      1,
+      1,
+      2,
+      3,
+      -2,
+      -1,
+      -1,
+      -2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      3,
+      4,
+      5,
+      -4,
+      -3,
+      -2,
+      -1,
+      1,
+      1,
+      2,
+      3,
+      4,
+      -3,
+      -2,
+      -1,
+      -1,
+      2,
+      1,
+      1,
+      2,
+      3,
+      -2,
+      -1,
+      -1,
+      -2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1
+    ],
+    "J": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      -4,
+      -3,
+      -2,
+      -1,
+      1,
+      1,
+      2,
+      3,
+      4,
+      -3,
+      -2,
+      -1,
+      -1,
+      2,
+      1,
+      1,
+      2,
+      3,
+      -2,
+      -1,
+      -1,
+      -2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1
+    ],
+    "c": [
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1
+    ],
+    "d": [
+      4,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+      3
+    ]
+  },
+  "splitting_profiles": {
+    "c": [
+      0,
+      0
+    ],
+    "d": [
+      1,
+      1
+    ]
+  }
+}

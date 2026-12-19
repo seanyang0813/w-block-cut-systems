@@ -1,4 +1,4 @@
-"""Exact certificate tooling for the Baykur--Korkmaz W-block package."""
+"""Exact certificate tooling for Huang's genus-2 factorizations."""
 
 from .certificate import (
     CertificateBuilder,
@@ -24,3 +24,4 @@ __all__ = [
     "render_markdown",
     "replay_certificate",
 ]
+

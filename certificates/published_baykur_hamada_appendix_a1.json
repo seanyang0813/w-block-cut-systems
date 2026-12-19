@@ -1,0 +1,672 @@
+{
+  "final": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      8
+    ],
+    [
+      -8,
+      7,
+      8
+    ],
+    [
+      -8,
+      -7,
+      6,
+      7,
+      8
+    ],
+    [
+      -8,
+      -7,
+      -6,
+      5,
+      6,
+      7,
+      8
+    ]
+  ],
+  "group": {
+    "equality": "literal equality of unique reduced normal forms",
+    "generators": [
+      "B_0,1",
+      "B_1,1",
+      "B_2,1",
+      "C_1",
+      "B_0,2",
+      "B_1,2",
+      "B_2,2",
+      "C_2"
+    ],
+    "kind": "exact_free_group",
+    "normal_form": "freely reduced signed generator word",
+    "presentation": "free group on the eight factors in Baykur-Hamada equation (27)",
+    "rank": 8
+  },
+  "identity_claim": false,
+  "initial": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      8
+    ]
+  ],
+  "metadata": {
+    "claim_status": "exact_external",
+    "indices": "zero-based",
+    "positions": [
+      4,
+      5,
+      6,
+      4,
+      5,
+      4
+    ],
+    "scope": "the three displayed algebraic arrows before the disjointness and boundary-slide identifications",
+    "source": {
+      "doi": "10.4171/JEMS/1326",
+      "downloaded_pdf_sha256": "a9298a9c7dd4f76bb4c1771fc00e82b0e73f7af47ceccee2ec4959c18434ad6a",
+      "journal": "Journal of the European Mathematical Society 26 (2024), 2837-2895",
+      "paper": "R. Inanc Baykur and Noriyuki Hamada, Lefschetz fibrations with arbitrary signature",
+      "textual_inputs": [
+        "Appendix A.1, equation (27) and its three displayed Hurwitz arrows",
+        "Appendix A.2, equation (28) and its three displayed Hurwitz arrows"
+      ],
+      "url": "https://ems.press/content/serial-article-files/47810"
+    },
+    "source_labels": [
+      "B_0,1",
+      "B_1,1",
+      "B_2,1",
+      "C_1",
+      "B_0,2",
+      "B_1,2",
+      "B_2,2",
+      "C_2"
+    ],
+    "target_labels": [
+      "B_0,1",
+      "B_1,1",
+      "B_2,1",
+      "C_1",
+      "C_2",
+      "B'_2,2",
+      "B'_1,2",
+      "B'_0,2"
+    ]
+  },
+  "schema": "huang-hurwitz/factorization-certificate/v1",
+  "steps": [
+    {
+      "after": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ],
+        [
+          -6,
+          5,
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "before": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "index": 4,
+      "invariant": "equal_product",
+      "kind": "inverse_hurwitz",
+      "product_after": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "product_before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "verified": true
+    },
+    {
+      "after": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          -7,
+          -6,
+          5,
+          6,
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "before": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ],
+        [
+          -6,
+          5,
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "index": 5,
+      "invariant": "equal_product",
+      "kind": "inverse_hurwitz",
+      "product_after": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "product_before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "verified": true
+    },
+    {
+      "after": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          -8,
+          -7,
+          -6,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "before": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          -7,
+          -6,
+          5,
+          6,
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "index": 6,
+      "invariant": "equal_product",
+      "kind": "inverse_hurwitz",
+      "product_after": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "product_before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "verified": true
+    },
+    {
+      "after": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          -7,
+          6,
+          7
+        ],
+        [
+          8
+        ],
+        [
+          -8,
+          -7,
+          -6,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "before": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          -8,
+          -7,
+          -6,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "index": 4,
+      "invariant": "equal_product",
+      "kind": "inverse_hurwitz",
+      "product_after": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "product_before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "verified": true
+    },
+    {
+      "after": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          -8,
+          -7,
+          6,
+          7,
+          8
+        ],
+        [
+          -8,
+          -7,
+          -6,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "before": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          -7,
+          6,
+          7
+        ],
+        [
+          8
+        ],
+        [
+          -8,
+          -7,
+          -6,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "index": 5,
+      "invariant": "equal_product",
+      "kind": "inverse_hurwitz",
+      "product_after": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "product_before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "verified": true
+    },
+    {
+      "after": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          8
+        ],
+        [
+          -8,
+          7,
+          8
+        ],
+        [
+          -8,
+          -7,
+          6,
+          7,
+          8
+        ],
+        [
+          -8,
+          -7,
+          -6,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "before": [
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          -8,
+          -7,
+          6,
+          7,
+          8
+        ],
+        [
+          -8,
+          -7,
+          -6,
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "index": 4,
+      "invariant": "equal_product",
+      "kind": "inverse_hurwitz",
+      "product_after": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "product_before": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "verified": true
+    }
+  ],
+  "title": "Baykur-Hamada Appendix A.1 positional Hurwitz replay"
+}

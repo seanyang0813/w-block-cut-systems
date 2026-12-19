@@ -1,0 +1,31 @@
+{
+  "negative_controls_passed": 11,
+  "rank_inverse_or_normal_form_solver_called": false,
+  "results": [
+    {
+      "d1_rank": 8,
+      "d2_rank": 28,
+      "full_integer_rank_factorization_checked": true,
+      "image_d1_equals_augmentation_kernel": true,
+      "image_d2_equals_kernel_d1": true,
+      "integral_image_d2_primitive": true,
+      "kernel_d2_rank": 125,
+      "native_deck_labels_checked": 9,
+      "parameter": 0
+    },
+    {
+      "d1_rank": 8,
+      "d2_rank": 28,
+      "full_integer_rank_factorization_checked": true,
+      "image_d1_equals_augmentation_kernel": true,
+      "image_d2_equals_kernel_d1": true,
+      "integral_image_d2_primitive": true,
+      "kernel_d2_rank": 125,
+      "native_deck_labels_checked": 9,
+      "parameter": -3
+    }
+  ],
+  "schema": "matsumoto-integral-cellular-head-replay/v1",
+  "scope": "encoded integral heads only; Tate/Kunneth and geometric interpretations are ordinary arguments",
+  "valid_reordered_minors_accepted": true
+}

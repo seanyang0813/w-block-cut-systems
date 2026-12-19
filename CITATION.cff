@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this verification package, please cite the repository and the primary sources listed in the README."
-title: "Baykur--Korkmaz W-block products and embedded cut systems"
+title: "W-Block Cut Systems and Genus-2 Lefschetz Fibration Verification"
 type: software
 authors:
   - family-names: Yang
     given-names: Sean
 repository-code: "https://github.com/seanyang0813/w-block-cut-systems"
 license: MIT
-version: 1.0.0
-date-released: 2026-08-29
+version: 1.1.0
+date-released: 2026-12-19

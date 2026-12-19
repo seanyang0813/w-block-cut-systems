@@ -1,0 +1,29 @@
+{
+  "conventions": {
+    "conjugation": "c*x*c^-1",
+    "cyclic": "left rotation",
+    "factor_order": "left-to-right",
+    "hurwitz_indices": "zero-based"
+  },
+  "expected": [
+    [1],
+    [2],
+    [-2, -1]
+  ],
+  "generators": ["a", "b"],
+  "group": "free_group",
+  "operations": [
+    {"index": 0, "kind": "forward_hurwitz"},
+    {"index": 0, "kind": "inverse_hurwitz"},
+    {"conjugator": [1], "kind": "global_conjugation"},
+    {"conjugator": [-1], "kind": "global_conjugation"},
+    {"amount": 1, "kind": "cyclic_permutation"},
+    {"amount": 2, "kind": "cyclic_permutation"}
+  ],
+  "schema": "huang-hurwitz/lean-certificate/v1",
+  "start": [
+    [1],
+    [2],
+    [-2, -1]
+  ]
+}

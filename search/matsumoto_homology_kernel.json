@@ -1,0 +1,1312 @@
+{
+  "D4_root_cancellation": {
+    "all_roots_orthogonal_to_Sigma": true,
+    "all_roots_square_minus_two": true,
+    "element_order_distribution": {
+      "1": 1,
+      "2": 43,
+      "3": 32,
+      "4": 84,
+      "6": 32
+    },
+    "exponent": 12,
+    "generated_group_order": 192,
+    "geometric_input": "tube oppositely signed intersections of E_i, -E_j, and, for alpha_4, B, -E_1, -E_2 along disjoint arcs in Sigma; this gives embedded square-minus-two spheres disjoint from Sigma",
+    "improvement_over_exponent_12": "a hypothetical extension of d^m reduces directly to a homology-trivial extension of the same d^m, not merely to an extension of d^(12m)",
+    "ordered_basis": [
+      "A",
+      "B",
+      "E_1",
+      "E_2",
+      "E_3",
+      "E_4"
+    ],
+    "pair_consequence": "sphere twists about these disjoint-from-Sigma roots fix a neighborhood of Sigma and realize the four generating reflections; every allowed W(D_4) action can therefore be cancelled without changing the surface restriction",
+    "reflection_matrices": [
+      [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    ],
+    "root_gram_matrix": [
+      [
+        -2,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        -2,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        -2,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        -2
+      ]
+    ],
+    "roots": {
+      "alpha_1=E_1-E_2": [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      "alpha_2=E_2-E_3": [
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0
+      ],
+      "alpha_3=E_3-E_4": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "alpha_4=B-E_1-E_2": [
+        0,
+        1,
+        -1,
+        -1,
+        0,
+        0
+      ]
+    }
+  },
+  "absolute_kernel_decomposition": {
+    "H2_trivial_pi1_trivial_factors": [
+      "Gamma_square(Y)",
+      "H^1(T^2;Z_2)=(Z/2)^2 secondary rotations",
+      "H_1(T^2;Z)^4/diagonal=Z^6 blow-up point shifts"
+    ],
+    "source": "Shevchishin, arXiv:0904.0283, Theorems 1 and 3",
+    "why_pi1_is_trivial_for_d_power": "H_1(Sigma)->H_1(Y)=Z^2 is onto and d is Torelli; the peripheral quotient calculation also checks i_* d_*=i_*"
+  },
+  "barbell_blowup_negative_control": {
+    "exceptional_sphere_indeterminacy": {
+      "Dax_consequence": "d_3([E,gE]) kills the symmetric barbell term +/-([g]+[g^-1])",
+      "root": "E with E.E=-1",
+      "sesquilinear_pairing": "lambda(E,gE)+lambda(gE,E)=-(g^-1+g), up to the global sign convention"
+    },
+    "literal_K_subset_R": false,
+    "literal_K_subset_R_determined": true,
+    "minimal_ruled_detector": {
+      "barbell_Dax_value": "+/-([g]+[g^-1])",
+      "nonzero_before_blowup": true
+    },
+    "negative_control": "the minimal ruled Dax obstruction cannot certify that the lifted barbell remains nontrivial after even one blow-up",
+    "not_a_conclusion": "vanishing of this Dax class does not imply that the lifted barbell is isotopic to the identity",
+    "source": "Lin--Wu--Xie--Zhang, arXiv:2501.16083v5, the self-referential barbell and Dax constructions"
+  },
+  "claim_status": "exact_external",
+  "classification": "PROVED_E_EQUALS_Z",
+  "dax_normalized_residual": {
+    "blowup_transfer": "Shevchishin's natural bijection of cohomologous-form components transports the minimal Dax coordinate; lifted relative barbells commute with transfer because they are identity near the blow-up balls",
+    "coordinate_choices": [
+      "base symplectic form omega_0",
+      "standard torus section T_0",
+      "the displayed four-point blow-down"
+    ],
+    "coordinate_is_canonical": false,
+    "minimal_homomorphism": "Psi_0:Gamma_bullet(S^2 x T^2)->Z[C]^sigma, [f]|->Dax(T_0,f(T_0))",
+    "normalization": "compose any homology-trivial d^m extension with boundary-trivial relative barbells to make its minimal Dax coordinate zero without changing m",
+    "not_proved": "injectivity of the Dax coordinate or triviality of its zero fiber",
+    "reason": "the relative self-referential barbells have secondary class zero and map to the symmetric basis elements +/-([g]+[g^-1])",
+    "remaining_target": "a non-base, minimal-Dax-zero form component in the pair stabilizer",
+    "restriction_to_Gamma_square_surjective": true,
+    "section_stabilizer_screen": {
+      "bisection_not_a_dual": "the punctured Matsumoto bisection is genus-positive and meets a ruling disk twice, not once",
+      "boundary_dual_obstruction": "the boundary T^3 has no embedded 2-sphere geometrically dual to the essential meridian, so the disk light-bulb hypothesis used by the common-dual theorem is absent",
+      "claim_boundary": "this closes the proposed proof route; it neither proves knotted disks exist nor proves E={0}",
+      "complement_after_section_straightening": "T^2 x D^2",
+      "conditional_converse": "Psi_0(f)=0 gives a section-preserving representative when T_0 and f(T_0) agree near and are geometrically dual to the same fixed ruling sphere S_0",
+      "dual_straightening_status": "stopped_at_uncontrolled_meridional_disk_isotopy",
+      "missing_hypothesis_for_general_f": "the evident dual of f(T_0) is f(S_0), not the fixed sphere S_0",
+      "proved_inclusion": "Gamma_square intersect image(pi_0 Diff(X_0,T_0)) is contained in ker(Psi_0)",
+      "punctured_problem": "after the favorable normalization near T_0, a ruling sphere punctures to a meridional disk in T^2 x D^2; the required relative sphere straightening contains a rel-boundary isotopy problem for such disks"
+    },
+    "source": "Lin--Wu--Xie--Zhang, arXiv:2501.16083v5, the surjective minimal ruled mapping-class Dax homomorphism",
+    "sufficient_for_E_zero": "the zero fiber of the minimal Dax component coordinate contains only the base component"
+  },
+  "evidence_boundary": {
+    "classification": "literal ruling containment is false; a different, explicitly section-completed Niu barbell is ruling-changing and proves the full extension subgroup E=Z",
+    "not_proved": [
+      "a classification of the full homology-trivial pair mapping class group",
+      "relative straightening of arbitrary moving dual spheres; the negative route still stops at uncontrolled meridional-disk knotting",
+      "a symplectic or standard-ruling-preserving representative of the extension (both are excluded)"
+    ],
+    "proved": [
+      "direct boundary-neutral cancellation of the W(D_4) homology action",
+      "reduction of the remaining absolute class to Gamma_square using ruling-preserving identity-restriction factors",
+      "the exact stabilizer/motion formulation of the relative obstruction",
+      "the exceptional-sphere d_3 relation showing why the minimal ruled Dax barbell detector does not survive the Matsumoto blow-ups",
+      "an infinite family of non-ruling homology-trivial pair maps, detected after blow-up by symplectic-form components, all with identity framed boundary restriction",
+      "the symplectic pair centralizer obstruction and its absolute-form-component consequence",
+      "normalization of every residual component to the minimal-Dax-zero fiber using boundary-trivial relative barbells",
+      "the common-dual conditional converse for Dax-zero sections, with the moving-dual gap left explicit",
+      "the common-dual negative route stops at an uncontrolled rel-boundary meridional-disk isotopy problem in T^2 x D^2",
+      "the square-zero exterior-cuff homological localization and the two-unit Niu framing gap",
+      "the homological failure of the naive one-ruling-tube correction",
+      "the transported B_0 pair bounds the planar delta_1,delta_2 side and its matching sphere meets exactly E_1,E_2",
+      "section completion changes each hemisphere relative framing from -1 to zero",
+      "the adapted Niu barbell gives a pair diffeomorphism restricting to d times an extendible B_0 power, hence E=Z"
+    ]
+  },
+  "niu_positive_branch": {
+    "exterior_square_zero_localization": {
+      "Sigma_pairing_after_square_zero": "2b",
+      "conclusion": "every square-zero sphere disjoint from Sigma is nullhomologous",
+      "scope": "rules out an essential ruling-fiber cuff entirely in the exterior; it does not obstruct a clean-intersection central-slice cuff",
+      "spherical_class_form": "b B + sum_i c_i E_i",
+      "square": "-sum_i c_i^2"
+    },
+    "fixed_handlebody_isotropic_obstruction": {
+      "claim_status": "formal",
+      "conclusion": "a primitive one-matching-pair B_0 cuff cannot be produced by the fixed common-whisker thimble-chain operations",
+      "kernel_form_nullity": 2,
+      "kernel_form_rank": 4,
+      "parity_consequence": "every exactly equivariantly square-zero closed-kernel chain has even augmentation on its B_0_difference coefficient",
+      "scope": "does not rule out a changed handlebody, a new canceling handle pair, or other embedded cuff geometry",
+      "source_artifact": "search/matsumoto_total_space.json, relation_module_screen.framed_annulus_extension_screen.closed_kernel_isotropic_screen",
+      "unitary_signature": "four negative and two zero"
+    },
+    "framing_gap": {
+      "required_correction": "two units relative to the standard matching-sphere framing",
+      "required_cuff_square": 0,
+      "standard_matching_sphere_square": -2,
+      "standard_thimble_relative_framing": -1
+    },
+    "local_boundary_action": "a correctly framed thickened model gives t_delta^(+/-1) t_B0^q with q in {-2,0,2}",
+    "naive_ruling_tube_screen": {
+      "claim_status": "exact homology obstruction",
+      "conclusion": "tubing one B_0 matching sphere to a ruling sphere cannot erase its exceptional coefficients or yield a square-zero spherical class",
+      "matching_sphere_class": "a square -2 spherical root orthogonal to Sigma, hence +/-(E_i-E_j) or +/-(B-E_i-E_j)",
+      "ruling_pairing": "every such root has algebraic intersection zero with B",
+      "scope": "this rules out the one-tube proposal, not a construction using the exceptional section spheres themselves"
+    },
+    "realized_consequence": "the section-completed embedding gives d and E=Z",
+    "section_completed_barbell": {
+      "adapted_barbell_lemma": "relative-zero cap framings extend across both hemispheres the normal to B_0 inside Sigma, viewed along B_0 as a normal field to the matching disks; opposite push-offs give two framed cuffs with equators B_0^+ and B_0^- in Sigma, a bar in P gives the standard thickened barbell, and the two extra points per cuff are placed in open cuff neighborhoods made pointwise fixed by relative straightening",
+      "claim_status": "exact_external geometric theorem",
+      "class_calculation": "for either possible root type, add each incident section with coefficient equal to the signed intersection: B-E_i-E_j completes to B and E_i-E_j completes to 0; in both cases (-2)+(-1)+(-1)+2+2=0",
+      "computational_scope": "the machine checks the capping distinction and algebraic inputs; matching-sphere resolution and barbell-neighbourhood arguments are conventional differential topology",
+      "conclusion": "the implanted pair diffeomorphism restricts to t_delta^(+/-1) times an extendible B_0 power; therefore d extends and E=Z",
+      "exhaustive_root_completion_screen": {
+        "all_have_exactly_two_unit_section_pairings": true,
+        "all_signed_section_completions_square_zero": true,
+        "exhaustiveness_reason": "square -2 forces exactly two exceptional coefficients to be +/-1, and Sigma-orthogonality determines b",
+        "ordered_basis": [
+          "A",
+          "B",
+          "E_1",
+          "E_2",
+          "E_3",
+          "E_4"
+        ],
+        "records": [
+          {
+            "completed_class": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              -1,
+              0,
+              0,
+              1,
+              1
+            ],
+            "section_pairings": [
+              0,
+              0,
+              -1,
+              -1
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              -1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "section_pairings": [
+              0,
+              -1,
+              0,
+              -1
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              -1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "section_pairings": [
+              0,
+              -1,
+              -1,
+              0
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              -1,
+              1,
+              0,
+              0,
+              1
+            ],
+            "section_pairings": [
+              -1,
+              0,
+              0,
+              -1
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              -1,
+              1,
+              0,
+              1,
+              0
+            ],
+            "section_pairings": [
+              -1,
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              -1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              -1,
+              1,
+              1,
+              0,
+              0
+            ],
+            "section_pairings": [
+              -1,
+              -1,
+              0,
+              0
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              0,
+              -1,
+              0,
+              0,
+              1
+            ],
+            "section_pairings": [
+              1,
+              0,
+              0,
+              -1
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              0,
+              -1,
+              0,
+              1,
+              0
+            ],
+            "section_pairings": [
+              1,
+              0,
+              -1,
+              0
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              0,
+              -1,
+              1,
+              0,
+              0
+            ],
+            "section_pairings": [
+              1,
+              -1,
+              0,
+              0
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              0,
+              0,
+              -1,
+              0,
+              1
+            ],
+            "section_pairings": [
+              0,
+              1,
+              0,
+              -1
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              0,
+              0,
+              -1,
+              1,
+              0
+            ],
+            "section_pairings": [
+              0,
+              1,
+              -1,
+              0
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              0,
+              0,
+              0,
+              -1,
+              1
+            ],
+            "section_pairings": [
+              0,
+              0,
+              1,
+              -1
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              -1
+            ],
+            "section_pairings": [
+              0,
+              0,
+              -1,
+              1
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              0,
+              0,
+              1,
+              -1,
+              0
+            ],
+            "section_pairings": [
+              0,
+              -1,
+              1,
+              0
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              -1
+            ],
+            "section_pairings": [
+              0,
+              -1,
+              0,
+              1
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              0,
+              1,
+              -1,
+              0,
+              0
+            ],
+            "section_pairings": [
+              -1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              0,
+              1,
+              0,
+              -1,
+              0
+            ],
+            "section_pairings": [
+              -1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              -1
+            ],
+            "section_pairings": [
+              -1,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              1,
+              -1,
+              -1,
+              0,
+              0
+            ],
+            "section_pairings": [
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              1,
+              -1,
+              0,
+              -1,
+              0
+            ],
+            "section_pairings": [
+              1,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              1,
+              -1,
+              0,
+              0,
+              -1
+            ],
+            "section_pairings": [
+              1,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              1,
+              0,
+              -1,
+              -1,
+              0
+            ],
+            "section_pairings": [
+              0,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              1,
+              0,
+              -1,
+              0,
+              -1
+            ],
+            "section_pairings": [
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "completed_class": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "completed_square": 0,
+            "root": [
+              0,
+              1,
+              0,
+              0,
+              -1,
+              -1
+            ],
+            "section_pairings": [
+              0,
+              0,
+              1,
+              1
+            ]
+          }
+        ],
+        "root_count": 24,
+        "root_types": [
+          "+/-(E_i-E_j)",
+          "+/-(B-E_i-E_j)"
+        ]
+      },
+      "matching_sphere": {
+        "reason": "the annular matching isotopy crosses exactly the two cap centres in the planar component",
+        "section_geometric_intersections": {
+          "E_1": 1,
+          "E_2": 1,
+          "E_3": 0,
+          "E_4": 0
+        },
+        "square": -2
+      },
+      "proved_mechanism": "the transported matching sphere meets E_1 and E_2 once; resolving one section into each matching hemisphere changes both relative framings from -1 to zero while leaving the B_0 equator untouched",
+      "relative_framing": {
+        "completed_hemisphere_relative_framings": [
+          0,
+          0
+        ],
+        "completed_sphere_square": 0,
+        "incident_section_squares": [
+          -1,
+          -1
+        ],
+        "matching_hemisphere_relative_framings": [
+          -1,
+          -1
+        ],
+        "oriented_resolution_cross_terms": [
+          2,
+          2
+        ]
+      },
+      "source_correction": "the raw B_0,1/B_0,2 pair and Hamada's omitted i=0 homology formula are not used; the proof uses the published Hurwitz-transported B_0,1/B'_0,2 pair",
+      "source_factorization": "t_delta1 t_delta2 t_delta3 t_delta4 = t_B0,1 t_B1,1 t_B2,1 t_C1 t_B0,2 t_B1,2 t_B2,2 t_C2",
+      "source_lift": "Hamada type IIA in Mod(Sigma_2^4), with four disjoint square-minus-one sections",
+      "surface_restriction": "t_delta t_B0^-2",
+      "transported_matching_pair": {
+        "boundary_coordinate_order": [
+          "delta_1",
+          "delta_2",
+          "delta_3"
+        ],
+        "boundary_homology_difference_F2": [
+          1,
+          1,
+          0
+        ],
+        "candidate_two_boundary_subsets": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "complementary_component": "Sigma_1^4 containing delta_3 and delta_4",
+        "equal_after_all_four_caps": true,
+        "equal_after_capping_delta_3_delta_4": false,
+        "formula": "B'_0,2=t_C2^-1 t_B2,2^-1 t_B1,2^-1(B_0,2)",
+        "partial_cap_conjugator_K": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          -3,
+          -2,
+          -1,
+          -1,
+          2,
+          1,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "partial_cap_group": "B_6 ~= SMod(Sigma_2^2)",
+        "partial_cap_transported_twist": [
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          -1,
+          -2,
+          1,
+          1,
+          2,
+          3,
+          -4,
+          -3,
+          -2,
+          -1,
+          2,
+          3,
+          4,
+          5,
+          -4,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          -3,
+          -2,
+          -1,
+          -1,
+          2,
+          1,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ],
+        "planar_component": "Sigma_0^4 with boundary B_0,1, B'_0,2, delta_1, delta_2",
+        "published_disjointness": "B_0,1 is disjoint from B'_0,2",
+        "selected_planar_subset": [
+          1,
+          2
+        ]
+      },
+      "verified_source_fact": "the type-IIA lift gives four disjoint square -1 sections; Baykur--Hamada's transported B'_0,2 is disjoint from B_0,1"
+    },
+    "surface_input": "i(B_0,delta)=0 and cutting the punctured-torus side of delta along B_0 gives a pair of pants with boundary delta, B_0^+, B_0^-"
+  },
+  "problem": {
+    "closed_pair": "(Y,Sigma), Y=(S^2 x T^2)#4 CPbar^2",
+    "exterior": "M=Y\\int(nu(Sigma)), boundary=Sigma x S^1 after a framing",
+    "full_E_determined": true,
+    "proved_extension_subgroup": "E=Z",
+    "target": "E={m in Z : d^m is the surface restriction of an oriented pair diffeomorphism}"
+  },
+  "relative_barbell_kernel": {
+    "blowup_detector": "Shevchishin's natural identification of components of cohomologous symplectic-form spaces under blow-up keeps omega and (tilde beta_g^n)^*omega in distinct components",
+    "conclusion": "literal K subset R is false",
+    "construction": "implant a self-referential barbell on S^2 x T^2 with its two bisection intersections placed in the inactive polar caps of Niu's level-preserving first cuff and the bar attachment in its active equatorial disk; choose the bar, second cuff, and four blow-up balls outside the trace and apply relative isotopy extension",
+    "extension_consequence": "the displayed non-ruling subgroup lies in ker(res_Sigma), so it realizes no nonzero d power",
+    "minimal_detector": "Dax(T_0,beta_g^n(T_0))=+/-n([g]+[g^-1]) for n nonzero",
+    "pair_properties": {
+      "H2_action": "identity",
+      "fixes_neighborhood_of_Sigma": true,
+      "framed_boundary_restriction": "identity",
+      "pairwise_nonisotopic_for_distinct_n": true,
+      "ruling_preserving_representative_for_nonzero_n": false
+    },
+    "relative_support_source": "Niu, Proposition 2.6: the thickened model is t- and y-level preserving and becomes trivial as either level approaches +/-1",
+    "residual_quotient": "the normal subgroup B_Sigma generated by these relative barbells is contained in ker(res_Sigma) and can be quotiented out without changing E",
+    "ruling_class_gate": {
+      "blowup_source": "Shevchishin Theorem 3(ii),(iii), providing symplectic representatives for secondary rotations and marked-base motions; H_2-triviality removes the Weyl factor",
+      "minimal_source": "Lin--Wu, arXiv:2507.14636, proposition that the images of fiber-preserving and symplectic mapping classes agree",
+      "statement": "every homology-trivial mapping class with a standard singular-ruling-preserving representative has an omega-symplectic representative"
+    },
+    "secondary_class": {
+      "absolute_subgroup": "Gamma_square(Y)",
+      "reason": "H_1 classes have loop representatives disjoint from the cuff-and-bar support; over their mapping-torus tori the tangent bundle is the product bundle",
+      "value": "zero"
+    }
+  },
+  "relative_exact_reduction": {
+    "definition": "Gamma_square^Sigma is the inverse image in pi_0 Diff^+(Y,Sigma) of the absolute black-box subgroup Gamma_square(Y)",
+    "does_not_claim_the_sequence_splits": true,
+    "exact_criterion": "E=<d> intersection res(Gamma_square^Sigma), with exponents identified by d^m",
+    "surface_motion_sequence": [
+      "pi_1 Diff^+(Y)",
+      "pi_1 Orbit(Sigma)",
+      "pi_0 Diff^+(Y,Sigma)",
+      "pi_0 Diff^+(Y)"
+    ],
+    "two_residual_sources": [
+      "the stabilizer of the embedding-isotopy class of Sigma inside Gamma_square(Y)",
+      "the surface-pushing image of loops in the unparametrized embedding orbit of Sigma"
+    ]
+  },
+  "relative_form_obstruction": {
+    "logic": "inside one absolute component, cohomologous endpoint forms nondegenerate on Sigma can be joined through such forms; relative Moser would then give a pair-isotopic symplectic representative with the same restriction, contradicting the centralizer gate",
+    "remaining_unknown": "whether the actual Matsumoto bisection meets more than one Gamma_square component of the cohomologous symplectic-form space",
+    "source": "McDuff--Opshtein, arXiv:1309.6425, relative symplectic-cone path-connectivity and deformation-to-isotopy theorems",
+    "statement": "if Phi restricts to d^m with m nonzero, then omega and Phi^*omega lie in distinct path components of the absolute space of cohomologous symplectic forms, and hence also in distinct relative components for the fixed Sigma"
+  },
+  "ruling_preserving_pair_factors": {
+    "consequence": "after composition with ruling-preserving pair maps having trivial surface restriction, the absolute class of every homology-trivial d^m-extension lies in Gamma_square(Y)",
+    "point_shifts": {
+      "construction": "move each blow-up value around a chosen base loop; add a zero-homology branch meridian when needed so the strand lifts closed to the bisection, lift the base isotopy fiberwise, and blow up equivariantly",
+      "rank": 6,
+      "ruling_preserving": true,
+      "surface_restriction": "identity in the unmarked Mod(Sigma)"
+    },
+    "secondary_rotations": {
+      "construction": "over base loops avoiding the two branch values, rotate each S^2 fiber once about the axis through the two bisection points; this represents pi_1(SO(3))=Z/2",
+      "group": "H^1(T^2;Z_2)=(Z/2)^2",
+      "ruling_preserving": true,
+      "surface_restriction": "identity (the bisection points are fixed)"
+    }
+  },
+  "schema": "huang-hurwitz/matsumoto-homology-kernel/v2",
+  "source_locks": [
+    {
+      "sha256": "0a4a698c4a1704fd4a8545c246bbd798e4c1ab94726841ed426a36600280fe81",
+      "source": "Shevchishin, Secondary Stiefel-Whitney class and diffeomorphisms",
+      "url": "https://arxiv.org/abs/0904.0283"
+    },
+    {
+      "sha256": "daa22ae346413251474a7f5e53b0fc44e33c8fa3a810c10b4c320b010d23c411",
+      "source": "Lin--Wu, Infinite connected components of symplectic forms on ruled surfaces",
+      "url": "https://arxiv.org/abs/2507.14636"
+    },
+    {
+      "sha256": "4a7ceb5dd705b45888fbe5e35c60d573058a18830a1f5a3da489ca547f512721",
+      "source": "Lin--Wu--Xie--Zhang, Dax invariants, light bulbs, and isotopies of symplectic structures",
+      "url": "https://arxiv.org/abs/2501.16083v5"
+    },
+    {
+      "sha256": "4c110a45a10924cddc5293c00e96435e38f875e6ae65360a0eb16588623f9aee",
+      "source": "McDuff--Opshtein, Nongeneric J-holomorphic curves and singular inflation",
+      "url": "https://arxiv.org/abs/1309.6425"
+    },
+    {
+      "sha256": "ffcc472b98dc3db36728131cfcc20f482afddbad73127c3d5e4fc8ae1f1fbf54",
+      "source": "Niu, Mapping class groups of 4-manifolds via barbell diffeomorphisms",
+      "url": "https://theses.gla.ac.uk/84779/"
+    },
+    {
+      "sha256": "b08d817c59108a4115f7394bb0f8e4312bf7f4e1ededa0c6982e03ebc35029e9",
+      "source": "Hamada, Sections of the Matsumoto-Cadavid-Korkmaz Lefschetz fibration",
+      "url": "https://arxiv.org/abs/1610.08458"
+    },
+    {
+      "sha256": "c2486471bab9d277eb65bb77a5834ba2859714bde73040fad419cb1433a9f017",
+      "source": "Baykur, Small symplectic Calabi-Yau surfaces and exotic 4-manifolds via genus-3 pencils",
+      "url": "https://arxiv.org/abs/1511.05951"
+    },
+    {
+      "sha256": "5e4ba3f535b291363c9f881fa10fb5efa7794318083d640a77ab0b8a7eaafcd4",
+      "source": "Baykur--Hamada, Lefschetz fibrations with arbitrary signature",
+      "url": "https://arxiv.org/abs/2010.11916"
+    },
+    {
+      "sha256": "f69f79d77332286cdf9f9087b6e873cbeaf2ce13808d5726e60d47bc533f3109",
+      "source": "Hamada--Hayano, Topology of holomorphic Lefschetz pencils on the four-torus",
+      "url": "https://doi.org/10.2140/agt.2018.18.1515"
+    },
+    {
+      "sha256": "cb576316cae571a2778d68379d067ed59b3d1ef782905919a01c53ab319321f2",
+      "source": "Lee--Servan, Infinitely many Lefschetz pencils on ruled surfaces",
+      "url": "https://arxiv.org/abs/2602.10051"
+    }
+  ],
+  "symplectic_centralizer_gate": {
+    "conclusion": "no nonzero d^m has a symplectic pair extension",
+    "proved_statement": "the restriction of every pair symplectomorphism of (Y,omega,Sigma) centralizes the elliptic deck involution J",
+    "reason": "Sigma-adapted tame almost-complex structures are connected; the unique J-holomorphic singular ruling in class B varies in families, so its induced double-cover deck mapping class is constant and natural under pair symplectomorphisms",
+    "target_test": "i(delta,J(delta))=2, hence d^m does not centralize J for m nonzero"
+  }
+}

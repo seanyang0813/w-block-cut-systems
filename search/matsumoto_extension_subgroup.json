@@ -1,0 +1,790 @@
+{
+  "barbell_extension": {
+    "B_0_quotient_arc_coordinates_SB6": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "adapted_barbell_lemma": "relative-zero cap framings extend across both hemispheres the normal to B_0 inside Sigma, viewed along B_0 as a normal field to the matching disks; opposite push-offs give two framed cuffs with equators B_0^+ and B_0^- in Sigma, a bar in P gives the standard thickened barbell, and the two extra points per cuff are placed in open cuff neighborhoods made pointwise fixed by relative straightening",
+    "central_slice_exponent_order": [
+      "delta",
+      "B_0^+",
+      "B_0^-"
+    ],
+    "central_slice_twist_exponents": [
+      1,
+      -1,
+      -1
+    ],
+    "computational_scope": "the machine checks the capping distinction and algebraic inputs; matching-sphere resolution and barbell-neighbourhood arguments are conventional differential topology",
+    "conclusion": "compose with two product-framed B_0 monodromy extensions; the chosen bar orientation gives restriction t_delta=d, hence E=Z",
+    "d_support_coordinates_SB6": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "final_surface_restriction": "t_delta=d",
+    "final_twist_exponents": [
+      1,
+      0,
+      0
+    ],
+    "framed_gluing_check": {
+      "all_integers_proof": "(0,-1) composed with (n,+1) equals (n,-1) symbolically for arbitrary n",
+      "convention": "g_n(x,e^{itheta})=(d^n(x),e^{-itheta})",
+      "identity": "g_0 o Phi^n = g_n",
+      "rows": [
+        {
+          "g_0_after_Phi_n": [
+            -8,
+            -1
+          ],
+          "g_n": [
+            -8,
+            -1
+          ],
+          "n": -8
+        },
+        {
+          "g_0_after_Phi_n": [
+            -7,
+            -1
+          ],
+          "g_n": [
+            -7,
+            -1
+          ],
+          "n": -7
+        },
+        {
+          "g_0_after_Phi_n": [
+            -6,
+            -1
+          ],
+          "g_n": [
+            -6,
+            -1
+          ],
+          "n": -6
+        },
+        {
+          "g_0_after_Phi_n": [
+            -5,
+            -1
+          ],
+          "g_n": [
+            -5,
+            -1
+          ],
+          "n": -5
+        },
+        {
+          "g_0_after_Phi_n": [
+            -4,
+            -1
+          ],
+          "g_n": [
+            -4,
+            -1
+          ],
+          "n": -4
+        },
+        {
+          "g_0_after_Phi_n": [
+            -3,
+            -1
+          ],
+          "g_n": [
+            -3,
+            -1
+          ],
+          "n": -3
+        },
+        {
+          "g_0_after_Phi_n": [
+            -2,
+            -1
+          ],
+          "g_n": [
+            -2,
+            -1
+          ],
+          "n": -2
+        },
+        {
+          "g_0_after_Phi_n": [
+            -1,
+            -1
+          ],
+          "g_n": [
+            -1,
+            -1
+          ],
+          "n": -1
+        },
+        {
+          "g_0_after_Phi_n": [
+            0,
+            -1
+          ],
+          "g_n": [
+            0,
+            -1
+          ],
+          "n": 0
+        },
+        {
+          "g_0_after_Phi_n": [
+            1,
+            -1
+          ],
+          "g_n": [
+            1,
+            -1
+          ],
+          "n": 1
+        },
+        {
+          "g_0_after_Phi_n": [
+            2,
+            -1
+          ],
+          "g_n": [
+            2,
+            -1
+          ],
+          "n": 2
+        },
+        {
+          "g_0_after_Phi_n": [
+            3,
+            -1
+          ],
+          "g_n": [
+            3,
+            -1
+          ],
+          "n": 3
+        },
+        {
+          "g_0_after_Phi_n": [
+            4,
+            -1
+          ],
+          "g_n": [
+            4,
+            -1
+          ],
+          "n": 4
+        },
+        {
+          "g_0_after_Phi_n": [
+            5,
+            -1
+          ],
+          "g_n": [
+            5,
+            -1
+          ],
+          "n": 5
+        },
+        {
+          "g_0_after_Phi_n": [
+            6,
+            -1
+          ],
+          "g_n": [
+            6,
+            -1
+          ],
+          "n": 6
+        },
+        {
+          "g_0_after_Phi_n": [
+            7,
+            -1
+          ],
+          "g_n": [
+            7,
+            -1
+          ],
+          "n": 7
+        },
+        {
+          "g_0_after_Phi_n": [
+            8,
+            -1
+          ],
+          "g_n": [
+            8,
+            -1
+          ],
+          "n": 8
+        }
+      ],
+      "tested_integer_range": [
+        -8,
+        8
+      ]
+    },
+    "framing_correction": {
+      "completed_hemisphere_relative_framings": [
+        0,
+        0
+      ],
+      "completed_sphere_square": 0,
+      "incident_section_squares": [
+        -1,
+        -1
+      ],
+      "matching_hemisphere_relative_framings": [
+        -1,
+        -1
+      ],
+      "oriented_resolution_cross_terms": [
+        2,
+        2
+      ]
+    },
+    "geometric_intersection_B_0_d_support": 0,
+    "inactive_collar_status": {
+      "fixedness": "pointwise on open four-dimensional neighborhoods",
+      "normal_gauge_obstruction": "[S^2,GL^+(2,R)]=[S^2,S^1]=0 on each fixed cuff",
+      "not_deduced_from": "the endpoint phrase that the slice twists become trivial"
+    },
+    "matching_sphere": {
+      "reason": "the annular matching isotopy crosses exactly the two cap centres in the planar component",
+      "section_geometric_intersections": {
+        "E_1": 1,
+        "E_2": 1,
+        "E_3": 0,
+        "E_4": 0
+      },
+      "square": -2
+    },
+    "monodromy_correction_exponents": [
+      0,
+      1,
+      1
+    ],
+    "normal_framing": {
+      "B0_monodromy_germ": "(x,z)->(t_B0(x),z)",
+      "Niu_level_coordinates": [
+        "t",
+        "y"
+      ],
+      "barbell_germ": "(x,z)->(t_delta t_B0^-2(x),z)",
+      "final_germ": "(x,z)->(d(x),z)",
+      "normal_quotient_matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "source_lift": "Hamada type IIA in Mod(Sigma_2^4), with four disjoint square-minus-one sections",
+    "source_model": "Niu Proposition 2.6: the thickened model barbell can be parameterized levelwise, and its central twice-punctured-disk slice restricts to a point-push expressed by three disjoint boundary Dehn twists",
+    "source_scope_correction": "Niu does not literally state that four open polar neighborhoods are fixed.  Pointwise fixed neighborhoods are obtained separately from the based-ball model and relative tubular-neighborhood straightening along the cuff spheres.",
+    "status": "ordinary geometric proof publication-hardened",
+    "surface_restriction": "t_delta t_B0^-2",
+    "target_pair_of_pants": "cut the once-punctured-torus side bounded by delta along the nonseparating curve B_0",
+    "transported_matching_pair": {
+      "boundary_coordinate_order": [
+        "delta_1",
+        "delta_2",
+        "delta_3"
+      ],
+      "boundary_homology_difference_F2": [
+        1,
+        1,
+        0
+      ],
+      "candidate_two_boundary_subsets": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "complementary_component": "Sigma_1^4 containing delta_3 and delta_4",
+      "equal_after_all_four_caps": true,
+      "equal_after_capping_delta_3_delta_4": false,
+      "formula": "B'_0,2=t_C2^-1 t_B2,2^-1 t_B1,2^-1(B_0,2)",
+      "partial_cap_conjugator_K": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        -3,
+        -2,
+        -1,
+        -1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        -2,
+        -1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "partial_cap_group": "B_6 ~= SMod(Sigma_2^2)",
+      "partial_cap_transported_twist": [
+        -1,
+        -2,
+        -1,
+        -2,
+        -1,
+        -2,
+        -1,
+        -2,
+        -1,
+        -2,
+        1,
+        2,
+        -3,
+        -2,
+        -1,
+        -1,
+        -2,
+        1,
+        1,
+        2,
+        3,
+        -4,
+        -3,
+        -2,
+        -1,
+        2,
+        3,
+        4,
+        5,
+        -4,
+        -3,
+        -2,
+        1,
+        2,
+        3,
+        4,
+        -3,
+        -2,
+        -1,
+        -1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        -2,
+        -1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "planar_component": "Sigma_0^4 with boundary B_0,1, B'_0,2, delta_1, delta_2",
+      "published_disjointness": "B_0,1 is disjoint from B'_0,2",
+      "selected_planar_subset": [
+        1,
+        2
+      ]
+    },
+    "why_B_0_is_useful": "B_0 is disjoint from delta and t_B0 already extends as a Matsumoto monodromy map; after gluing the two B_0 boundary copies, the two inner boundary twists would combine to a power of t_B0",
+    "why_original_matching_sphere_needed_completion": "the fixed Matsumoto thimble matching sphere has square -2, whereas each model barbell cuff has a trivial normal D^2-bundle"
+  },
+  "claim_status": "exact_external",
+  "classification": "PROVED_E_EQUALS_Z",
+  "evidence_boundary": {
+    "not_proved": [
+      "the constructed extension is symplectic or ruling-preserving (both are excluded)",
+      "a classification of the full pair mapping class group"
+    ],
+    "proved": [
+      "the full extension subgroup is E=Z via the section-completed Niu barbell",
+      "the standard ruling-preserving extension subgroup is zero",
+      "the ambient homology action of any extension lies in the displayed finite exponent-12 stabilizer",
+      "the transported B_0 matching sphere meets E_1 and E_2 once and is disjoint from E_3 and E_4",
+      "section resolution changes each thimble-cap relative framing from -1 to zero",
+      "relative cuff straightening makes the four inactive disk neighborhoods pointwise fixed",
+      "the exact central-slice exponent vector is (1,-1,-1), and two framed B_0 monodromy extensions leave t_delta",
+      "the product-framed boundary identity g_0 o Phi^n=g_n holds for every integer n"
+    ],
+    "unstabilized_double_consequence": "absorbing d^n into one Matsumoto summand gives X_n orientation-preservingly diffeomorphic to X_0 for every n"
+  },
+  "homological_pair_stabilizer_screen": {
+    "consequence": "the twelfth power of the ambient homology action of any extension is the identity",
+    "derivation": [
+      "the Hurewicz image of pi_2(Y) is span(B,E_1,...,E_4)",
+      "the unique primitive square-zero spherical classes are +/-B",
+      "Sigma.B=2 forces B rather than -B",
+      "a square-minus-one spherical image pairing once with Sigma is E_j or B-E_j",
+      "integrality and A-square zero force an even number of B-E_j choices"
+    ],
+    "does_not_assert_geometric_realization_of_every_matrix": true,
+    "element_order_distribution": {
+      "1": 1,
+      "2": 43,
+      "3": 32,
+      "4": 84,
+      "6": 32
+    },
+    "exponent": 12,
+    "necessary_image_set": "even signed permutations E_i -> E_j or B-E_j, with the forced image of A; isomorphic as a lattice group to W(D_4)",
+    "order": 192
+  },
+  "literature_source_locks": [
+    {
+      "archive_sha256": "433963a89c1181daf4a74b38e7b07fa3e937c74b3e986ccab6ab7f9fddb11a61",
+      "mechanism": "Hopf-annulus and planar tube tricks",
+      "outcome": "hypotheses not established for d or d^2; the known chain has relative value -2",
+      "source": "Lawande--Saha, Surfaces in 4-manifolds and extendible mapping classes",
+      "url": "https://arxiv.org/abs/2502.17640"
+    },
+    {
+      "archive_sha256": "a131c2f0cf5bdfd1dd974970c149226c0f6b5be3fd88a6b26dcdc25eae61846b",
+      "mechanism": "original planar tube trick",
+      "outcome": "requires the planar annulus; it does not promote arbitrary even framing to extendibility",
+      "source": "Hirose, Surfaces in the complex projective plane and their mapping class groups",
+      "url": "https://msp.org/agt/2005/5-25/"
+    },
+    {
+      "archive_sha256": "7d13bd30ffc2db87c0b7068cd6c69bb722bd7c127ceed5bcb9151db2345beb0e",
+      "mechanism": "absorption of a page-boundary twist in a Matsumoto fiber-sum model",
+      "outcome": "their page boundary is not d; it commutes with J while d does not",
+      "source": "Fintushel--Stern, Families of simply connected 4-manifolds with the same Seiberg--Witten invariants",
+      "url": "https://arxiv.org/abs/math/0210206"
+    },
+    {
+      "archive_sha256": "d2612b906ee33e9517a6f03887f9626a1bc58a8b4f3cbc0c44b6cd1a7ae5cdc7",
+      "mechanism": "branch braiding lifts to Luttinger surgery",
+      "outcome": "translation of the modification, not an ambient extension theorem",
+      "source": "Auroux--Donaldson--Katzarkov, Luttinger surgery along Lagrangian tori",
+      "url": "https://arxiv.org/abs/math/0206005"
+    },
+    {
+      "archive_sha256": "51f4da6c4debe07d8d84a3de18e5b84258065656d18f6e8d7875dcab439056c4",
+      "mechanism": "branch-curve uniqueness in the transitive all-nonseparating regime",
+      "outcome": "the Matsumoto factorization has reducible fibers, so the hypotheses fail",
+      "source": "Auroux, Fiber sums of genus 2 Lefschetz fibrations",
+      "url": "https://arxiv.org/abs/math/0204285"
+    },
+    {
+      "archive_sha256": "676d5906286dc7e453a3c2e792d9236b9b2553da4d103ec5a616aeee3b73cd39",
+      "mechanism": "partial conjugation as fibered Luttinger surgery",
+      "outcome": "identifies the modification but does not absorb d into one summand",
+      "source": "Baykur--Korkmaz, Small Lefschetz fibrations and exotic 4-manifolds",
+      "url": "https://arxiv.org/abs/1510.00089"
+    },
+    {
+      "archive_sha256": "0a4a698c4a1704fd4a8545c246bbd798e4c1ab94726841ed426a36600280fe81",
+      "mechanism": "isotope suitable symplectomorphisms toward fiberwise maps",
+      "outcome": "does not give a relative-to-Sigma theorem for arbitrary pair diffeomorphisms",
+      "source": "Shevchishin, Secondary Stiefel-Whitney class and diffeomorphisms",
+      "url": "https://arxiv.org/abs/0904.0283"
+    },
+    {
+      "archive_sha256": "aeb98875347c74dcac23ce734aed8380104c84bb475ce82b9c50b32cf0e7c2eb",
+      "mechanism": "homotopically trivial barbell diffeomorphisms changing rulings",
+      "outcome": "shows that ambient preservation of the ruling class cannot be upgraded to ruling preservation by formal isotopy alone",
+      "source": "Lin--Wu, Infinite connected components of symplectic forms on ruled surfaces",
+      "url": "https://arxiv.org/abs/2507.14636"
+    },
+    {
+      "archive_sha256": "ffcc472b98dc3db36728131cfcc20f482afddbad73127c3d5e4fc8ae1f1fbf54",
+      "mechanism": "levelwise barbell model and central twice-punctured-disk point-push",
+      "outcome": "supplies the levelwise model and central point-push; it does not itself state the pointwise-open inactive-collar refinement",
+      "source": "Niu, Mapping class groups of 4-manifolds via barbell diffeomorphisms, Budney--Gabai invariants and handle structures",
+      "url": "https://theses.gla.ac.uk/84779/"
+    },
+    {
+      "archive_sha256": "79fe6de87d21d81b4e233bfe6413feca874b880cb9ed2cf05ac50d96efdb0434",
+      "mechanism": "based-ball construction, integral cuff framing, and relative endpoint control",
+      "outcome": "supports the cuff-pointwise model used for the relative tubular-neighborhood straightening",
+      "source": "Budney--Gabai, Knotted 3-balls in S^4",
+      "url": "https://arxiv.org/abs/1912.09029"
+    },
+    {
+      "archive_sha256": "61b3b537bce6a66e1993cfe9f1e5d22dc6597e1e56c391699413b608ed4afb4a",
+      "mechanism": "two-dimensional barbell as three boundary twists with boundary-orientation signs",
+      "outcome": "fixes the exact central-slice exponent vector (1,-1,-1) after choosing the positive outer orientation",
+      "source": "Budney--Gabai, On the automorphism groups of hyperbolic manifolds",
+      "url": "https://arxiv.org/abs/2303.05010"
+    },
+    {
+      "archive_sha256": "b08d817c59108a4115f7394bb0f8e4312bf7f4e1ededa0c6982e03ebc35029e9",
+      "mechanism": "type-IIA four-boundary lift and four exceptional sections",
+      "outcome": "provides the two section spheres used for the relative framing correction",
+      "source": "Hamada, Sections of the Matsumoto-Cadavid-Korkmaz Lefschetz fibration",
+      "url": "https://arxiv.org/abs/1610.08458"
+    },
+    {
+      "archive_sha256": "c2486471bab9d277eb65bb77a5834ba2859714bde73040fad419cb1433a9f017",
+      "mechanism": "explicit cap of delta_3,delta_4 in Hamada's type-IIA lift",
+      "outcome": "identifies every B_j,i with B_j and C_i with C under the partial cap",
+      "source": "Baykur, Small symplectic Calabi-Yau surfaces and exotic 4-manifolds via genus-3 pencils",
+      "url": "https://arxiv.org/abs/1511.05951"
+    },
+    {
+      "archive_sha256": "5e4ba3f535b291363c9f881fa10fb5efa7794318083d640a77ab0b8a7eaafcd4",
+      "mechanism": "published Hurwitz transport, disjoint transported B_0 pair, and mod-two boundary classes",
+      "outcome": "fixes the planar side as the delta_1,delta_2 side and hence proves the exact two-section incidence",
+      "source": "Baykur--Hamada, Lefschetz fibrations with arbitrary signature",
+      "url": "https://arxiv.org/abs/2010.11916"
+    },
+    {
+      "archive_sha256": "1371689a1e678e34ccfa228993bbbaee619dea8485c68f585f35fdf9e5e1a0e2",
+      "mechanism": "monodromy inclusion and rim-Newton obstruction",
+      "outcome": "monodromy extends, but d^n is outside it for n nonzero; projective homology does not see Torelli powers",
+      "source": "Baykur--Sunukjian, Exotic knottings and symmetries of surfaces",
+      "url": "https://arxiv.org/abs/2607.27751"
+    }
+  ],
+  "problem": {
+    "ambient_pair": "Y=(S^2 x T^2)#4 CPbar^2 with Matsumoto fiber Sigma",
+    "extension_subgroup": "E={n in Z : d^n extends over (Y,Sigma)}",
+    "full_E_determined": true,
+    "proved_extension_subgroup": "E=Z",
+    "target": "d=(t_4 t_3)^6"
+  },
+  "ruled_pair": {
+    "Riemann_Hurwitz_branch_points": 2,
+    "Sigma_class": [
+      2,
+      1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "Sigma_square": 0,
+    "adjunction_genus": 2,
+    "canonical_class": [
+      -2,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "canonical_pairing_with_Sigma": 2,
+    "degree_of_standard_ruling_on_Sigma": 2,
+    "intersection_form": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1
+      ]
+    ],
+    "ordered_basis": [
+      "A",
+      "B",
+      "E_1",
+      "E_2",
+      "E_3",
+      "E_4"
+    ],
+    "ruling_fiber_B": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "schema": "huang-hurwitz/matsumoto-extension-subgroup/v4",
+  "standard_ruling_obstruction": {
+    "J_d_support_coordinates_SB6": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "all_nonzero_powers": "if d^n commuted with J for n nonzero, the nonzero twists about delta and J(delta) would have equal powers; their supports would coincide, contradicting intersection two",
+    "d_commutes_with_J": false,
+    "d_support_coordinates_SB6": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "definition_of_E_rul": "powers induced by pair diffeomorphisms Phi for which p o Phi=h o p for the standard singular sphere ruling p:Y->T^2 and some orientation-preserving h",
+    "elliptic_deck_word_J": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      -4,
+      -3,
+      -2,
+      1,
+      2,
+      3,
+      4,
+      -3,
+      -2,
+      -1,
+      -1,
+      2,
+      1,
+      1,
+      2,
+      3,
+      -2,
+      -1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1
+    ],
+    "geometric_intersection_d_support_J_d_support": 2,
+    "proved_subgroup": "E_rul={0}",
+    "target_homology_action": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "target_word_d": [
+      4,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+      3,
+      4,
+      3
+    ]
+  }
+}

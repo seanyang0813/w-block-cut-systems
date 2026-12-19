@@ -1,0 +1,18 @@
+{
+  "negative_controls_passed": 7,
+  "result": {
+    "actual_parameters_checked": [
+      0,
+      -3
+    ],
+    "boundary_rank": 21,
+    "free_group_ring_rank": 2,
+    "integer_two_sided_inverse_checked": true,
+    "native_deck_labels_checked_per_piece": 9,
+    "trivial_integral_rank": 3
+  },
+  "schema": "matsumoto-native-boundary-integral-split-replay/v1",
+  "scope": "exact boundary module, not an ambient or relative homotopy equivalence",
+  "splitting_or_smith_solver_imported": false,
+  "valid_alternative_trivial_frame_accepted": true
+}

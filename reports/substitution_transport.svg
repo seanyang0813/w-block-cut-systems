@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510" viewBox="0 0 1120 510" role="img" aria-labelledby="title desc">
+  <title id="title">Hurwitz transport of a two-chain expansion</title>
+  <desc id="desc">Three-stage block diagram carrying R E P x Q to R x P E Q, where E has product x.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#27364a"/>
+    </marker>
+    <style>
+      .label { font-family: DejaVu-Sans; font-size: 22px; font-weight: 600; fill: #172033; }
+      .small { font-family: DejaVu-Sans; font-size: 16px; font-weight: 400; fill: #38475c; }
+      .box { stroke-width: 2; rx: 10; }
+      .arrow { stroke: #27364a; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1120" height="510" fill="#fbfaf7"/>
+  <text x="560" y="40" text-anchor="middle" class="label">Transfer the 2-chain expansion without search</text>
+  <text x="560" y="67" text-anchor="middle" class="small">E=(t_c1,t_c2)^6 and product(E)=x=t_c</text>
+
+  <g transform="translate(65 100)">
+    <rect class="box" x="0" y="0" width="150" height="58" fill="#e9eef7" stroke="#55719c"/>
+    <rect class="box" x="160" y="0" width="150" height="58" fill="#f8dfb8" stroke="#b7791f"/>
+    <rect class="box" x="320" y="0" width="310" height="58" fill="#dff1e2" stroke="#43875a"/>
+    <rect class="box" x="640" y="0" width="100" height="58" fill="#f4d8df" stroke="#ad5368"/>
+    <rect class="box" x="750" y="0" width="150" height="58" fill="#e9eef7" stroke="#55719c"/>
+    <text class="label" x="75" y="37" text-anchor="middle">R</text>
+    <text class="label" x="235" y="37" text-anchor="middle">E</text>
+    <text class="label" x="475" y="37" text-anchor="middle">P</text>
+    <text class="label" x="690" y="37" text-anchor="middle">x</text>
+    <text class="label" x="825" y="37" text-anchor="middle">Q</text>
+    <text class="small" x="930" y="36">W4 W1</text>
+  </g>
+
+  <path class="arrow" d="M560 173 L560 220"/>
+  <polygon points="553,211 567,211 560,222" fill="#27364a"/>
+  <text class="small" x="585" y="202">5 inverse moves: carry x left through P</text>
+
+  <g transform="translate(65 235)">
+    <rect class="box" x="0" y="0" width="150" height="58" fill="#e9eef7" stroke="#55719c"/>
+    <rect class="box" x="160" y="0" width="150" height="58" fill="#f8dfb8" stroke="#b7791f"/>
+    <rect class="box" x="320" y="0" width="100" height="58" fill="#f4d8df" stroke="#ad5368"/>
+    <rect class="box" x="430" y="0" width="310" height="58" fill="#dff1e2" stroke="#43875a"/>
+    <rect class="box" x="750" y="0" width="150" height="58" fill="#e9eef7" stroke="#55719c"/>
+    <text class="label" x="75" y="37" text-anchor="middle">R</text>
+    <text class="label" x="235" y="37" text-anchor="middle">E</text>
+    <text class="label" x="370" y="37" text-anchor="middle">x</text>
+    <text class="label" x="585" y="37" text-anchor="middle">x^-1 P x</text>
+    <text class="label" x="825" y="37" text-anchor="middle">Q</text>
+  </g>
+
+  <path class="arrow" d="M560 308 L560 355"/>
+  <polygon points="553,346 567,346 560,357" fill="#27364a"/>
+  <text class="small" x="585" y="337">12 + 60 forward moves: exchange E, then cancel conjugations</text>
+
+  <g transform="translate(65 370)">
+    <rect class="box" x="0" y="0" width="150" height="58" fill="#e9eef7" stroke="#55719c"/>
+    <rect class="box" x="160" y="0" width="100" height="58" fill="#f4d8df" stroke="#ad5368"/>
+    <rect class="box" x="270" y="0" width="310" height="58" fill="#dff1e2" stroke="#43875a"/>
+    <rect class="box" x="590" y="0" width="150" height="58" fill="#f8dfb8" stroke="#b7791f"/>
+    <rect class="box" x="750" y="0" width="150" height="58" fill="#e9eef7" stroke="#55719c"/>
+    <text class="label" x="75" y="37" text-anchor="middle">R</text>
+    <text class="label" x="210" y="37" text-anchor="middle">x</text>
+    <text class="label" x="425" y="37" text-anchor="middle">P</text>
+    <text class="label" x="665" y="37" text-anchor="middle">E</text>
+    <text class="label" x="825" y="37" text-anchor="middle">Q</text>
+    <text class="small" x="930" y="36">W2 W3</text>
+  </g>
+
+  <text class="small" x="560" y="478" text-anchor="middle">Pure Hurwitz equivalence in Gamma_2^1; no global conjugation and no figure encoding</text>
+</svg>

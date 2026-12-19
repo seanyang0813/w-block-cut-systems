@@ -1,0 +1,721 @@
+{
+  "action_registry": {
+    "relations": [
+      {
+        "closed_equal": true,
+        "left": [
+          3,
+          1,
+          2,
+          3,
+          4,
+          5,
+          -4,
+          -3,
+          -2,
+          -1,
+          -3
+        ],
+        "name": "s_fixes_a",
+        "right": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          -4,
+          -3,
+          -2,
+          -1
+        ]
+      },
+      {
+        "closed_equal": true,
+        "left": [
+          3,
+          2,
+          1,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -1,
+          -2,
+          -3
+        ],
+        "name": "s_on_b",
+        "right": [
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "closed_equal": true,
+        "left": [
+          3,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          -3
+        ],
+        "name": "s_on_c",
+        "right": [
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "closed_equal": true,
+        "left": [
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4
+        ],
+        "name": "s_fixes_d",
+        "right": [
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3,
+          4,
+          3
+        ]
+      },
+      {
+        "closed_equal": true,
+        "left": [
+          3,
+          1,
+          2,
+          3,
+          4,
+          5,
+          -4,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          -3,
+          -2,
+          -1,
+          -1,
+          2,
+          1,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          -3
+        ],
+        "name": "s_fixes_j",
+        "right": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          -4,
+          -3,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          -3,
+          -2,
+          -1,
+          -1,
+          2,
+          1,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      },
+      {
+        "closed_equal": true,
+        "left": [
+          3,
+          -5,
+          -1,
+          -5,
+          -1
+        ],
+        "name": "s_kernel_relation",
+        "right": [
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          -1,
+          -2,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          -1,
+          -2
+        ]
+      },
+      {
+        "closed_equal": true,
+        "left": [
+          1,
+          5,
+          2,
+          1,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -1,
+          -2,
+          -5,
+          -1
+        ],
+        "name": "p0_fixes_b",
+        "right": [
+          2,
+          1,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -1,
+          -2
+        ]
+      },
+      {
+        "closed_equal": true,
+        "left": [
+          1,
+          5,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          -5,
+          -1
+        ],
+        "name": "p0_fixes_c",
+        "right": [
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1
+        ]
+      }
+    ],
+    "version": "matsumoto-closed-action/v1"
+  },
+  "claim_levels": {
+    "all_word_normalizer_gate": "exact_external",
+    "finite_equalities_and_planes": "exact_external"
+  },
+  "not_checked": [
+    "H=ker(lambda) and the full closed pure-Hurwitz stabilizer theorem",
+    "all-word tensor support recognition",
+    "exclusion of every ambient conjugator by enumeration"
+  ],
+  "plane_rows": [
+    {
+      "B_witness_exponent": null,
+      "B_witness_plane": null,
+      "k": -5,
+      "orbit_parity_from_ordinary_proof": false,
+      "plane_basis": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -5,
+          1
+        ]
+      ],
+      "required_L_second_column_from_proof": [
+        -5,
+        1
+      ]
+    },
+    {
+      "B_witness_exponent": -2,
+      "B_witness_plane": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          -2,
+          0,
+          -2,
+          1
+        ]
+      ],
+      "k": -4,
+      "orbit_parity_from_ordinary_proof": true,
+      "plane_basis": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -4,
+          1
+        ]
+      ],
+      "required_L_second_column_from_proof": [
+        -4,
+        1
+      ]
+    },
+    {
+      "B_witness_exponent": null,
+      "B_witness_plane": null,
+      "k": -3,
+      "orbit_parity_from_ordinary_proof": false,
+      "plane_basis": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -3,
+          1
+        ]
+      ],
+      "required_L_second_column_from_proof": [
+        -3,
+        1
+      ]
+    },
+    {
+      "B_witness_exponent": -1,
+      "B_witness_plane": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          -1,
+          1
+        ]
+      ],
+      "k": -2,
+      "orbit_parity_from_ordinary_proof": true,
+      "plane_basis": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -2,
+          1
+        ]
+      ],
+      "required_L_second_column_from_proof": [
+        -2,
+        1
+      ]
+    },
+    {
+      "B_witness_exponent": null,
+      "B_witness_plane": null,
+      "k": -1,
+      "orbit_parity_from_ordinary_proof": false,
+      "plane_basis": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          1
+        ]
+      ],
+      "required_L_second_column_from_proof": [
+        -1,
+        1
+      ]
+    },
+    {
+      "B_witness_exponent": 0,
+      "B_witness_plane": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "k": 0,
+      "orbit_parity_from_ordinary_proof": true,
+      "plane_basis": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "required_L_second_column_from_proof": [
+        0,
+        1
+      ]
+    },
+    {
+      "B_witness_exponent": null,
+      "B_witness_plane": null,
+      "k": 1,
+      "orbit_parity_from_ordinary_proof": false,
+      "plane_basis": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "required_L_second_column_from_proof": [
+        1,
+        1
+      ]
+    },
+    {
+      "B_witness_exponent": 1,
+      "B_witness_plane": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ]
+      ],
+      "k": 2,
+      "orbit_parity_from_ordinary_proof": true,
+      "plane_basis": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          1
+        ]
+      ],
+      "required_L_second_column_from_proof": [
+        2,
+        1
+      ]
+    },
+    {
+      "B_witness_exponent": null,
+      "B_witness_plane": null,
+      "k": 3,
+      "orbit_parity_from_ordinary_proof": false,
+      "plane_basis": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          1
+        ]
+      ],
+      "required_L_second_column_from_proof": [
+        3,
+        1
+      ]
+    },
+    {
+      "B_witness_exponent": 2,
+      "B_witness_plane": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          1
+        ]
+      ],
+      "k": 4,
+      "orbit_parity_from_ordinary_proof": true,
+      "plane_basis": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          1
+        ]
+      ],
+      "required_L_second_column_from_proof": [
+        4,
+        1
+      ]
+    },
+    {
+      "B_witness_exponent": null,
+      "B_witness_plane": null,
+      "k": 5,
+      "orbit_parity_from_ordinary_proof": false,
+      "plane_basis": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          1
+        ]
+      ],
+      "required_L_second_column_from_proof": [
+        5,
+        1
+      ]
+    }
+  ],
+  "proof_reference": "reports/MATSUMOTO_WORD_CLASSIFICATION_AUDIT.md",
+  "schema": "huang-hurwitz/matsumoto-word-normalizer/v1",
+  "scope": "Exact closed source equalities and finite plane witnesses; odd nonmembership uses the separate all-integer proof.",
+  "source_C_certificate": {
+    "inverse_positions": [
+      6,
+      2,
+      2,
+      6
+    ],
+    "path": "certificates/matsumoto_stabilizer_t3.json",
+    "sha256": "580cad5acb1b794da6c773c865f7d582d344a868945906e1af981fc5f3f4972e"
+  },
+  "source_words": {
+    "iota": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "p0": [
+      1,
+      5
+    ],
+    "s": [
+      3
+    ]
+  }
+}

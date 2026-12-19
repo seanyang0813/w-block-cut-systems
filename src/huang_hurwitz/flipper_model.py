@@ -109,6 +109,69 @@ class FlipperSphereBraidModel:
         )
         return tuple(image.geometric)
 
+    def image_lamination_coordinates_from_coordinates(
+        self,
+        element: BraidWord,
+        coordinates: tuple[int, ...],
+    ) -> tuple[int, ...]:
+        """Return the exact image of an arbitrary encoded lamination.
+
+        This is the coordinate-witness analogue of
+        :meth:`image_lamination_coordinates`.  It deliberately reconstructs
+        the lamination from a complete normal-coordinate vector, so callers
+        need not assign a repository-local name to a source-locked curve.
+        """
+
+        self._validate(element)
+        surface = _surface(self.punctures)
+        lamination = _lamination_from_coordinates(surface, coordinates)
+        image = _evaluate_flipper(self.punctures, element.letters)(lamination)
+        return tuple(image.geometric)
+
+    def geometric_intersection_coordinates(
+        self,
+        left: tuple[int, ...],
+        right: tuple[int, ...],
+    ) -> int:
+        """Return the exact intersection of two encoded laminations.
+
+        This deliberately accepts only full normal-coordinate vectors.  It is
+        useful when a curve is supplied as an independently checkable witness
+        rather than inferred from a rendered figure.
+        """
+
+        surface = _surface(self.punctures)
+        left_lamination = _lamination_from_coordinates(surface, left)
+        right_lamination = _lamination_from_coordinates(surface, right)
+        return int(left_lamination.geometric_intersection(right_lamination))
+
+    def is_right_twist_about_coordinates(
+        self,
+        element: BraidWord,
+        coordinates: tuple[int, ...],
+        *,
+        power: int = 1,
+        half_twist: bool = False,
+    ) -> bool:
+        """Check an exact right twist or half-twist lamination witness."""
+
+        self._validate(element)
+        if not isinstance(power, int) or isinstance(power, bool):
+            raise ValueError("twist power must be an integer")
+        surface = _surface(self.punctures)
+        lamination = _lamination_from_coordinates(surface, coordinates)
+        encoder = (
+            lamination.encode_halftwist
+            if half_twist
+            else lamination.encode_twist
+        )
+        try:
+            right_twist = encoder(-1)
+        except AssertionError as error:
+            kind = "half-twist" if half_twist else "twist"
+            raise ValueError(f"lamination is not {kind} encodable") from error
+        return _evaluate_flipper(self.punctures, element.letters) == right_twist ** power
+
     def is_identity(self, element: BraidWord) -> bool:
         self._validate(element)
         return bool(_evaluate_flipper(self.punctures, element.letters).is_identity())
@@ -182,6 +245,19 @@ class FlipperSphereBraidModel:
 @lru_cache(maxsize=None)
 def _surface(punctures: int):
     return flipper.load(f"SB_{punctures}")
+
+
+def _lamination_from_coordinates(surface, coordinates: tuple[int, ...]):
+    if not isinstance(coordinates, tuple):
+        raise ValueError("lamination coordinates must be a tuple")
+    if len(coordinates) != surface.triangulation.zeta:
+        raise ValueError("lamination coordinate vector has the wrong length")
+    if any(
+        not isinstance(entry, int) or isinstance(entry, bool) or entry < 0
+        for entry in coordinates
+    ):
+        raise ValueError("lamination coordinates must be nonnegative integers")
+    return surface.triangulation(coordinates)
 
 
 @lru_cache(maxsize=None)

@@ -1,0 +1,111 @@
+{
+  "Baykur_problem_9_scope": "This gives a negative answer only to the genus-two, summand-diffeomorphism-profile version. It does not rule out different gluing or embedded decompositions with the same summands, nor does it address higher fiber genus.",
+  "claim_levels": {
+    "genus2_constraints": "assumption",
+    "genus2_type_profile_rigidity": "exact_external",
+    "novelty": "conjecture",
+    "summand_diffeomorphism_types": "assumption",
+    "type_arithmetic": "exact_external"
+  },
+  "equality_summand_types": [
+    [
+      6,
+      2
+    ],
+    [
+      20,
+      0
+    ]
+  ],
+  "formulas": {
+    "c1_squared": "(n+7s-40)/5",
+    "each_nontrivial_summand": "n_i+7s_i>=20",
+    "kappa_one_total": "n+7s=40"
+  },
+  "hypotheses": [
+    "relatively minimal nontrivial genus-2 Lefschetz fibration",
+    "a nontrivial fiber-sum decomposition exists",
+    "the fiber sum total is minimal and has symplectic Kodaira dimension 1"
+  ],
+  "possible_total_profiles": [
+    {
+      "profile_count": 1,
+      "summand_total_spaces": [
+        "(S^2 x T^2) # 4 CPbar^2",
+        "(S^2 x T^2) # 4 CPbar^2"
+      ],
+      "summand_type_multiset": [
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "total_type": [
+        12,
+        4
+      ]
+    },
+    {
+      "profile_count": 1,
+      "summand_total_spaces": [
+        "(S^2 x T^2) # 4 CPbar^2",
+        "CP^2 # 13 CPbar^2"
+      ],
+      "summand_type_multiset": [
+        [
+          6,
+          2
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "total_type": [
+        26,
+        2
+      ]
+    },
+    {
+      "profile_count": 1,
+      "summand_total_spaces": [
+        "CP^2 # 13 CPbar^2",
+        "CP^2 # 13 CPbar^2"
+      ],
+      "summand_type_multiset": [
+        [
+          20,
+          0
+        ],
+        [
+          20,
+          0
+        ]
+      ],
+      "total_type": [
+        40,
+        0
+      ]
+    }
+  ],
+  "proof": [
+    "three nontrivial summands would force n+7s>=60, contradicting n+7s=40",
+    "a decomposable example therefore has exactly two summands",
+    "both summands attain equality n_i+7s_i=20",
+    "the congruence n_i+2s_i=0 mod 10 and the remaining constraints leave only (6,2) and (20,0)",
+    "the total type uniquely determines how many summands have each type",
+    "Baykur--Korkmaz Proposition 9 fixes the smooth total space for each of these two types"
+  ],
+  "remaining_profiles": {
+    "(12,4)": "(6,2)+(6,2)",
+    "(26,2)": "(6,2)+(20,0)",
+    "(40,0)": "(20,0)+(20,0)"
+  },
+  "research_consequence": "a genus-2 kappa-one nonuniqueness result cannot be detected by different summand types or underlying summand diffeomorphism types; it must distinguish fibration structures, gluing classes, or embedded necks within one of the three fixed profiles",
+  "schema": "huang-hurwitz/genus2-kappa-one-decomposition-audit/v1",
+  "theorem": "A decomposable genus-2 kappa-one Lefschetz fibration has exactly two indecomposable summands, and its total (n,s)-type uniquely determines their diffeomorphism-type multiset."
+}

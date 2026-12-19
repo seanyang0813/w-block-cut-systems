@@ -1,0 +1,38 @@
+{
+  "checks": [
+    {
+      "both_cone_components_checked": true,
+      "integer_source_cocycles_checked_before_reduction": true,
+      "map": "first-average",
+      "modulus": 27
+    },
+    {
+      "both_cone_components_checked": true,
+      "integer_source_cocycles_checked_before_reduction": true,
+      "map": "norm-line-[1, 0]",
+      "modulus": 27
+    },
+    {
+      "both_cone_components_checked": true,
+      "integer_source_cocycles_checked_before_reduction": true,
+      "map": "norm-line-[0, 1]",
+      "modulus": 27
+    },
+    {
+      "both_cone_components_checked": true,
+      "integer_source_cocycles_checked_before_reduction": true,
+      "map": "norm-line-[1, 1]",
+      "modulus": 27
+    },
+    {
+      "both_cone_components_checked": true,
+      "integer_source_cocycles_checked_before_reduction": true,
+      "map": "norm-line-[1, 2]",
+      "modulus": 27
+    }
+  ],
+  "negative_controls_passed": 8,
+  "producer_or_affine_solver_imported": false,
+  "schema": "matsumoto-relative-cellular-replay/v1",
+  "scope": "actual integral cocycles and finite cone identities; detection/global/geometric arguments are ordinary proofs"
+}

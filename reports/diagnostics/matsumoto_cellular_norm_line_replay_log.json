@@ -1,0 +1,48 @@
+{
+  "negative_controls_passed": 5,
+  "producer_splitting_inverse_or_affine_solver_used_at_this_layer": false,
+  "results": [
+    {
+      "actual_paired_native_boundary_Z3_map": true,
+      "cellular_unit_mod9": 1,
+      "character": [
+        1,
+        0
+      ],
+      "is_global_integer_matrix": false,
+      "normalized_projection_integral_at_three": true
+    },
+    {
+      "actual_paired_native_boundary_Z3_map": true,
+      "cellular_unit_mod9": 1,
+      "character": [
+        0,
+        1
+      ],
+      "is_global_integer_matrix": false,
+      "normalized_projection_integral_at_three": true
+    },
+    {
+      "actual_paired_native_boundary_Z3_map": true,
+      "cellular_unit_mod9": 1,
+      "character": [
+        1,
+        1
+      ],
+      "is_global_integer_matrix": false,
+      "normalized_projection_integral_at_three": true
+    },
+    {
+      "actual_paired_native_boundary_Z3_map": true,
+      "cellular_unit_mod9": 1,
+      "character": [
+        1,
+        2
+      ],
+      "is_global_integer_matrix": false,
+      "normalized_projection_integral_at_three": true
+    }
+  ],
+  "schema": "matsumoto-cellular-norm-line-replay/v1",
+  "scope": "four actual local generators fix kappa; whole principal family uses ordinary procyclic proof"
+}

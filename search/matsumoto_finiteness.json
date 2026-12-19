@@ -1,0 +1,305 @@
+{
+  "external_source": {
+    "path": "papers/loeh_2019_group_cohomology.pdf",
+    "sha256": "d4f2d819bfa85c57277db74bf749d05f03e85833c76e89eab99127f077d2cd76"
+  },
+  "relation_registry": "matsumoto-finiteness-controls/v1",
+  "schema": "huang-hurwitz/matsumoto-finiteness-controls/v1",
+  "scope": {
+    "Hurwitz_or_fibration_classification": false,
+    "finite_graphs_are_full_group_models": false,
+    "finite_module_and_cover_controls": true,
+    "infinite_homology_and_non_FP2_formalized": false,
+    "new_elementary_Hurwitz_certificate": false
+  },
+  "steps": [
+    {
+      "checker": true,
+      "input": {
+        "action_radius": 3,
+        "index_radius": 4
+      },
+      "operation": "actual-source-conjugacy-class-module-window",
+      "output": {
+        "all_word_module_identification_formalized": false,
+        "c_squared_fixes_base_class": true,
+        "c_squared_fixes_base_involution": false,
+        "distinct_indices": 426,
+        "signed_source_transports": 636
+      },
+      "position": 0
+    },
+    {
+      "checker": true,
+      "input": {
+        "radius": 0
+      },
+      "operation": "finite-schreier-graph-cycle-basis",
+      "output": {
+        "basis_two_gons": 0,
+        "cycle_rank_Z_and_F2": 0,
+        "directed_positive_edges": 0,
+        "independent_disjoint_supports": true,
+        "ordered_edges_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "radius": 0,
+        "tree_edges_after_collapse": 0,
+        "vertices": 1
+      },
+      "position": 1
+    },
+    {
+      "checker": true,
+      "input": {
+        "radius": 1
+      },
+      "operation": "finite-schreier-graph-cycle-basis",
+      "output": {
+        "basis_two_gons": 1,
+        "cycle_rank_Z_and_F2": 1,
+        "directed_positive_edges": 6,
+        "independent_disjoint_supports": true,
+        "ordered_edges_sha256": "8c618eb61320e1754b9573eaab4ec38ee9258b64cc6b04480fbfccd428317111",
+        "radius": 1,
+        "tree_edges_after_collapse": 5,
+        "vertices": 6
+      },
+      "position": 2
+    },
+    {
+      "checker": true,
+      "input": {
+        "radius": 2
+      },
+      "operation": "finite-schreier-graph-cycle-basis",
+      "output": {
+        "basis_two_gons": 5,
+        "cycle_rank_Z_and_F2": 5,
+        "directed_positive_edges": 30,
+        "independent_disjoint_supports": true,
+        "ordered_edges_sha256": "881ad841b08de25192b284e7bbb0b1a50c4a078e553c329c2d7b24bfa1d3c898",
+        "radius": 2,
+        "tree_edges_after_collapse": 25,
+        "vertices": 26
+      },
+      "position": 3
+    },
+    {
+      "checker": true,
+      "input": {
+        "radius": 3
+      },
+      "operation": "finite-schreier-graph-cycle-basis",
+      "output": {
+        "basis_two_gons": 21,
+        "cycle_rank_Z_and_F2": 21,
+        "directed_positive_edges": 126,
+        "independent_disjoint_supports": true,
+        "ordered_edges_sha256": "4148bfef08a8b374145a4725357cae94e2f5760fb9915648667ea3a0bd52963f",
+        "radius": 3,
+        "tree_edges_after_collapse": 105,
+        "vertices": 106
+      },
+      "position": 4
+    },
+    {
+      "checker": true,
+      "input": {
+        "radius": 4
+      },
+      "operation": "finite-schreier-graph-cycle-basis",
+      "output": {
+        "basis_two_gons": 85,
+        "cycle_rank_Z_and_F2": 85,
+        "directed_positive_edges": 510,
+        "independent_disjoint_supports": true,
+        "ordered_edges_sha256": "b547e6952ebb66f9e049882c40c7c9aacb4e2cc6f488f7a45868590b9aab1248",
+        "radius": 4,
+        "tree_edges_after_collapse": 425,
+        "vertices": 426
+      },
+      "position": 5
+    },
+    {
+      "checker": true,
+      "input": {
+        "radius": 5
+      },
+      "operation": "finite-schreier-graph-cycle-basis",
+      "output": {
+        "basis_two_gons": 341,
+        "cycle_rank_Z_and_F2": 341,
+        "directed_positive_edges": 2046,
+        "independent_disjoint_supports": true,
+        "ordered_edges_sha256": "9a9faa95ca1b9128a227922b590ba9e5f74219c3192a82a0ad77181a465c00ac",
+        "radius": 5,
+        "tree_edges_after_collapse": 1705,
+        "vertices": 1706
+      },
+      "position": 6
+    },
+    {
+      "checker": true,
+      "input": {
+        "radius": 6
+      },
+      "operation": "finite-schreier-graph-cycle-basis",
+      "output": {
+        "basis_two_gons": 1365,
+        "cycle_rank_Z_and_F2": 1365,
+        "directed_positive_edges": 8190,
+        "independent_disjoint_supports": true,
+        "ordered_edges_sha256": "c15f7747dc290032a0ba5153ef4b709feb1f64131c168a03809a83b481b3664b",
+        "radius": 6,
+        "tree_edges_after_collapse": 6825,
+        "vertices": 6826
+      },
+      "position": 7
+    },
+    {
+      "checker": true,
+      "input": {
+        "signed_source_inputs": [
+          [],
+          [
+            1
+          ],
+          [
+            4
+          ],
+          [
+            -4
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            1,
+            4,
+            -1,
+            -4
+          ],
+          [
+            3
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            4,
+            -3
+          ],
+          [
+            4,
+            1,
+            4,
+            -1
+          ]
+        ]
+      },
+      "operation": "raw-central-pullback-character-controls",
+      "output": {
+        "cases": [
+          {
+            "central_power": 0,
+            "core_parity": 0,
+            "t": 0,
+            "word": []
+          },
+          {
+            "central_power": 0,
+            "core_parity": 0,
+            "t": 0,
+            "word": [
+              1
+            ]
+          },
+          {
+            "central_power": 0,
+            "core_parity": 1,
+            "t": 1,
+            "word": [
+              4
+            ]
+          },
+          {
+            "central_power": -1,
+            "core_parity": 1,
+            "t": -1,
+            "word": [
+              -4
+            ]
+          },
+          {
+            "central_power": 1,
+            "core_parity": 0,
+            "t": 2,
+            "word": [
+              4,
+              4
+            ]
+          },
+          {
+            "central_power": -1,
+            "core_parity": 0,
+            "t": 0,
+            "word": [
+              1,
+              4,
+              -1,
+              -4
+            ]
+          },
+          {
+            "central_power": 0,
+            "core_parity": 0,
+            "t": 0,
+            "word": [
+              3
+            ]
+          },
+          {
+            "central_power": -1,
+            "core_parity": 1,
+            "t": 1,
+            "word": [
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "central_power": -1,
+            "core_parity": 1,
+            "t": 1,
+            "word": [
+              3,
+              4,
+              -3
+            ]
+          },
+          {
+            "central_power": 0,
+            "core_parity": 0,
+            "t": 2,
+            "word": [
+              4,
+              1,
+              4,
+              -1
+            ]
+          }
+        ],
+        "central_generator_t": 2,
+        "complete_extension_identification_formalized": false,
+        "exp_a_not_divisible_by_15": true
+      },
+      "position": 8
+    }
+  ]
+}

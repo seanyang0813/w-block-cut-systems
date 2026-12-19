@@ -1,0 +1,30 @@
+{
+  "imports_producer_or_existing_cellular_pipeline": false,
+  "negative_controls_passed": 16,
+  "result": {
+    "Tietze_quotient": "Z^2",
+    "boundary_normal_closure_checked": true,
+    "covered_exterior_boundary_H1": "Z^20 + (Z/2)^7 + Z/18",
+    "covered_exterior_boundary_H1_is_torsion_free": false,
+    "geometric_handle_or_disk_equivalence_mechanically_proved": false,
+    "one_block_free_action": "Inn(R)",
+    "pieces": [
+      {
+        "cocore_projection_regular_orbit_checked": 9,
+        "covered_pi2_rank": 116,
+        "integer_thimble_boundary_rank": 28,
+        "parameter": 0,
+        "section_exterior_group": "C3 x C3"
+      },
+      {
+        "cocore_projection_regular_orbit_checked": 9,
+        "covered_pi2_rank": 116,
+        "integer_thimble_boundary_rank": 28,
+        "parameter": -3,
+        "section_exterior_group": "C3 x C3"
+      }
+    ]
+  },
+  "schema": "matsumoto-section-exterior-replay/v1",
+  "valid_alternative_elimination_and_cycle_accepted": true
+}

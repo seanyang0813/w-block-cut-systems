@@ -1,0 +1,85 @@
+{
+  "claim_status": "exact_external cross-check with Smith invariant solver; ordinary kernel proof separate",
+  "results": [
+    {
+      "H1_group_free_rank": 0,
+      "H1_group_torsion": [
+        3,
+        3
+      ],
+      "H1_surface_free_rank": 276,
+      "H1_surface_torsion": [
+        3,
+        3
+      ],
+      "H2_boundary_free_rank": 289,
+      "H2_boundary_torsion": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "H2_group_free_rank": 0,
+      "H2_group_torsion": [],
+      "H2_surface_free_rank": 13,
+      "H2_surface_torsion": [
+        3,
+        3,
+        3
+      ],
+      "parameter": 0,
+      "product_circle_acts_trivially": true,
+      "restriction_kernel_order": 243,
+      "restriction_kernel_torsion": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "surface_H2_equals_native_coinvariants_checked": true
+    },
+    {
+      "H1_group_free_rank": 0,
+      "H1_group_torsion": [
+        3,
+        3
+      ],
+      "H1_surface_free_rank": 276,
+      "H1_surface_torsion": [
+        3,
+        3
+      ],
+      "H2_boundary_free_rank": 289,
+      "H2_boundary_torsion": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "H2_group_free_rank": 0,
+      "H2_group_torsion": [],
+      "H2_surface_free_rank": 13,
+      "H2_surface_torsion": [
+        3,
+        3,
+        3
+      ],
+      "parameter": -3,
+      "product_circle_acts_trivially": true,
+      "restriction_kernel_order": 243,
+      "restriction_kernel_torsion": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "surface_H2_equals_native_coinvariants_checked": true
+    }
+  ],
+  "schema": "matsumoto-boundary-twisted-cohomology/v1",
+  "scope": "cohomology cross-check only; neither an actual boundary difference nor its automorphism translation subgroup is computed"
+}

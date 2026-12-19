@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "insertion_counts_and_exact_free_actions": true,
+      "local_tracks_replayed": 16,
+      "ordered_integer_chain_and_native_sweep_checks": true,
+      "parameter": 0,
+      "primitive_boundary_cycle_basis_rank": 28
+    },
+    {
+      "insertion_counts_and_exact_free_actions": true,
+      "local_tracks_replayed": 16,
+      "ordered_integer_chain_and_native_sweep_checks": true,
+      "parameter": -3,
+      "primitive_boundary_cycle_basis_rank": 28
+    }
+  ],
+  "negative_controls_passed": 7,
+  "new_smith_or_affine_solver_used": false,
+  "producer_imported": false,
+  "schema": "matsumoto-boundary-annulus-replay/v1",
+  "scope": "finite integer tracks and source actions, not a formal geometric boundary theorem"
+}

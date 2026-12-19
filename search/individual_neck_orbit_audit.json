@@ -1,0 +1,8710 @@
+{
+  "claim_levels": {
+    "boundary_exponent_collision_check": "exact_external",
+    "cut_and_cap_euler_signature_invariant": "exact_external",
+    "finite_enumeration": "bounded_search",
+    "geometric_correspondence": "assumption",
+    "novelty": "conjecture",
+    "orbit_formula": "exact_external",
+    "sidewise_W_equivalence": "exact_external"
+  },
+  "complete_collision_description": "For each 1<=j<m, the occurrences (r,j) with 0<=r<=m-j share the literal prefix W1^j, and the occurrences (r,2m-j) with 0<=r<=m-j share the literal suffix W4^j. These and equality of an occurrence are the only orbit collisions.",
+  "count": "(m+1)(2m-1) - 2*sum_(j=1)^(m-1)(m-j) = (m+1)^2-2",
+  "finite_audit": [
+    {
+      "ambient_diffeomorphism_orbits": 2,
+      "collision_orbits": [],
+      "expected_orbits": 2,
+      "m": 1,
+      "neck_occurrences": 2,
+      "occurrences": [
+        {
+          "edge": 1,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              15,
+              -11
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              18,
+              1
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              1,
+              18,
+              1
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              4,
+              -4
+            ],
+            [
+              14,
+              -10
+            ]
+          ],
+          "side_types": [
+            [
+              6,
+              2
+            ],
+            [
+              16,
+              2
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              6,
+              2
+            ],
+            [
+              1,
+              16,
+              2
+            ]
+          ]
+        }
+      ],
+      "within_each_system_pairwise_inequivalent": true
+    },
+    {
+      "ambient_diffeomorphism_orbits": 7,
+      "collision_orbits": [
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 1,
+              "r": 0
+            },
+            {
+              "edge": 1,
+              "r": 1
+            }
+          ],
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              41,
+              -25
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              40,
+              5
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              3,
+              40,
+              5
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 3,
+              "r": 0
+            },
+            {
+              "edge": 3,
+              "r": 1
+            }
+          ],
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              29,
+              -17
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              26,
+              7
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              3,
+              26,
+              7
+            ]
+          ]
+        }
+      ],
+      "expected_orbits": 7,
+      "m": 2,
+      "neck_occurrences": 9,
+      "occurrences": [
+        {
+          "edge": 1,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              41,
+              -25
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              40,
+              5
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              3,
+              40,
+              5
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              34,
+              -22
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              36,
+              2
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              2,
+              36,
+              2
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              29,
+              -17
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              26,
+              7
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              3,
+              26,
+              7
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              41,
+              -25
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              40,
+              5
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              3,
+              40,
+              5
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              11,
+              -7
+            ],
+            [
+              33,
+              -21
+            ]
+          ],
+          "side_types": [
+            [
+              10,
+              5
+            ],
+            [
+              34,
+              3
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              10,
+              5
+            ],
+            [
+              2,
+              34,
+              3
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              29,
+              -17
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              26,
+              7
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              3,
+              26,
+              7
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              4,
+              -4
+            ],
+            [
+              40,
+              -24
+            ]
+          ],
+          "side_types": [
+            [
+              6,
+              2
+            ],
+            [
+              38,
+              6
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              6,
+              2
+            ],
+            [
+              3,
+              38,
+              6
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              12,
+              -8
+            ],
+            [
+              32,
+              -20
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              4
+            ],
+            [
+              32,
+              4
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              12,
+              4
+            ],
+            [
+              2,
+              32,
+              4
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              14,
+              -10
+            ],
+            [
+              30,
+              -18
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              2
+            ],
+            [
+              28,
+              6
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              16,
+              2
+            ],
+            [
+              3,
+              28,
+              6
+            ]
+          ]
+        }
+      ],
+      "within_each_system_pairwise_inequivalent": true
+    },
+    {
+      "ambient_diffeomorphism_orbits": 14,
+      "collision_orbits": [
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 1,
+              "r": 0
+            },
+            {
+              "edge": 1,
+              "r": 1
+            },
+            {
+              "edge": 1,
+              "r": 2
+            }
+          ],
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              67,
+              -39
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              62,
+              9
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              5,
+              62,
+              9
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 2,
+              "r": 0
+            },
+            {
+              "edge": 2,
+              "r": 1
+            }
+          ],
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              60,
+              -36
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              58,
+              6
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              4,
+              58,
+              6
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 5,
+              "r": 0
+            },
+            {
+              "edge": 5,
+              "r": 1
+            },
+            {
+              "edge": 5,
+              "r": 2
+            }
+          ],
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              55,
+              -31
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              48,
+              11
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              5,
+              48,
+              11
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 4,
+              "r": 0
+            },
+            {
+              "edge": 4,
+              "r": 1
+            }
+          ],
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              36,
+              -20
+            ]
+          ],
+          "side_types": [
+            [
+              30,
+              10
+            ],
+            [
+              36,
+              2
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              4,
+              30,
+              10
+            ]
+          ]
+        }
+      ],
+      "expected_orbits": 14,
+      "m": 3,
+      "neck_occurrences": 20,
+      "occurrences": [
+        {
+          "edge": 1,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              67,
+              -39
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              62,
+              9
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              5,
+              62,
+              9
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              60,
+              -36
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              58,
+              6
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              4,
+              58,
+              6
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              17,
+              -9
+            ],
+            [
+              53,
+              -33
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              9
+            ],
+            [
+              54,
+              3
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              12,
+              9
+            ],
+            [
+              3,
+              54,
+              3
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              36,
+              -20
+            ]
+          ],
+          "side_types": [
+            [
+              30,
+              10
+            ],
+            [
+              36,
+              2
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              4,
+              30,
+              10
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              55,
+              -31
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              48,
+              11
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              5,
+              48,
+              11
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              67,
+              -39
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              62,
+              9
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              5,
+              62,
+              9
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              60,
+              -36
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              58,
+              6
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              4,
+              58,
+              6
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              18,
+              -10
+            ],
+            [
+              52,
+              -32
+            ]
+          ],
+          "side_types": [
+            [
+              14,
+              8
+            ],
+            [
+              52,
+              4
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              14,
+              8
+            ],
+            [
+              3,
+              52,
+              4
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              36,
+              -20
+            ]
+          ],
+          "side_types": [
+            [
+              30,
+              10
+            ],
+            [
+              36,
+              2
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              4,
+              30,
+              10
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              55,
+              -31
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              48,
+              11
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              5,
+              48,
+              11
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              67,
+              -39
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              62,
+              9
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              5,
+              62,
+              9
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              11,
+              -7
+            ],
+            [
+              59,
+              -35
+            ]
+          ],
+          "side_types": [
+            [
+              10,
+              5
+            ],
+            [
+              56,
+              7
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              10,
+              5
+            ],
+            [
+              4,
+              56,
+              7
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              19,
+              -11
+            ],
+            [
+              51,
+              -31
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              7
+            ],
+            [
+              50,
+              5
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              16,
+              7
+            ],
+            [
+              3,
+              50,
+              5
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              33,
+              -21
+            ],
+            [
+              37,
+              -21
+            ]
+          ],
+          "side_types": [
+            [
+              32,
+              9
+            ],
+            [
+              34,
+              3
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              34,
+              3
+            ],
+            [
+              4,
+              32,
+              9
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              55,
+              -31
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              48,
+              11
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              5,
+              48,
+              11
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              4,
+              -4
+            ],
+            [
+              66,
+              -38
+            ]
+          ],
+          "side_types": [
+            [
+              6,
+              2
+            ],
+            [
+              60,
+              10
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              6,
+              2
+            ],
+            [
+              5,
+              60,
+              10
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              12,
+              -8
+            ],
+            [
+              58,
+              -34
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              4
+            ],
+            [
+              54,
+              8
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              12,
+              4
+            ],
+            [
+              4,
+              54,
+              8
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              20,
+              -12
+            ],
+            [
+              50,
+              -30
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              6
+            ],
+            [
+              48,
+              6
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              18,
+              6
+            ],
+            [
+              3,
+              48,
+              6
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              32,
+              -20
+            ],
+            [
+              38,
+              -22
+            ]
+          ],
+          "side_types": [
+            [
+              32,
+              4
+            ],
+            [
+              34,
+              8
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              32,
+              4
+            ],
+            [
+              4,
+              34,
+              8
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              14,
+              -10
+            ],
+            [
+              56,
+              -32
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              2
+            ],
+            [
+              50,
+              10
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              16,
+              2
+            ],
+            [
+              5,
+              50,
+              10
+            ]
+          ]
+        }
+      ],
+      "within_each_system_pairwise_inequivalent": true
+    },
+    {
+      "ambient_diffeomorphism_orbits": 23,
+      "collision_orbits": [
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 1,
+              "r": 0
+            },
+            {
+              "edge": 1,
+              "r": 1
+            },
+            {
+              "edge": 1,
+              "r": 2
+            },
+            {
+              "edge": 1,
+              "r": 3
+            }
+          ],
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              93,
+              -53
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              84,
+              13
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              7,
+              84,
+              13
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 2,
+              "r": 0
+            },
+            {
+              "edge": 2,
+              "r": 1
+            },
+            {
+              "edge": 2,
+              "r": 2
+            }
+          ],
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              86,
+              -50
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              80,
+              10
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              6,
+              80,
+              10
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 3,
+              "r": 0
+            },
+            {
+              "edge": 3,
+              "r": 1
+            }
+          ],
+          "side_euler_signature": [
+            [
+              17,
+              -9
+            ],
+            [
+              79,
+              -47
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              9
+            ],
+            [
+              76,
+              7
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              12,
+              9
+            ],
+            [
+              5,
+              76,
+              7
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 7,
+              "r": 0
+            },
+            {
+              "edge": 7,
+              "r": 1
+            },
+            {
+              "edge": 7,
+              "r": 2
+            },
+            {
+              "edge": 7,
+              "r": 3
+            }
+          ],
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              81,
+              -45
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              70,
+              15
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              7,
+              70,
+              15
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 5,
+              "r": 0
+            },
+            {
+              "edge": 5,
+              "r": 1
+            }
+          ],
+          "side_euler_signature": [
+            [
+              43,
+              -23
+            ],
+            [
+              53,
+              -33
+            ]
+          ],
+          "side_types": [
+            [
+              34,
+              13
+            ],
+            [
+              54,
+              3
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              54,
+              3
+            ],
+            [
+              5,
+              34,
+              13
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 6,
+              "r": 0
+            },
+            {
+              "edge": 6,
+              "r": 1
+            },
+            {
+              "edge": 6,
+              "r": 2
+            }
+          ],
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              62,
+              -34
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              52,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              6,
+              52,
+              14
+            ]
+          ]
+        }
+      ],
+      "expected_orbits": 23,
+      "m": 4,
+      "neck_occurrences": 35,
+      "occurrences": [
+        {
+          "edge": 1,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              93,
+              -53
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              84,
+              13
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              7,
+              84,
+              13
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              86,
+              -50
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              80,
+              10
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              6,
+              80,
+              10
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              17,
+              -9
+            ],
+            [
+              79,
+              -47
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              9
+            ],
+            [
+              76,
+              7
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              12,
+              9
+            ],
+            [
+              5,
+              76,
+              7
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              24,
+              -12
+            ],
+            [
+              72,
+              -44
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              12
+            ],
+            [
+              72,
+              4
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              16,
+              12
+            ],
+            [
+              4,
+              72,
+              4
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              43,
+              -23
+            ],
+            [
+              53,
+              -33
+            ]
+          ],
+          "side_types": [
+            [
+              34,
+              13
+            ],
+            [
+              54,
+              3
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              54,
+              3
+            ],
+            [
+              5,
+              34,
+              13
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              62,
+              -34
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              52,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              6,
+              52,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              81,
+              -45
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              70,
+              15
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              7,
+              70,
+              15
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              93,
+              -53
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              84,
+              13
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              7,
+              84,
+              13
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              86,
+              -50
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              80,
+              10
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              6,
+              80,
+              10
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              17,
+              -9
+            ],
+            [
+              79,
+              -47
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              9
+            ],
+            [
+              76,
+              7
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              12,
+              9
+            ],
+            [
+              5,
+              76,
+              7
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              25,
+              -13
+            ],
+            [
+              71,
+              -43
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              11
+            ],
+            [
+              70,
+              5
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              18,
+              11
+            ],
+            [
+              4,
+              70,
+              5
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              43,
+              -23
+            ],
+            [
+              53,
+              -33
+            ]
+          ],
+          "side_types": [
+            [
+              34,
+              13
+            ],
+            [
+              54,
+              3
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              54,
+              3
+            ],
+            [
+              5,
+              34,
+              13
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              62,
+              -34
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              52,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              6,
+              52,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              81,
+              -45
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              70,
+              15
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              7,
+              70,
+              15
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              93,
+              -53
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              84,
+              13
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              7,
+              84,
+              13
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              86,
+              -50
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              80,
+              10
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              6,
+              80,
+              10
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              18,
+              -10
+            ],
+            [
+              78,
+              -46
+            ]
+          ],
+          "side_types": [
+            [
+              14,
+              8
+            ],
+            [
+              74,
+              8
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              14,
+              8
+            ],
+            [
+              5,
+              74,
+              8
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              26,
+              -14
+            ],
+            [
+              70,
+              -42
+            ]
+          ],
+          "side_types": [
+            [
+              20,
+              10
+            ],
+            [
+              68,
+              6
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              20,
+              10
+            ],
+            [
+              4,
+              68,
+              6
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              44,
+              -24
+            ],
+            [
+              52,
+              -32
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              12
+            ],
+            [
+              52,
+              4
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              52,
+              4
+            ],
+            [
+              5,
+              36,
+              12
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              62,
+              -34
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              52,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              6,
+              52,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              81,
+              -45
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              70,
+              15
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              7,
+              70,
+              15
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              93,
+              -53
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              84,
+              13
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              7,
+              84,
+              13
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              11,
+              -7
+            ],
+            [
+              85,
+              -49
+            ]
+          ],
+          "side_types": [
+            [
+              10,
+              5
+            ],
+            [
+              78,
+              11
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              10,
+              5
+            ],
+            [
+              6,
+              78,
+              11
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              19,
+              -11
+            ],
+            [
+              77,
+              -45
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              7
+            ],
+            [
+              72,
+              9
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              16,
+              7
+            ],
+            [
+              5,
+              72,
+              9
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              27,
+              -15
+            ],
+            [
+              69,
+              -41
+            ]
+          ],
+          "side_types": [
+            [
+              22,
+              9
+            ],
+            [
+              66,
+              7
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              22,
+              9
+            ],
+            [
+              4,
+              66,
+              7
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              45,
+              -25
+            ],
+            [
+              51,
+              -31
+            ]
+          ],
+          "side_types": [
+            [
+              38,
+              11
+            ],
+            [
+              50,
+              5
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              50,
+              5
+            ],
+            [
+              5,
+              38,
+              11
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              33,
+              -21
+            ],
+            [
+              63,
+              -35
+            ]
+          ],
+          "side_types": [
+            [
+              34,
+              3
+            ],
+            [
+              54,
+              13
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              34,
+              3
+            ],
+            [
+              6,
+              54,
+              13
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              81,
+              -45
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              70,
+              15
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              7,
+              70,
+              15
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              4,
+              -4
+            ],
+            [
+              92,
+              -52
+            ]
+          ],
+          "side_types": [
+            [
+              6,
+              2
+            ],
+            [
+              82,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              6,
+              2
+            ],
+            [
+              7,
+              82,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              12,
+              -8
+            ],
+            [
+              84,
+              -48
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              4
+            ],
+            [
+              76,
+              12
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              12,
+              4
+            ],
+            [
+              6,
+              76,
+              12
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              20,
+              -12
+            ],
+            [
+              76,
+              -44
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              6
+            ],
+            [
+              70,
+              10
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              18,
+              6
+            ],
+            [
+              5,
+              70,
+              10
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              28,
+              -16
+            ],
+            [
+              68,
+              -40
+            ]
+          ],
+          "side_types": [
+            [
+              24,
+              8
+            ],
+            [
+              64,
+              8
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              24,
+              8
+            ],
+            [
+              4,
+              64,
+              8
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              46,
+              -26
+            ],
+            [
+              50,
+              -30
+            ]
+          ],
+          "side_types": [
+            [
+              40,
+              10
+            ],
+            [
+              48,
+              6
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              48,
+              6
+            ],
+            [
+              5,
+              40,
+              10
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              32,
+              -20
+            ],
+            [
+              64,
+              -36
+            ]
+          ],
+          "side_types": [
+            [
+              32,
+              4
+            ],
+            [
+              56,
+              12
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              32,
+              4
+            ],
+            [
+              6,
+              56,
+              12
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              14,
+              -10
+            ],
+            [
+              82,
+              -46
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              2
+            ],
+            [
+              72,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              16,
+              2
+            ],
+            [
+              7,
+              72,
+              14
+            ]
+          ]
+        }
+      ],
+      "within_each_system_pairwise_inequivalent": true
+    },
+    {
+      "ambient_diffeomorphism_orbits": 34,
+      "collision_orbits": [
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 1,
+              "r": 0
+            },
+            {
+              "edge": 1,
+              "r": 1
+            },
+            {
+              "edge": 1,
+              "r": 2
+            },
+            {
+              "edge": 1,
+              "r": 3
+            },
+            {
+              "edge": 1,
+              "r": 4
+            }
+          ],
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              119,
+              -67
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              106,
+              17
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              9,
+              106,
+              17
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 2,
+              "r": 0
+            },
+            {
+              "edge": 2,
+              "r": 1
+            },
+            {
+              "edge": 2,
+              "r": 2
+            },
+            {
+              "edge": 2,
+              "r": 3
+            }
+          ],
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              112,
+              -64
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              102,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              8,
+              102,
+              14
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 3,
+              "r": 0
+            },
+            {
+              "edge": 3,
+              "r": 1
+            },
+            {
+              "edge": 3,
+              "r": 2
+            }
+          ],
+          "side_euler_signature": [
+            [
+              17,
+              -9
+            ],
+            [
+              105,
+              -61
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              9
+            ],
+            [
+              98,
+              11
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              12,
+              9
+            ],
+            [
+              7,
+              98,
+              11
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 4,
+              "r": 0
+            },
+            {
+              "edge": 4,
+              "r": 1
+            }
+          ],
+          "side_euler_signature": [
+            [
+              24,
+              -12
+            ],
+            [
+              98,
+              -58
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              12
+            ],
+            [
+              94,
+              8
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              16,
+              12
+            ],
+            [
+              6,
+              94,
+              8
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 9,
+              "r": 0
+            },
+            {
+              "edge": 9,
+              "r": 1
+            },
+            {
+              "edge": 9,
+              "r": 2
+            },
+            {
+              "edge": 9,
+              "r": 3
+            },
+            {
+              "edge": 9,
+              "r": 4
+            }
+          ],
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              107,
+              -59
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              92,
+              19
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              9,
+              92,
+              19
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 8,
+              "r": 0
+            },
+            {
+              "edge": 8,
+              "r": 1
+            },
+            {
+              "edge": 8,
+              "r": 2
+            },
+            {
+              "edge": 8,
+              "r": 3
+            }
+          ],
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              88,
+              -48
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              74,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              8,
+              74,
+              18
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 6,
+              "r": 0
+            },
+            {
+              "edge": 6,
+              "r": 1
+            }
+          ],
+          "side_euler_signature": [
+            [
+              50,
+              -26
+            ],
+            [
+              72,
+              -44
+            ]
+          ],
+          "side_types": [
+            [
+              38,
+              16
+            ],
+            [
+              72,
+              4
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              72,
+              4
+            ],
+            [
+              6,
+              38,
+              16
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 7,
+              "r": 0
+            },
+            {
+              "edge": 7,
+              "r": 1
+            },
+            {
+              "edge": 7,
+              "r": 2
+            }
+          ],
+          "side_euler_signature": [
+            [
+              53,
+              -33
+            ],
+            [
+              69,
+              -37
+            ]
+          ],
+          "side_types": [
+            [
+              54,
+              3
+            ],
+            [
+              56,
+              17
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              54,
+              3
+            ],
+            [
+              7,
+              56,
+              17
+            ]
+          ]
+        }
+      ],
+      "expected_orbits": 34,
+      "m": 5,
+      "neck_occurrences": 54,
+      "occurrences": [
+        {
+          "edge": 1,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              119,
+              -67
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              106,
+              17
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              9,
+              106,
+              17
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              112,
+              -64
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              102,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              8,
+              102,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              17,
+              -9
+            ],
+            [
+              105,
+              -61
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              9
+            ],
+            [
+              98,
+              11
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              12,
+              9
+            ],
+            [
+              7,
+              98,
+              11
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              24,
+              -12
+            ],
+            [
+              98,
+              -58
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              12
+            ],
+            [
+              94,
+              8
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              16,
+              12
+            ],
+            [
+              6,
+              94,
+              8
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              31,
+              -15
+            ],
+            [
+              91,
+              -55
+            ]
+          ],
+          "side_types": [
+            [
+              20,
+              15
+            ],
+            [
+              90,
+              5
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              20,
+              15
+            ],
+            [
+              5,
+              90,
+              5
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              50,
+              -26
+            ],
+            [
+              72,
+              -44
+            ]
+          ],
+          "side_types": [
+            [
+              38,
+              16
+            ],
+            [
+              72,
+              4
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              72,
+              4
+            ],
+            [
+              6,
+              38,
+              16
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              53,
+              -33
+            ],
+            [
+              69,
+              -37
+            ]
+          ],
+          "side_types": [
+            [
+              54,
+              3
+            ],
+            [
+              56,
+              17
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              54,
+              3
+            ],
+            [
+              7,
+              56,
+              17
+            ]
+          ]
+        },
+        {
+          "edge": 8,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              88,
+              -48
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              74,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              8,
+              74,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 9,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              107,
+              -59
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              92,
+              19
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              9,
+              92,
+              19
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              119,
+              -67
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              106,
+              17
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              9,
+              106,
+              17
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              112,
+              -64
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              102,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              8,
+              102,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              17,
+              -9
+            ],
+            [
+              105,
+              -61
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              9
+            ],
+            [
+              98,
+              11
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              12,
+              9
+            ],
+            [
+              7,
+              98,
+              11
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              24,
+              -12
+            ],
+            [
+              98,
+              -58
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              12
+            ],
+            [
+              94,
+              8
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              16,
+              12
+            ],
+            [
+              6,
+              94,
+              8
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              32,
+              -16
+            ],
+            [
+              90,
+              -54
+            ]
+          ],
+          "side_types": [
+            [
+              22,
+              14
+            ],
+            [
+              88,
+              6
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              22,
+              14
+            ],
+            [
+              5,
+              88,
+              6
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              50,
+              -26
+            ],
+            [
+              72,
+              -44
+            ]
+          ],
+          "side_types": [
+            [
+              38,
+              16
+            ],
+            [
+              72,
+              4
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              72,
+              4
+            ],
+            [
+              6,
+              38,
+              16
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              53,
+              -33
+            ],
+            [
+              69,
+              -37
+            ]
+          ],
+          "side_types": [
+            [
+              54,
+              3
+            ],
+            [
+              56,
+              17
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              54,
+              3
+            ],
+            [
+              7,
+              56,
+              17
+            ]
+          ]
+        },
+        {
+          "edge": 8,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              88,
+              -48
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              74,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              8,
+              74,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 9,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              107,
+              -59
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              92,
+              19
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              9,
+              92,
+              19
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              119,
+              -67
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              106,
+              17
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              9,
+              106,
+              17
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              112,
+              -64
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              102,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              8,
+              102,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              17,
+              -9
+            ],
+            [
+              105,
+              -61
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              9
+            ],
+            [
+              98,
+              11
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              12,
+              9
+            ],
+            [
+              7,
+              98,
+              11
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              25,
+              -13
+            ],
+            [
+              97,
+              -57
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              11
+            ],
+            [
+              92,
+              9
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              18,
+              11
+            ],
+            [
+              6,
+              92,
+              9
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              33,
+              -17
+            ],
+            [
+              89,
+              -53
+            ]
+          ],
+          "side_types": [
+            [
+              24,
+              13
+            ],
+            [
+              86,
+              7
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              24,
+              13
+            ],
+            [
+              5,
+              86,
+              7
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              51,
+              -27
+            ],
+            [
+              71,
+              -43
+            ]
+          ],
+          "side_types": [
+            [
+              40,
+              15
+            ],
+            [
+              70,
+              5
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              70,
+              5
+            ],
+            [
+              6,
+              40,
+              15
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              53,
+              -33
+            ],
+            [
+              69,
+              -37
+            ]
+          ],
+          "side_types": [
+            [
+              54,
+              3
+            ],
+            [
+              56,
+              17
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              54,
+              3
+            ],
+            [
+              7,
+              56,
+              17
+            ]
+          ]
+        },
+        {
+          "edge": 8,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              88,
+              -48
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              74,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              8,
+              74,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 9,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              107,
+              -59
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              92,
+              19
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              9,
+              92,
+              19
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              119,
+              -67
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              106,
+              17
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              9,
+              106,
+              17
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              112,
+              -64
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              102,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              8,
+              102,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              18,
+              -10
+            ],
+            [
+              104,
+              -60
+            ]
+          ],
+          "side_types": [
+            [
+              14,
+              8
+            ],
+            [
+              96,
+              12
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              14,
+              8
+            ],
+            [
+              7,
+              96,
+              12
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              26,
+              -14
+            ],
+            [
+              96,
+              -56
+            ]
+          ],
+          "side_types": [
+            [
+              20,
+              10
+            ],
+            [
+              90,
+              10
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              20,
+              10
+            ],
+            [
+              6,
+              90,
+              10
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              34,
+              -18
+            ],
+            [
+              88,
+              -52
+            ]
+          ],
+          "side_types": [
+            [
+              26,
+              12
+            ],
+            [
+              84,
+              8
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              26,
+              12
+            ],
+            [
+              5,
+              84,
+              8
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              52,
+              -28
+            ],
+            [
+              70,
+              -42
+            ]
+          ],
+          "side_types": [
+            [
+              42,
+              14
+            ],
+            [
+              68,
+              6
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              68,
+              6
+            ],
+            [
+              6,
+              42,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              52,
+              -32
+            ],
+            [
+              70,
+              -38
+            ]
+          ],
+          "side_types": [
+            [
+              52,
+              4
+            ],
+            [
+              58,
+              16
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              52,
+              4
+            ],
+            [
+              7,
+              58,
+              16
+            ]
+          ]
+        },
+        {
+          "edge": 8,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              88,
+              -48
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              74,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              8,
+              74,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 9,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              107,
+              -59
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              92,
+              19
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              9,
+              92,
+              19
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              119,
+              -67
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              106,
+              17
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              9,
+              106,
+              17
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              11,
+              -7
+            ],
+            [
+              111,
+              -63
+            ]
+          ],
+          "side_types": [
+            [
+              10,
+              5
+            ],
+            [
+              100,
+              15
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              10,
+              5
+            ],
+            [
+              8,
+              100,
+              15
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              19,
+              -11
+            ],
+            [
+              103,
+              -59
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              7
+            ],
+            [
+              94,
+              13
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              16,
+              7
+            ],
+            [
+              7,
+              94,
+              13
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              27,
+              -15
+            ],
+            [
+              95,
+              -55
+            ]
+          ],
+          "side_types": [
+            [
+              22,
+              9
+            ],
+            [
+              88,
+              11
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              22,
+              9
+            ],
+            [
+              6,
+              88,
+              11
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              35,
+              -19
+            ],
+            [
+              87,
+              -51
+            ]
+          ],
+          "side_types": [
+            [
+              28,
+              11
+            ],
+            [
+              82,
+              9
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              28,
+              11
+            ],
+            [
+              5,
+              82,
+              9
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              53,
+              -29
+            ],
+            [
+              69,
+              -41
+            ]
+          ],
+          "side_types": [
+            [
+              44,
+              13
+            ],
+            [
+              66,
+              7
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              66,
+              7
+            ],
+            [
+              6,
+              44,
+              13
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              51,
+              -31
+            ],
+            [
+              71,
+              -39
+            ]
+          ],
+          "side_types": [
+            [
+              50,
+              5
+            ],
+            [
+              60,
+              15
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              50,
+              5
+            ],
+            [
+              7,
+              60,
+              15
+            ]
+          ]
+        },
+        {
+          "edge": 8,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              33,
+              -21
+            ],
+            [
+              89,
+              -49
+            ]
+          ],
+          "side_types": [
+            [
+              34,
+              3
+            ],
+            [
+              76,
+              17
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              34,
+              3
+            ],
+            [
+              8,
+              76,
+              17
+            ]
+          ]
+        },
+        {
+          "edge": 9,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              107,
+              -59
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              92,
+              19
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              9,
+              92,
+              19
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              4,
+              -4
+            ],
+            [
+              118,
+              -66
+            ]
+          ],
+          "side_types": [
+            [
+              6,
+              2
+            ],
+            [
+              104,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              6,
+              2
+            ],
+            [
+              9,
+              104,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              12,
+              -8
+            ],
+            [
+              110,
+              -62
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              4
+            ],
+            [
+              98,
+              16
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              12,
+              4
+            ],
+            [
+              8,
+              98,
+              16
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              20,
+              -12
+            ],
+            [
+              102,
+              -58
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              6
+            ],
+            [
+              92,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              18,
+              6
+            ],
+            [
+              7,
+              92,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              28,
+              -16
+            ],
+            [
+              94,
+              -54
+            ]
+          ],
+          "side_types": [
+            [
+              24,
+              8
+            ],
+            [
+              86,
+              12
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              24,
+              8
+            ],
+            [
+              6,
+              86,
+              12
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              36,
+              -20
+            ],
+            [
+              86,
+              -50
+            ]
+          ],
+          "side_types": [
+            [
+              30,
+              10
+            ],
+            [
+              80,
+              10
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              30,
+              10
+            ],
+            [
+              5,
+              80,
+              10
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              54,
+              -30
+            ],
+            [
+              68,
+              -40
+            ]
+          ],
+          "side_types": [
+            [
+              46,
+              12
+            ],
+            [
+              64,
+              8
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              64,
+              8
+            ],
+            [
+              6,
+              46,
+              12
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              50,
+              -30
+            ],
+            [
+              72,
+              -40
+            ]
+          ],
+          "side_types": [
+            [
+              48,
+              6
+            ],
+            [
+              62,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              48,
+              6
+            ],
+            [
+              7,
+              62,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 8,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              32,
+              -20
+            ],
+            [
+              90,
+              -50
+            ]
+          ],
+          "side_types": [
+            [
+              32,
+              4
+            ],
+            [
+              78,
+              16
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              32,
+              4
+            ],
+            [
+              8,
+              78,
+              16
+            ]
+          ]
+        },
+        {
+          "edge": 9,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              14,
+              -10
+            ],
+            [
+              108,
+              -60
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              2
+            ],
+            [
+              94,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              16,
+              2
+            ],
+            [
+              9,
+              94,
+              18
+            ]
+          ]
+        }
+      ],
+      "within_each_system_pairwise_inequivalent": true
+    },
+    {
+      "ambient_diffeomorphism_orbits": 47,
+      "collision_orbits": [
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 1,
+              "r": 0
+            },
+            {
+              "edge": 1,
+              "r": 1
+            },
+            {
+              "edge": 1,
+              "r": 2
+            },
+            {
+              "edge": 1,
+              "r": 3
+            },
+            {
+              "edge": 1,
+              "r": 4
+            },
+            {
+              "edge": 1,
+              "r": 5
+            }
+          ],
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              145,
+              -81
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              128,
+              21
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              11,
+              128,
+              21
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 2,
+              "r": 0
+            },
+            {
+              "edge": 2,
+              "r": 1
+            },
+            {
+              "edge": 2,
+              "r": 2
+            },
+            {
+              "edge": 2,
+              "r": 3
+            },
+            {
+              "edge": 2,
+              "r": 4
+            }
+          ],
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              138,
+              -78
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              124,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              10,
+              124,
+              18
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 3,
+              "r": 0
+            },
+            {
+              "edge": 3,
+              "r": 1
+            },
+            {
+              "edge": 3,
+              "r": 2
+            },
+            {
+              "edge": 3,
+              "r": 3
+            }
+          ],
+          "side_euler_signature": [
+            [
+              17,
+              -9
+            ],
+            [
+              131,
+              -75
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              9
+            ],
+            [
+              120,
+              15
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              12,
+              9
+            ],
+            [
+              9,
+              120,
+              15
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 4,
+              "r": 0
+            },
+            {
+              "edge": 4,
+              "r": 1
+            },
+            {
+              "edge": 4,
+              "r": 2
+            }
+          ],
+          "side_euler_signature": [
+            [
+              24,
+              -12
+            ],
+            [
+              124,
+              -72
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              12
+            ],
+            [
+              116,
+              12
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              16,
+              12
+            ],
+            [
+              8,
+              116,
+              12
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 11,
+              "r": 0
+            },
+            {
+              "edge": 11,
+              "r": 1
+            },
+            {
+              "edge": 11,
+              "r": 2
+            },
+            {
+              "edge": 11,
+              "r": 3
+            },
+            {
+              "edge": 11,
+              "r": 4
+            },
+            {
+              "edge": 11,
+              "r": 5
+            }
+          ],
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              133,
+              -73
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              114,
+              23
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              11,
+              114,
+              23
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 5,
+              "r": 0
+            },
+            {
+              "edge": 5,
+              "r": 1
+            }
+          ],
+          "side_euler_signature": [
+            [
+              31,
+              -15
+            ],
+            [
+              117,
+              -69
+            ]
+          ],
+          "side_types": [
+            [
+              20,
+              15
+            ],
+            [
+              112,
+              9
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              20,
+              15
+            ],
+            [
+              7,
+              112,
+              9
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 10,
+              "r": 0
+            },
+            {
+              "edge": 10,
+              "r": 1
+            },
+            {
+              "edge": 10,
+              "r": 2
+            },
+            {
+              "edge": 10,
+              "r": 3
+            },
+            {
+              "edge": 10,
+              "r": 4
+            }
+          ],
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              114,
+              -62
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              96,
+              22
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              10,
+              96,
+              22
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 7,
+              "r": 0
+            },
+            {
+              "edge": 7,
+              "r": 1
+            }
+          ],
+          "side_euler_signature": [
+            [
+              57,
+              -29
+            ],
+            [
+              91,
+              -55
+            ]
+          ],
+          "side_types": [
+            [
+              42,
+              19
+            ],
+            [
+              90,
+              5
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              90,
+              5
+            ],
+            [
+              7,
+              42,
+              19
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 9,
+              "r": 0
+            },
+            {
+              "edge": 9,
+              "r": 1
+            },
+            {
+              "edge": 9,
+              "r": 2
+            },
+            {
+              "edge": 9,
+              "r": 3
+            }
+          ],
+          "side_euler_signature": [
+            [
+              53,
+              -33
+            ],
+            [
+              95,
+              -51
+            ]
+          ],
+          "side_types": [
+            [
+              54,
+              3
+            ],
+            [
+              78,
+              21
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              54,
+              3
+            ],
+            [
+              9,
+              78,
+              21
+            ]
+          ]
+        },
+        {
+          "boundary_power_check": true,
+          "occurrences": [
+            {
+              "edge": 8,
+              "r": 0
+            },
+            {
+              "edge": 8,
+              "r": 1
+            },
+            {
+              "edge": 8,
+              "r": 2
+            }
+          ],
+          "side_euler_signature": [
+            [
+              72,
+              -44
+            ],
+            [
+              76,
+              -40
+            ]
+          ],
+          "side_types": [
+            [
+              60,
+              20
+            ],
+            [
+              72,
+              4
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              72,
+              4
+            ],
+            [
+              8,
+              60,
+              20
+            ]
+          ]
+        }
+      ],
+      "expected_orbits": 47,
+      "m": 6,
+      "neck_occurrences": 77,
+      "occurrences": [
+        {
+          "edge": 1,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              145,
+              -81
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              128,
+              21
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              11,
+              128,
+              21
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              138,
+              -78
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              124,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              10,
+              124,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              17,
+              -9
+            ],
+            [
+              131,
+              -75
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              9
+            ],
+            [
+              120,
+              15
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              12,
+              9
+            ],
+            [
+              9,
+              120,
+              15
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              24,
+              -12
+            ],
+            [
+              124,
+              -72
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              12
+            ],
+            [
+              116,
+              12
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              16,
+              12
+            ],
+            [
+              8,
+              116,
+              12
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              31,
+              -15
+            ],
+            [
+              117,
+              -69
+            ]
+          ],
+          "side_types": [
+            [
+              20,
+              15
+            ],
+            [
+              112,
+              9
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              20,
+              15
+            ],
+            [
+              7,
+              112,
+              9
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              38,
+              -18
+            ],
+            [
+              110,
+              -66
+            ]
+          ],
+          "side_types": [
+            [
+              24,
+              18
+            ],
+            [
+              108,
+              6
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              6,
+              24,
+              18
+            ],
+            [
+              6,
+              108,
+              6
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              57,
+              -29
+            ],
+            [
+              91,
+              -55
+            ]
+          ],
+          "side_types": [
+            [
+              42,
+              19
+            ],
+            [
+              90,
+              5
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              90,
+              5
+            ],
+            [
+              7,
+              42,
+              19
+            ]
+          ]
+        },
+        {
+          "edge": 8,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              72,
+              -44
+            ],
+            [
+              76,
+              -40
+            ]
+          ],
+          "side_types": [
+            [
+              60,
+              20
+            ],
+            [
+              72,
+              4
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              72,
+              4
+            ],
+            [
+              8,
+              60,
+              20
+            ]
+          ]
+        },
+        {
+          "edge": 9,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              53,
+              -33
+            ],
+            [
+              95,
+              -51
+            ]
+          ],
+          "side_types": [
+            [
+              54,
+              3
+            ],
+            [
+              78,
+              21
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              54,
+              3
+            ],
+            [
+              9,
+              78,
+              21
+            ]
+          ]
+        },
+        {
+          "edge": 10,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              114,
+              -62
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              96,
+              22
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              10,
+              96,
+              22
+            ]
+          ]
+        },
+        {
+          "edge": 11,
+          "r": 0,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              133,
+              -73
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              114,
+              23
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              11,
+              114,
+              23
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              145,
+              -81
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              128,
+              21
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              11,
+              128,
+              21
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              138,
+              -78
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              124,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              10,
+              124,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              17,
+              -9
+            ],
+            [
+              131,
+              -75
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              9
+            ],
+            [
+              120,
+              15
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              12,
+              9
+            ],
+            [
+              9,
+              120,
+              15
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              24,
+              -12
+            ],
+            [
+              124,
+              -72
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              12
+            ],
+            [
+              116,
+              12
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              16,
+              12
+            ],
+            [
+              8,
+              116,
+              12
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              31,
+              -15
+            ],
+            [
+              117,
+              -69
+            ]
+          ],
+          "side_types": [
+            [
+              20,
+              15
+            ],
+            [
+              112,
+              9
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              20,
+              15
+            ],
+            [
+              7,
+              112,
+              9
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              39,
+              -19
+            ],
+            [
+              109,
+              -65
+            ]
+          ],
+          "side_types": [
+            [
+              26,
+              17
+            ],
+            [
+              106,
+              7
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              6,
+              26,
+              17
+            ],
+            [
+              6,
+              106,
+              7
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              57,
+              -29
+            ],
+            [
+              91,
+              -55
+            ]
+          ],
+          "side_types": [
+            [
+              42,
+              19
+            ],
+            [
+              90,
+              5
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              90,
+              5
+            ],
+            [
+              7,
+              42,
+              19
+            ]
+          ]
+        },
+        {
+          "edge": 8,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              72,
+              -44
+            ],
+            [
+              76,
+              -40
+            ]
+          ],
+          "side_types": [
+            [
+              60,
+              20
+            ],
+            [
+              72,
+              4
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              72,
+              4
+            ],
+            [
+              8,
+              60,
+              20
+            ]
+          ]
+        },
+        {
+          "edge": 9,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              53,
+              -33
+            ],
+            [
+              95,
+              -51
+            ]
+          ],
+          "side_types": [
+            [
+              54,
+              3
+            ],
+            [
+              78,
+              21
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              54,
+              3
+            ],
+            [
+              9,
+              78,
+              21
+            ]
+          ]
+        },
+        {
+          "edge": 10,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              114,
+              -62
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              96,
+              22
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              10,
+              96,
+              22
+            ]
+          ]
+        },
+        {
+          "edge": 11,
+          "r": 1,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              133,
+              -73
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              114,
+              23
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              11,
+              114,
+              23
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              145,
+              -81
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              128,
+              21
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              11,
+              128,
+              21
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              138,
+              -78
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              124,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              10,
+              124,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              17,
+              -9
+            ],
+            [
+              131,
+              -75
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              9
+            ],
+            [
+              120,
+              15
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              12,
+              9
+            ],
+            [
+              9,
+              120,
+              15
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              24,
+              -12
+            ],
+            [
+              124,
+              -72
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              12
+            ],
+            [
+              116,
+              12
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              16,
+              12
+            ],
+            [
+              8,
+              116,
+              12
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              32,
+              -16
+            ],
+            [
+              116,
+              -68
+            ]
+          ],
+          "side_types": [
+            [
+              22,
+              14
+            ],
+            [
+              110,
+              10
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              22,
+              14
+            ],
+            [
+              7,
+              110,
+              10
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              40,
+              -20
+            ],
+            [
+              108,
+              -64
+            ]
+          ],
+          "side_types": [
+            [
+              28,
+              16
+            ],
+            [
+              104,
+              8
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              6,
+              28,
+              16
+            ],
+            [
+              6,
+              104,
+              8
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              58,
+              -30
+            ],
+            [
+              90,
+              -54
+            ]
+          ],
+          "side_types": [
+            [
+              44,
+              18
+            ],
+            [
+              88,
+              6
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              88,
+              6
+            ],
+            [
+              7,
+              44,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 8,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              72,
+              -44
+            ],
+            [
+              76,
+              -40
+            ]
+          ],
+          "side_types": [
+            [
+              60,
+              20
+            ],
+            [
+              72,
+              4
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              72,
+              4
+            ],
+            [
+              8,
+              60,
+              20
+            ]
+          ]
+        },
+        {
+          "edge": 9,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              53,
+              -33
+            ],
+            [
+              95,
+              -51
+            ]
+          ],
+          "side_types": [
+            [
+              54,
+              3
+            ],
+            [
+              78,
+              21
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              54,
+              3
+            ],
+            [
+              9,
+              78,
+              21
+            ]
+          ]
+        },
+        {
+          "edge": 10,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              114,
+              -62
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              96,
+              22
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              10,
+              96,
+              22
+            ]
+          ]
+        },
+        {
+          "edge": 11,
+          "r": 2,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              133,
+              -73
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              114,
+              23
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              11,
+              114,
+              23
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              145,
+              -81
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              128,
+              21
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              11,
+              128,
+              21
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              138,
+              -78
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              124,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              10,
+              124,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              17,
+              -9
+            ],
+            [
+              131,
+              -75
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              9
+            ],
+            [
+              120,
+              15
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              12,
+              9
+            ],
+            [
+              9,
+              120,
+              15
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              25,
+              -13
+            ],
+            [
+              123,
+              -71
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              11
+            ],
+            [
+              114,
+              13
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              18,
+              11
+            ],
+            [
+              8,
+              114,
+              13
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              33,
+              -17
+            ],
+            [
+              115,
+              -67
+            ]
+          ],
+          "side_types": [
+            [
+              24,
+              13
+            ],
+            [
+              108,
+              11
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              24,
+              13
+            ],
+            [
+              7,
+              108,
+              11
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              41,
+              -21
+            ],
+            [
+              107,
+              -63
+            ]
+          ],
+          "side_types": [
+            [
+              30,
+              15
+            ],
+            [
+              102,
+              9
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              6,
+              30,
+              15
+            ],
+            [
+              6,
+              102,
+              9
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              59,
+              -31
+            ],
+            [
+              89,
+              -53
+            ]
+          ],
+          "side_types": [
+            [
+              46,
+              17
+            ],
+            [
+              86,
+              7
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              86,
+              7
+            ],
+            [
+              7,
+              46,
+              17
+            ]
+          ]
+        },
+        {
+          "edge": 8,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              71,
+              -43
+            ],
+            [
+              77,
+              -41
+            ]
+          ],
+          "side_types": [
+            [
+              62,
+              19
+            ],
+            [
+              70,
+              5
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              70,
+              5
+            ],
+            [
+              8,
+              62,
+              19
+            ]
+          ]
+        },
+        {
+          "edge": 9,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              53,
+              -33
+            ],
+            [
+              95,
+              -51
+            ]
+          ],
+          "side_types": [
+            [
+              54,
+              3
+            ],
+            [
+              78,
+              21
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              54,
+              3
+            ],
+            [
+              9,
+              78,
+              21
+            ]
+          ]
+        },
+        {
+          "edge": 10,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              114,
+              -62
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              96,
+              22
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              10,
+              96,
+              22
+            ]
+          ]
+        },
+        {
+          "edge": 11,
+          "r": 3,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              133,
+              -73
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              114,
+              23
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              11,
+              114,
+              23
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              145,
+              -81
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              128,
+              21
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              11,
+              128,
+              21
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              10,
+              -6
+            ],
+            [
+              138,
+              -78
+            ]
+          ],
+          "side_types": [
+            [
+              8,
+              6
+            ],
+            [
+              124,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              8,
+              6
+            ],
+            [
+              10,
+              124,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              18,
+              -10
+            ],
+            [
+              130,
+              -74
+            ]
+          ],
+          "side_types": [
+            [
+              14,
+              8
+            ],
+            [
+              118,
+              16
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              14,
+              8
+            ],
+            [
+              9,
+              118,
+              16
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              26,
+              -14
+            ],
+            [
+              122,
+              -70
+            ]
+          ],
+          "side_types": [
+            [
+              20,
+              10
+            ],
+            [
+              112,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              20,
+              10
+            ],
+            [
+              8,
+              112,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              34,
+              -18
+            ],
+            [
+              114,
+              -66
+            ]
+          ],
+          "side_types": [
+            [
+              26,
+              12
+            ],
+            [
+              106,
+              12
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              26,
+              12
+            ],
+            [
+              7,
+              106,
+              12
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              42,
+              -22
+            ],
+            [
+              106,
+              -62
+            ]
+          ],
+          "side_types": [
+            [
+              32,
+              14
+            ],
+            [
+              100,
+              10
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              6,
+              32,
+              14
+            ],
+            [
+              6,
+              100,
+              10
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              60,
+              -32
+            ],
+            [
+              88,
+              -52
+            ]
+          ],
+          "side_types": [
+            [
+              48,
+              16
+            ],
+            [
+              84,
+              8
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              84,
+              8
+            ],
+            [
+              7,
+              48,
+              16
+            ]
+          ]
+        },
+        {
+          "edge": 8,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              70,
+              -42
+            ],
+            [
+              78,
+              -42
+            ]
+          ],
+          "side_types": [
+            [
+              64,
+              18
+            ],
+            [
+              68,
+              6
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              68,
+              6
+            ],
+            [
+              8,
+              64,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 9,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              52,
+              -32
+            ],
+            [
+              96,
+              -52
+            ]
+          ],
+          "side_types": [
+            [
+              52,
+              4
+            ],
+            [
+              80,
+              20
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              52,
+              4
+            ],
+            [
+              9,
+              80,
+              20
+            ]
+          ]
+        },
+        {
+          "edge": 10,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              34,
+              -22
+            ],
+            [
+              114,
+              -62
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              2
+            ],
+            [
+              96,
+              22
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              36,
+              2
+            ],
+            [
+              10,
+              96,
+              22
+            ]
+          ]
+        },
+        {
+          "edge": 11,
+          "r": 4,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              133,
+              -73
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              114,
+              23
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              11,
+              114,
+              23
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              3,
+              -3
+            ],
+            [
+              145,
+              -81
+            ]
+          ],
+          "side_types": [
+            [
+              4,
+              3
+            ],
+            [
+              128,
+              21
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              4,
+              3
+            ],
+            [
+              11,
+              128,
+              21
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              11,
+              -7
+            ],
+            [
+              137,
+              -77
+            ]
+          ],
+          "side_types": [
+            [
+              10,
+              5
+            ],
+            [
+              122,
+              19
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              10,
+              5
+            ],
+            [
+              10,
+              122,
+              19
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              19,
+              -11
+            ],
+            [
+              129,
+              -73
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              7
+            ],
+            [
+              116,
+              17
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              16,
+              7
+            ],
+            [
+              9,
+              116,
+              17
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              27,
+              -15
+            ],
+            [
+              121,
+              -69
+            ]
+          ],
+          "side_types": [
+            [
+              22,
+              9
+            ],
+            [
+              110,
+              15
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              22,
+              9
+            ],
+            [
+              8,
+              110,
+              15
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              35,
+              -19
+            ],
+            [
+              113,
+              -65
+            ]
+          ],
+          "side_types": [
+            [
+              28,
+              11
+            ],
+            [
+              104,
+              13
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              28,
+              11
+            ],
+            [
+              7,
+              104,
+              13
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              43,
+              -23
+            ],
+            [
+              105,
+              -61
+            ]
+          ],
+          "side_types": [
+            [
+              34,
+              13
+            ],
+            [
+              98,
+              11
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              6,
+              34,
+              13
+            ],
+            [
+              6,
+              98,
+              11
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              61,
+              -33
+            ],
+            [
+              87,
+              -51
+            ]
+          ],
+          "side_types": [
+            [
+              50,
+              15
+            ],
+            [
+              82,
+              9
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              82,
+              9
+            ],
+            [
+              7,
+              50,
+              15
+            ]
+          ]
+        },
+        {
+          "edge": 8,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              69,
+              -41
+            ],
+            [
+              79,
+              -43
+            ]
+          ],
+          "side_types": [
+            [
+              66,
+              7
+            ],
+            [
+              66,
+              17
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              66,
+              7
+            ],
+            [
+              8,
+              66,
+              17
+            ]
+          ]
+        },
+        {
+          "edge": 9,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              51,
+              -31
+            ],
+            [
+              97,
+              -53
+            ]
+          ],
+          "side_types": [
+            [
+              50,
+              5
+            ],
+            [
+              82,
+              19
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              50,
+              5
+            ],
+            [
+              9,
+              82,
+              19
+            ]
+          ]
+        },
+        {
+          "edge": 10,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              33,
+              -21
+            ],
+            [
+              115,
+              -63
+            ]
+          ],
+          "side_types": [
+            [
+              34,
+              3
+            ],
+            [
+              98,
+              21
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              34,
+              3
+            ],
+            [
+              10,
+              98,
+              21
+            ]
+          ]
+        },
+        {
+          "edge": 11,
+          "r": 5,
+          "side_euler_signature": [
+            [
+              15,
+              -11
+            ],
+            [
+              133,
+              -73
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              1
+            ],
+            [
+              114,
+              23
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              18,
+              1
+            ],
+            [
+              11,
+              114,
+              23
+            ]
+          ]
+        },
+        {
+          "edge": 1,
+          "r": 6,
+          "side_euler_signature": [
+            [
+              4,
+              -4
+            ],
+            [
+              144,
+              -80
+            ]
+          ],
+          "side_types": [
+            [
+              6,
+              2
+            ],
+            [
+              126,
+              22
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              6,
+              2
+            ],
+            [
+              11,
+              126,
+              22
+            ]
+          ]
+        },
+        {
+          "edge": 2,
+          "r": 6,
+          "side_euler_signature": [
+            [
+              12,
+              -8
+            ],
+            [
+              136,
+              -76
+            ]
+          ],
+          "side_types": [
+            [
+              12,
+              4
+            ],
+            [
+              120,
+              20
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              12,
+              4
+            ],
+            [
+              10,
+              120,
+              20
+            ]
+          ]
+        },
+        {
+          "edge": 3,
+          "r": 6,
+          "side_euler_signature": [
+            [
+              20,
+              -12
+            ],
+            [
+              128,
+              -72
+            ]
+          ],
+          "side_types": [
+            [
+              18,
+              6
+            ],
+            [
+              114,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              18,
+              6
+            ],
+            [
+              9,
+              114,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 4,
+          "r": 6,
+          "side_euler_signature": [
+            [
+              28,
+              -16
+            ],
+            [
+              120,
+              -68
+            ]
+          ],
+          "side_types": [
+            [
+              24,
+              8
+            ],
+            [
+              108,
+              16
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              24,
+              8
+            ],
+            [
+              8,
+              108,
+              16
+            ]
+          ]
+        },
+        {
+          "edge": 5,
+          "r": 6,
+          "side_euler_signature": [
+            [
+              36,
+              -20
+            ],
+            [
+              112,
+              -64
+            ]
+          ],
+          "side_types": [
+            [
+              30,
+              10
+            ],
+            [
+              102,
+              14
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              30,
+              10
+            ],
+            [
+              7,
+              102,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 6,
+          "r": 6,
+          "side_euler_signature": [
+            [
+              44,
+              -24
+            ],
+            [
+              104,
+              -60
+            ]
+          ],
+          "side_types": [
+            [
+              36,
+              12
+            ],
+            [
+              96,
+              12
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              6,
+              36,
+              12
+            ],
+            [
+              6,
+              96,
+              12
+            ]
+          ]
+        },
+        {
+          "edge": 7,
+          "r": 6,
+          "side_euler_signature": [
+            [
+              62,
+              -34
+            ],
+            [
+              86,
+              -50
+            ]
+          ],
+          "side_types": [
+            [
+              52,
+              14
+            ],
+            [
+              80,
+              10
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              5,
+              80,
+              10
+            ],
+            [
+              7,
+              52,
+              14
+            ]
+          ]
+        },
+        {
+          "edge": 8,
+          "r": 6,
+          "side_euler_signature": [
+            [
+              68,
+              -40
+            ],
+            [
+              80,
+              -44
+            ]
+          ],
+          "side_types": [
+            [
+              64,
+              8
+            ],
+            [
+              68,
+              16
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              4,
+              64,
+              8
+            ],
+            [
+              8,
+              68,
+              16
+            ]
+          ]
+        },
+        {
+          "edge": 9,
+          "r": 6,
+          "side_euler_signature": [
+            [
+              50,
+              -30
+            ],
+            [
+              98,
+              -54
+            ]
+          ],
+          "side_types": [
+            [
+              48,
+              6
+            ],
+            [
+              84,
+              18
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              3,
+              48,
+              6
+            ],
+            [
+              9,
+              84,
+              18
+            ]
+          ]
+        },
+        {
+          "edge": 10,
+          "r": 6,
+          "side_euler_signature": [
+            [
+              32,
+              -20
+            ],
+            [
+              116,
+              -64
+            ]
+          ],
+          "side_types": [
+            [
+              32,
+              4
+            ],
+            [
+              100,
+              20
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              2,
+              32,
+              4
+            ],
+            [
+              10,
+              100,
+              20
+            ]
+          ]
+        },
+        {
+          "edge": 11,
+          "r": 6,
+          "side_euler_signature": [
+            [
+              14,
+              -10
+            ],
+            [
+              134,
+              -74
+            ]
+          ],
+          "side_types": [
+            [
+              16,
+              2
+            ],
+            [
+              116,
+              22
+            ]
+          ],
+          "side_w_invariants": [
+            [
+              1,
+              16,
+              2
+            ],
+            [
+              11,
+              116,
+              22
+            ]
+          ]
+        }
+      ],
+      "within_each_system_pairwise_inequivalent": true
+    }
+  ],
+  "matching_type_warning": {
+    "counterexample": {
+      "consequence": "the two sides have different products t_delta^3 and t_delta^4, so the arbitrary-W theorem cannot be applied from (n,s) alone",
+      "left": {
+        "k": 3,
+        "n": 48,
+        "s": 6,
+        "word": "W3^3"
+      },
+      "right": {
+        "k": 4,
+        "n": 48,
+        "s": 6,
+        "word": "W2^2 W4^2"
+      }
+    },
+    "same_n_s_does_not_force_same_k": true
+  },
+  "necessity": "cutting one neck and formally capping the two sides records their unordered Euler/signature pair; this recovers the unordered (n,s) side types and is preserved by ambient diffeomorphisms",
+  "relative_sidewise_hurwitz_lemma": {
+    "algebra": "if A~A' and B~B' by pure Hurwitz moves and the paired side products are equal powers of t_delta, replay the A moves in the left interval and the B moves in the right interval; no move crosses the A|B cut",
+    "geometry": "realize the two move sequences by base half-twists supported in disjoint critical-value disks separated by the chosen circle; the resulting section-preserving fibration isomorphism is fixed near that circle",
+    "global_conjugation_used": false,
+    "moves_crossing_cut": false
+  },
+  "schema": "huang-hurwitz/individual-neck-orbit-audit/v3",
+  "sufficiency": "at every invariant collision the two sides have equal W invariants (k,n,s); apply the arbitrary-W pure-Hurwitz classification independently on both sides, with no move crossing the selected neck",
+  "theorem": "Among the (m+1)(2m-1) individual neck occurrences in the D_(m,r) systems, there are exactly (m+1)^2-2 orbits under Diff(X_m). Every one system has 2m-1 distinct neck orbits."
+}

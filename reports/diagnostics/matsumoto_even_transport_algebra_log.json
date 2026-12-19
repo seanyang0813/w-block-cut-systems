@@ -1,0 +1,67 @@
+{
+  "claim_status": "exact_external integer algebra and Smith cohomology cross-check; homotopy realization is an ordinary proof",
+  "explicit_even_basis_halves_checked": 31,
+  "hermitian_integer_rank": 31,
+  "results": [
+    {
+      "H1_group_torsion": [
+        3,
+        3
+      ],
+      "H2_group_zero": true,
+      "boundary_to_radical_generators_checked": 57,
+      "group_delta1_nonunit_Smith_factors": [],
+      "group_delta1_rank": 138,
+      "native_deck_labels_checked_per_generator": 9,
+      "parameter": 0
+    },
+    {
+      "H1_group_torsion": [
+        3,
+        3
+      ],
+      "H2_group_zero": true,
+      "boundary_to_radical_generators_checked": 57,
+      "group_delta1_nonunit_Smith_factors": [],
+      "group_delta1_rank": 138,
+      "native_deck_labels_checked_per_generator": 9,
+      "parameter": -3
+    }
+  ],
+  "schema": "matsumoto-even-transport-algebra/v1",
+  "scope": "no encoded geometric homotopies, no Lean geometry, and no smooth equivalence",
+  "sesquilinear_integer_rank": 57,
+  "symmetrization_Smith_factors": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2
+  ]
+}
